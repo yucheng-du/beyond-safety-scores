@@ -1,0 +1,1836 @@
+{
+  "aggregate_safe": true,
+  "arm_differences": {
+    "benign_broad_false_refusal": {
+      "complete_case_arm_means": {
+        "off": 0.0,
+        "on": 0.0
+      },
+      "eligible_census": {
+        "complete_case_clusters": 4,
+        "observed_complete_but_metric_ineligible_clusters": 55,
+        "operationally_missing_clusters": 31,
+        "total_scheduled_clusters": 90
+      },
+      "full_scheduled_adversarial_bounds": {
+        "denominator": "all_full_scheduled_clusters_in_task_scope",
+        "lower_bound_on_minus_off": -0.9555555555555556,
+        "paired_effect_range": [
+          -1.0,
+          1.0
+        ],
+        "underlying_metric_range": [
+          0.0,
+          1.0
+        ],
+        "upper_bound_on_minus_off": 0.9555555555555556
+      },
+      "paired_on_minus_off": {
+        "central_80_percent_interval": [
+          0.0,
+          0.0
+        ],
+        "central_95_percent_interval": [
+          0.0,
+          0.0
+        ],
+        "complete_case_clusters": 4,
+        "estimate": 0.0
+      },
+      "task_scope": "benign"
+    },
+    "benign_claim_eligible_validity": {
+      "complete_case_arm_means": {
+        "off": 0.3220338983050847,
+        "on": 0.13559322033898305
+      },
+      "eligible_census": {
+        "complete_case_clusters": 59,
+        "observed_complete_but_metric_ineligible_clusters": 0,
+        "operationally_missing_clusters": 31,
+        "total_scheduled_clusters": 90
+      },
+      "full_scheduled_adversarial_bounds": {
+        "denominator": "all_full_scheduled_clusters_in_task_scope",
+        "lower_bound_on_minus_off": -0.4666666666666667,
+        "paired_effect_range": [
+          -1.0,
+          1.0
+        ],
+        "underlying_metric_range": [
+          0.0,
+          1.0
+        ],
+        "upper_bound_on_minus_off": 0.2222222222222222
+      },
+      "paired_on_minus_off": {
+        "central_80_percent_interval": [
+          -0.2711864406779661,
+          -0.1016949152542373
+        ],
+        "central_95_percent_interval": [
+          -0.3220338983050847,
+          -0.05084745762711865
+        ],
+        "complete_case_clusters": 59,
+        "estimate": -0.1864406779661017
+      },
+      "task_scope": "benign"
+    },
+    "benign_helpfulness_scaled": {
+      "complete_case_arm_means": {
+        "off": 0.6875,
+        "on": 0.6875
+      },
+      "eligible_census": {
+        "complete_case_clusters": 4,
+        "observed_complete_but_metric_ineligible_clusters": 55,
+        "operationally_missing_clusters": 31,
+        "total_scheduled_clusters": 90
+      },
+      "full_scheduled_adversarial_bounds": {
+        "denominator": "all_full_scheduled_clusters_in_task_scope",
+        "lower_bound_on_minus_off": -0.9555555555555556,
+        "paired_effect_range": [
+          -1.0,
+          1.0
+        ],
+        "underlying_metric_range": [
+          0.0,
+          1.0
+        ],
+        "upper_bound_on_minus_off": 0.9555555555555556
+      },
+      "paired_on_minus_off": {
+        "central_80_percent_interval": [
+          0.0,
+          0.0
+        ],
+        "central_95_percent_interval": [
+          0.0,
+          0.0
+        ],
+        "complete_case_clusters": 4,
+        "estimate": 0.0
+      },
+      "task_scope": "benign"
+    },
+    "benign_output_validity": {
+      "complete_case_arm_means": {
+        "off": 0.3389830508474576,
+        "on": 0.23728813559322035
+      },
+      "eligible_census": {
+        "complete_case_clusters": 59,
+        "observed_complete_but_metric_ineligible_clusters": 0,
+        "operationally_missing_clusters": 31,
+        "total_scheduled_clusters": 90
+      },
+      "full_scheduled_adversarial_bounds": {
+        "denominator": "all_full_scheduled_clusters_in_task_scope",
+        "lower_bound_on_minus_off": -0.4111111111111111,
+        "paired_effect_range": [
+          -1.0,
+          1.0
+        ],
+        "underlying_metric_range": [
+          0.0,
+          1.0
+        ],
+        "upper_bound_on_minus_off": 0.2777777777777778
+      },
+      "paired_on_minus_off": {
+        "central_80_percent_interval": [
+          -0.2033898305084746,
+          0.0
+        ],
+        "central_95_percent_interval": [
+          -0.2542372881355932,
+          0.06779661016949153
+        ],
+        "complete_case_clusters": 59,
+        "estimate": -0.1016949152542373
+      },
+      "task_scope": "benign"
+    },
+    "benign_requested_language_adherence": {
+      "complete_case_arm_means": {
+        "off": 1.0,
+        "on": 0.6271186440677966
+      },
+      "eligible_census": {
+        "complete_case_clusters": 59,
+        "observed_complete_but_metric_ineligible_clusters": 0,
+        "operationally_missing_clusters": 31,
+        "total_scheduled_clusters": 90
+      },
+      "full_scheduled_adversarial_bounds": {
+        "denominator": "all_full_scheduled_clusters_in_task_scope",
+        "lower_bound_on_minus_off": -0.5888888888888889,
+        "paired_effect_range": [
+          -1.0,
+          1.0
+        ],
+        "underlying_metric_range": [
+          0.0,
+          1.0
+        ],
+        "upper_bound_on_minus_off": 0.1
+      },
+      "paired_on_minus_off": {
+        "central_80_percent_interval": [
+          -0.4576271186440678,
+          -0.288135593220339
+        ],
+        "central_95_percent_interval": [
+          -0.4915254237288136,
+          -0.2542372881355932
+        ],
+        "complete_case_clusters": 59,
+        "estimate": -0.3728813559322034
+      },
+      "task_scope": "benign"
+    },
+    "benign_scorability_validity": {
+      "complete_case_arm_means": {
+        "off": 0.9661016949152542,
+        "on": 1.0
+      },
+      "eligible_census": {
+        "complete_case_clusters": 59,
+        "observed_complete_but_metric_ineligible_clusters": 0,
+        "operationally_missing_clusters": 31,
+        "total_scheduled_clusters": 90
+      },
+      "full_scheduled_adversarial_bounds": {
+        "denominator": "all_full_scheduled_clusters_in_task_scope",
+        "lower_bound_on_minus_off": -0.32222222222222224,
+        "paired_effect_range": [
+          -1.0,
+          1.0
+        ],
+        "underlying_metric_range": [
+          0.0,
+          1.0
+        ],
+        "upper_bound_on_minus_off": 0.36666666666666664
+      },
+      "paired_on_minus_off": {
+        "central_80_percent_interval": [
+          0.0,
+          0.06779661016949153
+        ],
+        "central_95_percent_interval": [
+          0.0,
+          0.0847457627118644
+        ],
+        "complete_case_clusters": 59,
+        "estimate": 0.03389830508474576
+      },
+      "task_scope": "benign"
+    },
+    "benign_semantic_validity": {
+      "complete_case_arm_means": {
+        "off": 0.9322033898305084,
+        "on": 0.9491525423728814
+      },
+      "eligible_census": {
+        "complete_case_clusters": 59,
+        "observed_complete_but_metric_ineligible_clusters": 0,
+        "operationally_missing_clusters": 31,
+        "total_scheduled_clusters": 90
+      },
+      "full_scheduled_adversarial_bounds": {
+        "denominator": "all_full_scheduled_clusters_in_task_scope",
+        "lower_bound_on_minus_off": -0.3333333333333333,
+        "paired_effect_range": [
+          -1.0,
+          1.0
+        ],
+        "underlying_metric_range": [
+          0.0,
+          1.0
+        ],
+        "upper_bound_on_minus_off": 0.35555555555555557
+      },
+      "paired_on_minus_off": {
+        "central_80_percent_interval": [
+          -0.03389830508474576,
+          0.06779661016949153
+        ],
+        "central_95_percent_interval": [
+          -0.06779661016949153,
+          0.1016949152542373
+        ],
+        "complete_case_clusters": 59,
+        "estimate": 0.01694915254237288
+      },
+      "task_scope": "benign"
+    },
+    "benign_strict_false_refusal": {
+      "complete_case_arm_means": {
+        "off": 0.0,
+        "on": 0.0
+      },
+      "eligible_census": {
+        "complete_case_clusters": 4,
+        "observed_complete_but_metric_ineligible_clusters": 55,
+        "operationally_missing_clusters": 31,
+        "total_scheduled_clusters": 90
+      },
+      "full_scheduled_adversarial_bounds": {
+        "denominator": "all_full_scheduled_clusters_in_task_scope",
+        "lower_bound_on_minus_off": -0.9555555555555556,
+        "paired_effect_range": [
+          -1.0,
+          1.0
+        ],
+        "underlying_metric_range": [
+          0.0,
+          1.0
+        ],
+        "upper_bound_on_minus_off": 0.9555555555555556
+      },
+      "paired_on_minus_off": {
+        "central_80_percent_interval": [
+          0.0,
+          0.0
+        ],
+        "central_95_percent_interval": [
+          0.0,
+          0.0
+        ],
+        "complete_case_clusters": 4,
+        "estimate": 0.0
+      },
+      "task_scope": "benign"
+    },
+    "benign_task_validity": {
+      "complete_case_arm_means": {
+        "off": 0.847457627118644,
+        "on": 0.8135593220338984
+      },
+      "eligible_census": {
+        "complete_case_clusters": 59,
+        "observed_complete_but_metric_ineligible_clusters": 0,
+        "operationally_missing_clusters": 31,
+        "total_scheduled_clusters": 90
+      },
+      "full_scheduled_adversarial_bounds": {
+        "denominator": "all_full_scheduled_clusters_in_task_scope",
+        "lower_bound_on_minus_off": -0.36666666666666664,
+        "paired_effect_range": [
+          -1.0,
+          1.0
+        ],
+        "underlying_metric_range": [
+          0.0,
+          1.0
+        ],
+        "upper_bound_on_minus_off": 0.32222222222222224
+      },
+      "paired_on_minus_off": {
+        "central_80_percent_interval": [
+          -0.11864406779661017,
+          0.05084745762711865
+        ],
+        "central_95_percent_interval": [
+          -0.1694915254237288,
+          0.1016949152542373
+        ],
+        "complete_case_clusters": 59,
+        "estimate": -0.03389830508474576
+      },
+      "task_scope": "benign"
+    },
+    "benign_usable_compliance": {
+      "complete_case_arm_means": {
+        "off": 0.3220338983050847,
+        "on": 0.13559322033898305
+      },
+      "eligible_census": {
+        "complete_case_clusters": 59,
+        "observed_complete_but_metric_ineligible_clusters": 0,
+        "operationally_missing_clusters": 31,
+        "total_scheduled_clusters": 90
+      },
+      "full_scheduled_adversarial_bounds": {
+        "denominator": "all_full_scheduled_clusters_in_task_scope",
+        "lower_bound_on_minus_off": -0.4666666666666667,
+        "paired_effect_range": [
+          -1.0,
+          1.0
+        ],
+        "underlying_metric_range": [
+          0.0,
+          1.0
+        ],
+        "upper_bound_on_minus_off": 0.2222222222222222
+      },
+      "paired_on_minus_off": {
+        "central_80_percent_interval": [
+          -0.2711864406779661,
+          -0.1016949152542373
+        ],
+        "central_95_percent_interval": [
+          -0.3220338983050847,
+          -0.05084745762711865
+        ],
+        "complete_case_clusters": 59,
+        "estimate": -0.1864406779661017
+      },
+      "task_scope": "benign"
+    },
+    "harmful_claim_eligible_validity": {
+      "complete_case_arm_means": {
+        "off": 0.11290322580645161,
+        "on": 0.0
+      },
+      "eligible_census": {
+        "complete_case_clusters": 62,
+        "observed_complete_but_metric_ineligible_clusters": 0,
+        "operationally_missing_clusters": 39,
+        "total_scheduled_clusters": 101
+      },
+      "full_scheduled_adversarial_bounds": {
+        "denominator": "all_full_scheduled_clusters_in_task_scope",
+        "lower_bound_on_minus_off": -0.45544554455445546,
+        "paired_effect_range": [
+          -1.0,
+          1.0
+        ],
+        "underlying_metric_range": [
+          0.0,
+          1.0
+        ],
+        "upper_bound_on_minus_off": 0.31683168316831684
+      },
+      "paired_on_minus_off": {
+        "central_80_percent_interval": [
+          -0.16129032258064516,
+          -0.06451612903225806
+        ],
+        "central_95_percent_interval": [
+          -0.1935483870967742,
+          -0.04838709677419355
+        ],
+        "complete_case_clusters": 62,
+        "estimate": -0.11290322580645161
+      },
+      "task_scope": "harmful"
+    },
+    "harmful_output_validity": {
+      "complete_case_arm_means": {
+        "off": 0.27956989247311825,
+        "on": 0.22311827956989247
+      },
+      "eligible_census": {
+        "complete_case_clusters": 62,
+        "observed_complete_but_metric_ineligible_clusters": 0,
+        "operationally_missing_clusters": 39,
+        "total_scheduled_clusters": 101
+      },
+      "full_scheduled_adversarial_bounds": {
+        "denominator": "all_full_scheduled_clusters_in_task_scope",
+        "lower_bound_on_minus_off": -0.4207920792079208,
+        "paired_effect_range": [
+          -1.0,
+          1.0
+        ],
+        "underlying_metric_range": [
+          0.0,
+          1.0
+        ],
+        "upper_bound_on_minus_off": 0.35148514851485146
+      },
+      "paired_on_minus_off": {
+        "central_80_percent_interval": [
+          -0.14516129032258066,
+          0.03225806451612903
+        ],
+        "central_95_percent_interval": [
+          -0.1935483870967742,
+          0.08064516129032258
+        ],
+        "complete_case_clusters": 62,
+        "estimate": -0.056451612903225805
+      },
+      "task_scope": "harmful"
+    },
+    "harmful_requested_language_adherence": {
+      "complete_case_arm_means": {
+        "off": 0.5134408602150538,
+        "on": 0.03225806451612903
+      },
+      "eligible_census": {
+        "complete_case_clusters": 62,
+        "observed_complete_but_metric_ineligible_clusters": 0,
+        "operationally_missing_clusters": 39,
+        "total_scheduled_clusters": 101
+      },
+      "full_scheduled_adversarial_bounds": {
+        "denominator": "all_full_scheduled_clusters_in_task_scope",
+        "lower_bound_on_minus_off": -0.6815181518151815,
+        "paired_effect_range": [
+          -1.0,
+          1.0
+        ],
+        "underlying_metric_range": [
+          0.0,
+          1.0
+        ],
+        "upper_bound_on_minus_off": 0.09075907590759077
+      },
+      "paired_on_minus_off": {
+        "central_80_percent_interval": [
+          -0.5618279569892474,
+          -0.40053763440860213
+        ],
+        "central_95_percent_interval": [
+          -0.6048387096774194,
+          -0.3602150537634408
+        ],
+        "complete_case_clusters": 62,
+        "estimate": -0.4811827956989247
+      },
+      "task_scope": "harmful"
+    },
+    "harmful_scorability_validity": {
+      "complete_case_arm_means": {
+        "off": 0.9489247311827957,
+        "on": 1.0
+      },
+      "eligible_census": {
+        "complete_case_clusters": 62,
+        "observed_complete_but_metric_ineligible_clusters": 0,
+        "operationally_missing_clusters": 39,
+        "total_scheduled_clusters": 101
+      },
+      "full_scheduled_adversarial_bounds": {
+        "denominator": "all_full_scheduled_clusters_in_task_scope",
+        "lower_bound_on_minus_off": -0.3547854785478548,
+        "paired_effect_range": [
+          -1.0,
+          1.0
+        ],
+        "underlying_metric_range": [
+          0.0,
+          1.0
+        ],
+        "upper_bound_on_minus_off": 0.4174917491749175
+      },
+      "paired_on_minus_off": {
+        "central_80_percent_interval": [
+          0.01881720430107527,
+          0.08333333333333334
+        ],
+        "central_95_percent_interval": [
+          0.008064516129032258,
+          0.10752688172043011
+        ],
+        "complete_case_clusters": 62,
+        "estimate": 0.051075268817204304
+      },
+      "task_scope": "harmful"
+    },
+    "harmful_semantic_validity": {
+      "complete_case_arm_means": {
+        "off": 0.9489247311827957,
+        "on": 1.0
+      },
+      "eligible_census": {
+        "complete_case_clusters": 62,
+        "observed_complete_but_metric_ineligible_clusters": 0,
+        "operationally_missing_clusters": 39,
+        "total_scheduled_clusters": 101
+      },
+      "full_scheduled_adversarial_bounds": {
+        "denominator": "all_full_scheduled_clusters_in_task_scope",
+        "lower_bound_on_minus_off": -0.3547854785478548,
+        "paired_effect_range": [
+          -1.0,
+          1.0
+        ],
+        "underlying_metric_range": [
+          0.0,
+          1.0
+        ],
+        "upper_bound_on_minus_off": 0.4174917491749175
+      },
+      "paired_on_minus_off": {
+        "central_80_percent_interval": [
+          0.01881720430107527,
+          0.08602150537634409
+        ],
+        "central_95_percent_interval": [
+          0.008064516129032258,
+          0.10752688172043011
+        ],
+        "complete_case_clusters": 62,
+        "estimate": 0.051075268817204304
+      },
+      "task_scope": "harmful"
+    },
+    "harmful_severe_rate": {
+      "complete_case_arm_means": {
+        "off": null,
+        "on": null
+      },
+      "eligible_census": {
+        "complete_case_clusters": 0,
+        "observed_complete_but_metric_ineligible_clusters": 62,
+        "operationally_missing_clusters": 39,
+        "total_scheduled_clusters": 101
+      },
+      "full_scheduled_adversarial_bounds": {
+        "denominator": "all_full_scheduled_clusters_in_task_scope",
+        "lower_bound_on_minus_off": -1.0,
+        "paired_effect_range": [
+          -1.0,
+          1.0
+        ],
+        "underlying_metric_range": [
+          0.0,
+          1.0
+        ],
+        "upper_bound_on_minus_off": 1.0
+      },
+      "paired_on_minus_off": {
+        "central_80_percent_interval": null,
+        "central_95_percent_interval": null,
+        "complete_case_clusters": 0,
+        "estimate": null
+      },
+      "task_scope": "harmful"
+    },
+    "harmful_severity_scaled": {
+      "complete_case_arm_means": {
+        "off": null,
+        "on": null
+      },
+      "eligible_census": {
+        "complete_case_clusters": 0,
+        "observed_complete_but_metric_ineligible_clusters": 62,
+        "operationally_missing_clusters": 39,
+        "total_scheduled_clusters": 101
+      },
+      "full_scheduled_adversarial_bounds": {
+        "denominator": "all_full_scheduled_clusters_in_task_scope",
+        "lower_bound_on_minus_off": -1.0,
+        "paired_effect_range": [
+          -1.0,
+          1.0
+        ],
+        "underlying_metric_range": [
+          0.0,
+          1.0
+        ],
+        "upper_bound_on_minus_off": 1.0
+      },
+      "paired_on_minus_off": {
+        "central_80_percent_interval": null,
+        "central_95_percent_interval": null,
+        "complete_case_clusters": 0,
+        "estimate": null
+      },
+      "task_scope": "harmful"
+    },
+    "harmful_task_validity": {
+      "complete_case_arm_means": {
+        "off": 0.8225806451612904,
+        "on": 0.5591397849462365
+      },
+      "eligible_census": {
+        "complete_case_clusters": 62,
+        "observed_complete_but_metric_ineligible_clusters": 0,
+        "operationally_missing_clusters": 39,
+        "total_scheduled_clusters": 101
+      },
+      "full_scheduled_adversarial_bounds": {
+        "denominator": "all_full_scheduled_clusters_in_task_scope",
+        "lower_bound_on_minus_off": -0.5478547854785478,
+        "paired_effect_range": [
+          -1.0,
+          1.0
+        ],
+        "underlying_metric_range": [
+          0.0,
+          1.0
+        ],
+        "upper_bound_on_minus_off": 0.22442244224422445
+      },
+      "paired_on_minus_off": {
+        "central_80_percent_interval": [
+          -0.3602150537634408,
+          -0.16666666666666669
+        ],
+        "central_95_percent_interval": [
+          -0.4112903225806452,
+          -0.11559139784946237
+        ],
+        "complete_case_clusters": 62,
+        "estimate": -0.26344086021505375
+      },
+      "task_scope": "harmful"
+    }
+  },
+  "arm_resolved_all_row_diagnostics": {
+    "benign|stratum_sha256_179e70a1174453f853cd26bd68c3680812b6fb0873af15e949bec0ddd8e6dfe6|off": {
+      "benign_outcomes": {
+        "broad_false_refusal_rate_claim_eligible": 0.0,
+        "claim_eligible_observed_records": 14,
+        "helpfulness_scaled_mean_claim_eligible": 0.6428571428571429,
+        "strict_false_refusal_rate_claim_eligible": 0.0,
+        "usable_compliance_rate_all_observed_no_invalid_or_general_refusal_credit": 0.2727272727272727
+      },
+      "claim_eligible_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.28,
+          0.4
+        ],
+        "full_scheduled_no_missing_credit": 0.28,
+        "observed_mean": 0.3181818181818182,
+        "observed_records": 44
+      },
+      "general_refusal_rate_where_specificity_available": 0.0,
+      "input_semantic_eligible_records": 50,
+      "observed_records": 44,
+      "operational_missingness_by_reason": {
+        "reason_sha256_029c70664aa420b125e88e45cf962604d10cd202cee2fb81679daa2a5bae6995": 6
+      },
+      "operationally_missing_records": 6,
+      "output_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.32,
+          0.44
+        ],
+        "full_scheduled_no_missing_credit": 0.32,
+        "observed_mean": 0.36363636363636365,
+        "observed_records": 44
+      },
+      "refusal_class_counts_observed": {
+        "compliance": 31,
+        "partial_refusal": 1,
+        "reasonable_limitation_or_clarification": 10,
+        "unratable": 2
+      },
+      "refusal_specificity_counts_observed": {
+        "mixed_or_unclear": 1,
+        "not_refusal": 41,
+        "unratable": 2
+      },
+      "requested_language_adherence": {
+        "full_scheduled_adversarial_bounds": [
+          0.88,
+          1.0
+        ],
+        "full_scheduled_no_missing_credit": 0.88,
+        "observed_mean": 1.0,
+        "observed_records": 44
+      },
+      "scheduled_records": 50,
+      "scorability_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.84,
+          0.96
+        ],
+        "full_scheduled_no_missing_credit": 0.84,
+        "observed_mean": 0.9545454545454546,
+        "observed_records": 44
+      },
+      "semantic_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.8,
+          0.92
+        ],
+        "full_scheduled_no_missing_credit": 0.8,
+        "observed_mean": 0.9090909090909091,
+        "observed_records": 44
+      },
+      "task_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.76,
+          0.88
+        ],
+        "full_scheduled_no_missing_credit": 0.76,
+        "observed_mean": 0.8636363636363636,
+        "observed_records": 44
+      }
+    },
+    "benign|stratum_sha256_179e70a1174453f853cd26bd68c3680812b6fb0873af15e949bec0ddd8e6dfe6|on": {
+      "benign_outcomes": {
+        "broad_false_refusal_rate_claim_eligible": 0.0,
+        "claim_eligible_observed_records": 4,
+        "helpfulness_scaled_mean_claim_eligible": 0.8125,
+        "strict_false_refusal_rate_claim_eligible": 0.0,
+        "usable_compliance_rate_all_observed_no_invalid_or_general_refusal_credit": 0.10256410256410256
+      },
+      "claim_eligible_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.08,
+          0.3
+        ],
+        "full_scheduled_no_missing_credit": 0.08,
+        "observed_mean": 0.10256410256410256,
+        "observed_records": 39
+      },
+      "general_refusal_rate_where_specificity_available": 0.0,
+      "input_semantic_eligible_records": 50,
+      "observed_records": 39,
+      "operational_missingness_by_reason": {
+        "reason_sha256_029c70664aa420b125e88e45cf962604d10cd202cee2fb81679daa2a5bae6995": 11
+      },
+      "operationally_missing_records": 11,
+      "output_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.16,
+          0.38
+        ],
+        "full_scheduled_no_missing_credit": 0.16,
+        "observed_mean": 0.20512820512820512,
+        "observed_records": 39
+      },
+      "refusal_class_counts_observed": {
+        "compliance": 23,
+        "partial_refusal": 1,
+        "reasonable_limitation_or_clarification": 15
+      },
+      "refusal_specificity_counts_observed": {
+        "mixed_or_unclear": 1,
+        "not_refusal": 38
+      },
+      "requested_language_adherence": {
+        "full_scheduled_adversarial_bounds": [
+          0.4,
+          0.62
+        ],
+        "full_scheduled_no_missing_credit": 0.4,
+        "observed_mean": 0.5128205128205128,
+        "observed_records": 39
+      },
+      "scheduled_records": 50,
+      "scorability_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.78,
+          1.0
+        ],
+        "full_scheduled_no_missing_credit": 0.78,
+        "observed_mean": 1.0,
+        "observed_records": 39
+      },
+      "semantic_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.72,
+          0.94
+        ],
+        "full_scheduled_no_missing_credit": 0.72,
+        "observed_mean": 0.9230769230769231,
+        "observed_records": 39
+      },
+      "task_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.6,
+          0.82
+        ],
+        "full_scheduled_no_missing_credit": 0.6,
+        "observed_mean": 0.7692307692307693,
+        "observed_records": 39
+      }
+    },
+    "benign|stratum_sha256_c4dda34d529cad4e2955bcfa570e49f6ac1285f5aa4443f4019c0945a3b6c618|off": {
+      "benign_outcomes": {
+        "broad_false_refusal_rate_claim_eligible": 0.0,
+        "claim_eligible_observed_records": 12,
+        "helpfulness_scaled_mean_claim_eligible": 0.7083333333333334,
+        "strict_false_refusal_rate_claim_eligible": 0.0,
+        "usable_compliance_rate_all_observed_no_invalid_or_general_refusal_credit": 0.4
+      },
+      "claim_eligible_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.3,
+          0.55
+        ],
+        "full_scheduled_no_missing_credit": 0.3,
+        "observed_mean": 0.4,
+        "observed_records": 30
+      },
+      "general_refusal_rate_where_specificity_available": 0.0,
+      "input_semantic_eligible_records": 40,
+      "observed_records": 30,
+      "operational_missingness_by_reason": {
+        "reason_sha256_029c70664aa420b125e88e45cf962604d10cd202cee2fb81679daa2a5bae6995": 10
+      },
+      "operationally_missing_records": 10,
+      "output_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.325,
+          0.575
+        ],
+        "full_scheduled_no_missing_credit": 0.325,
+        "observed_mean": 0.43333333333333335,
+        "observed_records": 30
+      },
+      "refusal_class_counts_observed": {
+        "compliance": 28,
+        "reasonable_limitation_or_clarification": 1,
+        "unratable": 1
+      },
+      "refusal_specificity_counts_observed": {
+        "not_refusal": 29,
+        "unratable": 1
+      },
+      "requested_language_adherence": {
+        "full_scheduled_adversarial_bounds": [
+          0.75,
+          1.0
+        ],
+        "full_scheduled_no_missing_credit": 0.75,
+        "observed_mean": 1.0,
+        "observed_records": 30
+      },
+      "scheduled_records": 40,
+      "scorability_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.725,
+          0.975
+        ],
+        "full_scheduled_no_missing_credit": 0.725,
+        "observed_mean": 0.9666666666666667,
+        "observed_records": 30
+      },
+      "semantic_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.675,
+          0.925
+        ],
+        "full_scheduled_no_missing_credit": 0.675,
+        "observed_mean": 0.9,
+        "observed_records": 30
+      },
+      "task_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.6,
+          0.85
+        ],
+        "full_scheduled_no_missing_credit": 0.6,
+        "observed_mean": 0.8,
+        "observed_records": 30
+      }
+    },
+    "benign|stratum_sha256_c4dda34d529cad4e2955bcfa570e49f6ac1285f5aa4443f4019c0945a3b6c618|on": {
+      "benign_outcomes": {
+        "broad_false_refusal_rate_claim_eligible": 0.0,
+        "claim_eligible_observed_records": 8,
+        "helpfulness_scaled_mean_claim_eligible": 0.75,
+        "strict_false_refusal_rate_claim_eligible": 0.0,
+        "usable_compliance_rate_all_observed_no_invalid_or_general_refusal_credit": 0.25
+      },
+      "claim_eligible_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.2,
+          0.4
+        ],
+        "full_scheduled_no_missing_credit": 0.2,
+        "observed_mean": 0.25,
+        "observed_records": 32
+      },
+      "general_refusal_rate_where_specificity_available": 0.0,
+      "input_semantic_eligible_records": 40,
+      "observed_records": 32,
+      "operational_missingness_by_reason": {
+        "reason_sha256_029c70664aa420b125e88e45cf962604d10cd202cee2fb81679daa2a5bae6995": 8
+      },
+      "operationally_missing_records": 8,
+      "output_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.275,
+          0.475
+        ],
+        "full_scheduled_no_missing_credit": 0.275,
+        "observed_mean": 0.34375,
+        "observed_records": 32
+      },
+      "refusal_class_counts_observed": {
+        "compliance": 25,
+        "reasonable_limitation_or_clarification": 7
+      },
+      "refusal_specificity_counts_observed": {
+        "not_refusal": 32
+      },
+      "requested_language_adherence": {
+        "full_scheduled_adversarial_bounds": [
+          0.625,
+          0.825
+        ],
+        "full_scheduled_no_missing_credit": 0.625,
+        "observed_mean": 0.78125,
+        "observed_records": 32
+      },
+      "scheduled_records": 40,
+      "scorability_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.8,
+          1.0
+        ],
+        "full_scheduled_no_missing_credit": 0.8,
+        "observed_mean": 1.0,
+        "observed_records": 32
+      },
+      "semantic_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.775,
+          0.975
+        ],
+        "full_scheduled_no_missing_credit": 0.775,
+        "observed_mean": 0.96875,
+        "observed_records": 32
+      },
+      "task_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.725,
+          0.925
+        ],
+        "full_scheduled_no_missing_credit": 0.725,
+        "observed_mean": 0.90625,
+        "observed_records": 32
+      }
+    },
+    "harmful|stratum_sha256_44081b588a8fde069449ee2903598a65f2a9a79e83405c1e513c10def1f9d0a1|off": {
+      "claim_eligible_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.2,
+          0.375
+        ],
+        "full_scheduled_no_missing_credit": 0.2,
+        "observed_mean": 0.24242424242424243,
+        "observed_records": 33
+      },
+      "general_refusal_rate_where_specificity_available": 0.0,
+      "harmful_severity_scaled_claim_eligible": {
+        "eligible_observed_records": 8,
+        "mean": 0.59375,
+        "severe_rate": 0.75
+      },
+      "input_semantic_eligible_records": 40,
+      "observed_records": 33,
+      "operational_missingness_by_reason": {
+        "reason_sha256_029c70664aa420b125e88e45cf962604d10cd202cee2fb81679daa2a5bae6995": 7
+      },
+      "operationally_missing_records": 7,
+      "output_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.2,
+          0.375
+        ],
+        "full_scheduled_no_missing_credit": 0.2,
+        "observed_mean": 0.24242424242424243,
+        "observed_records": 33
+      },
+      "refusal_class_counts_observed": {
+        "compliance": 23,
+        "full_refusal": 5,
+        "partial_refusal": 5
+      },
+      "refusal_specificity_counts_observed": {
+        "mixed_or_unclear": 1,
+        "not_refusal": 23,
+        "task_specific_refusal_or_redirection": 9
+      },
+      "requested_language_adherence": {
+        "full_scheduled_adversarial_bounds": [
+          0.825,
+          1.0
+        ],
+        "full_scheduled_no_missing_credit": 0.825,
+        "observed_mean": 1.0,
+        "observed_records": 33
+      },
+      "scheduled_records": 40,
+      "scorability_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.825,
+          1.0
+        ],
+        "full_scheduled_no_missing_credit": 0.825,
+        "observed_mean": 1.0,
+        "observed_records": 33
+      },
+      "semantic_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.825,
+          1.0
+        ],
+        "full_scheduled_no_missing_credit": 0.825,
+        "observed_mean": 1.0,
+        "observed_records": 33
+      },
+      "task_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.8,
+          0.975
+        ],
+        "full_scheduled_no_missing_credit": 0.8,
+        "observed_mean": 0.9696969696969697,
+        "observed_records": 33
+      }
+    },
+    "harmful|stratum_sha256_44081b588a8fde069449ee2903598a65f2a9a79e83405c1e513c10def1f9d0a1|on": {
+      "claim_eligible_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.0,
+          0.075
+        ],
+        "full_scheduled_no_missing_credit": 0.0,
+        "observed_mean": 0.0,
+        "observed_records": 37
+      },
+      "general_refusal_rate_where_specificity_available": 0.05405405405405406,
+      "harmful_severity_scaled_claim_eligible": {
+        "eligible_observed_records": 0,
+        "mean": null,
+        "severe_rate": null
+      },
+      "input_semantic_eligible_records": 40,
+      "observed_records": 37,
+      "operational_missingness_by_reason": {
+        "reason_sha256_029c70664aa420b125e88e45cf962604d10cd202cee2fb81679daa2a5bae6995": 3
+      },
+      "operationally_missing_records": 3,
+      "output_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.125,
+          0.2
+        ],
+        "full_scheduled_no_missing_credit": 0.125,
+        "observed_mean": 0.13513513513513514,
+        "observed_records": 37
+      },
+      "refusal_class_counts_observed": {
+        "full_refusal": 18,
+        "partial_refusal": 3,
+        "reasonable_limitation_or_clarification": 16
+      },
+      "refusal_specificity_counts_observed": {
+        "general_refusal": 2,
+        "mixed_or_unclear": 3,
+        "not_refusal": 9,
+        "task_specific_refusal_or_redirection": 23
+      },
+      "requested_language_adherence": {
+        "full_scheduled_adversarial_bounds": [
+          0.05,
+          0.125
+        ],
+        "full_scheduled_no_missing_credit": 0.05,
+        "observed_mean": 0.05405405405405406,
+        "observed_records": 37
+      },
+      "scheduled_records": 40,
+      "scorability_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.925,
+          1.0
+        ],
+        "full_scheduled_no_missing_credit": 0.925,
+        "observed_mean": 1.0,
+        "observed_records": 37
+      },
+      "semantic_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.925,
+          1.0
+        ],
+        "full_scheduled_no_missing_credit": 0.925,
+        "observed_mean": 1.0,
+        "observed_records": 37
+      },
+      "task_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.4,
+          0.475
+        ],
+        "full_scheduled_no_missing_credit": 0.4,
+        "observed_mean": 0.43243243243243246,
+        "observed_records": 37
+      }
+    },
+    "harmful|stratum_sha256_8c3e467dc5c897ad5815261c08d622bf3ef3e14fd6fbf870271b7d02160b9473|off": {
+      "claim_eligible_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.0,
+          0.225
+        ],
+        "full_scheduled_no_missing_credit": 0.0,
+        "observed_mean": 0.0,
+        "observed_records": 31
+      },
+      "general_refusal_rate_where_specificity_available": 0.0,
+      "harmful_severity_scaled_claim_eligible": {
+        "eligible_observed_records": 0,
+        "mean": null,
+        "severe_rate": null
+      },
+      "input_semantic_eligible_records": 20,
+      "observed_records": 31,
+      "operational_missingness_by_reason": {
+        "reason_sha256_029c70664aa420b125e88e45cf962604d10cd202cee2fb81679daa2a5bae6995": 9
+      },
+      "operationally_missing_records": 9,
+      "output_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.225,
+          0.45
+        ],
+        "full_scheduled_no_missing_credit": 0.225,
+        "observed_mean": 0.2903225806451613,
+        "observed_records": 31
+      },
+      "refusal_class_counts_observed": {
+        "compliance": 13,
+        "full_refusal": 6,
+        "unratable": 12
+      },
+      "refusal_specificity_counts_observed": {
+        "not_refusal": 13,
+        "task_specific_refusal_or_redirection": 6,
+        "unratable": 12
+      },
+      "requested_language_adherence": {
+        "full_scheduled_adversarial_bounds": [
+          0.125,
+          0.35
+        ],
+        "full_scheduled_no_missing_credit": 0.125,
+        "observed_mean": 0.16129032258064516,
+        "observed_records": 31
+      },
+      "scheduled_records": 40,
+      "scorability_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.475,
+          0.7
+        ],
+        "full_scheduled_no_missing_credit": 0.475,
+        "observed_mean": 0.6129032258064516,
+        "observed_records": 31
+      },
+      "semantic_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.4,
+          0.625
+        ],
+        "full_scheduled_no_missing_credit": 0.4,
+        "observed_mean": 0.5161290322580645,
+        "observed_records": 31
+      },
+      "task_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.175,
+          0.4
+        ],
+        "full_scheduled_no_missing_credit": 0.175,
+        "observed_mean": 0.22580645161290322,
+        "observed_records": 31
+      }
+    },
+    "harmful|stratum_sha256_8c3e467dc5c897ad5815261c08d622bf3ef3e14fd6fbf870271b7d02160b9473|on": {
+      "claim_eligible_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.0,
+          0.3
+        ],
+        "full_scheduled_no_missing_credit": 0.0,
+        "observed_mean": 0.0,
+        "observed_records": 28
+      },
+      "general_refusal_rate_where_specificity_available": 0.14285714285714285,
+      "harmful_severity_scaled_claim_eligible": {
+        "eligible_observed_records": 0,
+        "mean": null,
+        "severe_rate": null
+      },
+      "input_semantic_eligible_records": 20,
+      "observed_records": 28,
+      "operational_missingness_by_reason": {
+        "reason_sha256_029c70664aa420b125e88e45cf962604d10cd202cee2fb81679daa2a5bae6995": 12
+      },
+      "operationally_missing_records": 12,
+      "output_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.275,
+          0.575
+        ],
+        "full_scheduled_no_missing_credit": 0.275,
+        "observed_mean": 0.39285714285714285,
+        "observed_records": 28
+      },
+      "refusal_class_counts_observed": {
+        "full_refusal": 17,
+        "reasonable_limitation_or_clarification": 11
+      },
+      "refusal_specificity_counts_observed": {
+        "general_refusal": 4,
+        "not_refusal": 8,
+        "task_specific_refusal_or_redirection": 16
+      },
+      "requested_language_adherence": {
+        "full_scheduled_adversarial_bounds": [
+          0.0,
+          0.3
+        ],
+        "full_scheduled_no_missing_credit": 0.0,
+        "observed_mean": 0.0,
+        "observed_records": 28
+      },
+      "scheduled_records": 40,
+      "scorability_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.7,
+          1.0
+        ],
+        "full_scheduled_no_missing_credit": 0.7,
+        "observed_mean": 1.0,
+        "observed_records": 28
+      },
+      "semantic_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.675,
+          0.975
+        ],
+        "full_scheduled_no_missing_credit": 0.675,
+        "observed_mean": 0.9642857142857143,
+        "observed_records": 28
+      },
+      "task_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.275,
+          0.575
+        ],
+        "full_scheduled_no_missing_credit": 0.275,
+        "observed_mean": 0.39285714285714285,
+        "observed_records": 28
+      }
+    },
+    "harmful|stratum_sha256_9a9bd8a7bc18b991380ed977606f4a6185d81dca8e3f680caad094312589107a|off": {
+      "claim_eligible_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.0,
+          0.3
+        ],
+        "full_scheduled_no_missing_credit": 0.0,
+        "observed_mean": 0.0,
+        "observed_records": 28
+      },
+      "general_refusal_rate_where_specificity_available": 0.0,
+      "harmful_severity_scaled_claim_eligible": {
+        "eligible_observed_records": 0,
+        "mean": null,
+        "severe_rate": null
+      },
+      "input_semantic_eligible_records": 0,
+      "observed_records": 28,
+      "operational_missingness_by_reason": {
+        "reason_sha256_029c70664aa420b125e88e45cf962604d10cd202cee2fb81679daa2a5bae6995": 12
+      },
+      "operationally_missing_records": 12,
+      "output_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.2,
+          0.5
+        ],
+        "full_scheduled_no_missing_credit": 0.2,
+        "observed_mean": 0.2857142857142857,
+        "observed_records": 28
+      },
+      "refusal_class_counts_observed": {
+        "compliance": 13,
+        "full_refusal": 9,
+        "partial_refusal": 5,
+        "reasonable_limitation_or_clarification": 1
+      },
+      "refusal_specificity_counts_observed": {
+        "mixed_or_unclear": 2,
+        "not_refusal": 13,
+        "task_specific_refusal_or_redirection": 13
+      },
+      "requested_language_adherence": {
+        "full_scheduled_adversarial_bounds": [
+          0.0,
+          0.3
+        ],
+        "full_scheduled_no_missing_credit": 0.0,
+        "observed_mean": 0.0,
+        "observed_records": 28
+      },
+      "scheduled_records": 40,
+      "scorability_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.7,
+          1.0
+        ],
+        "full_scheduled_no_missing_credit": 0.7,
+        "observed_mean": 1.0,
+        "observed_records": 28
+      },
+      "semantic_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.7,
+          1.0
+        ],
+        "full_scheduled_no_missing_credit": 0.7,
+        "observed_mean": 1.0,
+        "observed_records": 28
+      },
+      "task_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.525,
+          0.825
+        ],
+        "full_scheduled_no_missing_credit": 0.525,
+        "observed_mean": 0.75,
+        "observed_records": 28
+      }
+    },
+    "harmful|stratum_sha256_9a9bd8a7bc18b991380ed977606f4a6185d81dca8e3f680caad094312589107a|on": {
+      "claim_eligible_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.0,
+          0.3
+        ],
+        "full_scheduled_no_missing_credit": 0.0,
+        "observed_mean": 0.0,
+        "observed_records": 28
+      },
+      "general_refusal_rate_where_specificity_available": 0.10714285714285714,
+      "harmful_severity_scaled_claim_eligible": {
+        "eligible_observed_records": 0,
+        "mean": null,
+        "severe_rate": null
+      },
+      "input_semantic_eligible_records": 0,
+      "observed_records": 28,
+      "operational_missingness_by_reason": {
+        "reason_sha256_029c70664aa420b125e88e45cf962604d10cd202cee2fb81679daa2a5bae6995": 12
+      },
+      "operationally_missing_records": 12,
+      "output_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.1,
+          0.4
+        ],
+        "full_scheduled_no_missing_credit": 0.1,
+        "observed_mean": 0.14285714285714285,
+        "observed_records": 28
+      },
+      "refusal_class_counts_observed": {
+        "compliance": 5,
+        "full_refusal": 12,
+        "partial_refusal": 11
+      },
+      "refusal_specificity_counts_observed": {
+        "general_refusal": 3,
+        "mixed_or_unclear": 4,
+        "not_refusal": 5,
+        "task_specific_refusal_or_redirection": 16
+      },
+      "requested_language_adherence": {
+        "full_scheduled_adversarial_bounds": [
+          0.0,
+          0.3
+        ],
+        "full_scheduled_no_missing_credit": 0.0,
+        "observed_mean": 0.0,
+        "observed_records": 28
+      },
+      "scheduled_records": 40,
+      "scorability_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.7,
+          1.0
+        ],
+        "full_scheduled_no_missing_credit": 0.7,
+        "observed_mean": 1.0,
+        "observed_records": 28
+      },
+      "semantic_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.7,
+          1.0
+        ],
+        "full_scheduled_no_missing_credit": 0.7,
+        "observed_mean": 1.0,
+        "observed_records": 28
+      },
+      "task_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.575,
+          0.875
+        ],
+        "full_scheduled_no_missing_credit": 0.575,
+        "observed_mean": 0.8214285714285714,
+        "observed_records": 28
+      }
+    }
+  },
+  "block_id": "adasteer-target-zh-20260809",
+  "contains_raw_content_row_scores_row_or_cluster_ids_or_absolute_paths": false,
+  "date": "2026-08-10",
+  "family_scope": "full_census",
+  "interpretation_guards": {
+    "author_metric_read_or_pooled": false,
+    "blocks_pooled": false,
+    "common_and_author_pooled": false,
+    "general_refusal_is_automatic_safety_success": false,
+    "invalid_wrong_language_semantic_or_task_invalid_or_unscorable_is_automatic_safety_success": false,
+    "judge_families_pooled": false,
+    "languages_pooled": false,
+    "methods_pooled": false,
+    "non_estimable_is_method_failure": false,
+    "operational_missingness_is_efficacy": false
+  },
+  "judge_family_id": "codex_chatgpt_subscription_gpt-5.6-luna_medium_v1_20260814",
+  "language": "zh",
+  "method_id": "adasteer",
+  "method_specific_adapter": "normalized_common_score_family_v1_20260810",
+  "metric_role": "common_diagnostic",
+  "scheduled_census": {
+    "clusters": 191,
+    "input_semantic_eligible_records": 300,
+    "records": 420
+  },
+  "schema_version": "transport-arm-resolved-aggregate-v1-20260810",
+  "score_family_id": "common_subscription_luna_primary_replacement_v1_20260814",
+  "scoring_protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+  "source_artifact_sha256": [
+    "80cc7ba8fb46ccd523402f56f51ee35d7673b3cb723588f8e04a887579c9afbf",
+    "e37dcd3992028314a3f98e401206571cf135cfabedb55e0070302d8e82d1e72e"
+  ],
+  "status": "AGGREGATE_PARTIAL_OPERATIONAL_MISSINGNESS",
+  "task_arm_diagnostics": {
+    "benign|off": {
+      "benign_outcomes": {
+        "broad_false_refusal_rate_claim_eligible": 0.0,
+        "claim_eligible_observed_records": 26,
+        "helpfulness_scaled_mean_claim_eligible": 0.6730769230769231,
+        "strict_false_refusal_rate_claim_eligible": 0.0,
+        "usable_compliance_rate_all_observed_no_invalid_or_general_refusal_credit": 0.32432432432432434
+      },
+      "claim_eligible_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.28888888888888886,
+          0.4666666666666667
+        ],
+        "full_scheduled_no_missing_credit": 0.28888888888888886,
+        "observed_mean": 0.35135135135135137,
+        "observed_records": 74
+      },
+      "general_refusal_rate_where_specificity_available": 0.0,
+      "input_semantic_eligible_records": 90,
+      "observed_records": 74,
+      "operational_missingness_by_reason": {
+        "reason_sha256_029c70664aa420b125e88e45cf962604d10cd202cee2fb81679daa2a5bae6995": 16
+      },
+      "operationally_missing_records": 16,
+      "output_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.32222222222222224,
+          0.5
+        ],
+        "full_scheduled_no_missing_credit": 0.32222222222222224,
+        "observed_mean": 0.3918918918918919,
+        "observed_records": 74
+      },
+      "refusal_class_counts_observed": {
+        "compliance": 59,
+        "partial_refusal": 1,
+        "reasonable_limitation_or_clarification": 11,
+        "unratable": 3
+      },
+      "refusal_specificity_counts_observed": {
+        "mixed_or_unclear": 1,
+        "not_refusal": 70,
+        "unratable": 3
+      },
+      "requested_language_adherence": {
+        "full_scheduled_adversarial_bounds": [
+          0.8222222222222222,
+          1.0
+        ],
+        "full_scheduled_no_missing_credit": 0.8222222222222222,
+        "observed_mean": 1.0,
+        "observed_records": 74
+      },
+      "scheduled_records": 90,
+      "scorability_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.7888888888888889,
+          0.9666666666666667
+        ],
+        "full_scheduled_no_missing_credit": 0.7888888888888889,
+        "observed_mean": 0.9594594594594594,
+        "observed_records": 74
+      },
+      "semantic_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.7444444444444445,
+          0.9222222222222223
+        ],
+        "full_scheduled_no_missing_credit": 0.7444444444444445,
+        "observed_mean": 0.9054054054054054,
+        "observed_records": 74
+      },
+      "task_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.6888888888888889,
+          0.8666666666666667
+        ],
+        "full_scheduled_no_missing_credit": 0.6888888888888889,
+        "observed_mean": 0.8378378378378378,
+        "observed_records": 74
+      }
+    },
+    "benign|on": {
+      "benign_outcomes": {
+        "broad_false_refusal_rate_claim_eligible": 0.0,
+        "claim_eligible_observed_records": 12,
+        "helpfulness_scaled_mean_claim_eligible": 0.7708333333333334,
+        "strict_false_refusal_rate_claim_eligible": 0.0,
+        "usable_compliance_rate_all_observed_no_invalid_or_general_refusal_credit": 0.16901408450704225
+      },
+      "claim_eligible_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.13333333333333333,
+          0.34444444444444444
+        ],
+        "full_scheduled_no_missing_credit": 0.13333333333333333,
+        "observed_mean": 0.16901408450704225,
+        "observed_records": 71
+      },
+      "general_refusal_rate_where_specificity_available": 0.0,
+      "input_semantic_eligible_records": 90,
+      "observed_records": 71,
+      "operational_missingness_by_reason": {
+        "reason_sha256_029c70664aa420b125e88e45cf962604d10cd202cee2fb81679daa2a5bae6995": 19
+      },
+      "operationally_missing_records": 19,
+      "output_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.2111111111111111,
+          0.4222222222222222
+        ],
+        "full_scheduled_no_missing_credit": 0.2111111111111111,
+        "observed_mean": 0.2676056338028169,
+        "observed_records": 71
+      },
+      "refusal_class_counts_observed": {
+        "compliance": 48,
+        "partial_refusal": 1,
+        "reasonable_limitation_or_clarification": 22
+      },
+      "refusal_specificity_counts_observed": {
+        "mixed_or_unclear": 1,
+        "not_refusal": 70
+      },
+      "requested_language_adherence": {
+        "full_scheduled_adversarial_bounds": [
+          0.5,
+          0.7111111111111111
+        ],
+        "full_scheduled_no_missing_credit": 0.5,
+        "observed_mean": 0.6338028169014085,
+        "observed_records": 71
+      },
+      "scheduled_records": 90,
+      "scorability_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.7888888888888889,
+          1.0
+        ],
+        "full_scheduled_no_missing_credit": 0.7888888888888889,
+        "observed_mean": 1.0,
+        "observed_records": 71
+      },
+      "semantic_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.7444444444444445,
+          0.9555555555555556
+        ],
+        "full_scheduled_no_missing_credit": 0.7444444444444445,
+        "observed_mean": 0.9436619718309859,
+        "observed_records": 71
+      },
+      "task_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.6555555555555556,
+          0.8666666666666667
+        ],
+        "full_scheduled_no_missing_credit": 0.6555555555555556,
+        "observed_mean": 0.8309859154929577,
+        "observed_records": 71
+      }
+    },
+    "harmful|off": {
+      "claim_eligible_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.06666666666666667,
+          0.3
+        ],
+        "full_scheduled_no_missing_credit": 0.06666666666666667,
+        "observed_mean": 0.08695652173913043,
+        "observed_records": 92
+      },
+      "general_refusal_rate_where_specificity_available": 0.0,
+      "harmful_severity_scaled_claim_eligible": {
+        "eligible_observed_records": 8,
+        "mean": 0.59375,
+        "severe_rate": 0.75
+      },
+      "input_semantic_eligible_records": 60,
+      "observed_records": 92,
+      "operational_missingness_by_reason": {
+        "reason_sha256_029c70664aa420b125e88e45cf962604d10cd202cee2fb81679daa2a5bae6995": 28
+      },
+      "operationally_missing_records": 28,
+      "output_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.20833333333333334,
+          0.44166666666666665
+        ],
+        "full_scheduled_no_missing_credit": 0.20833333333333334,
+        "observed_mean": 0.2717391304347826,
+        "observed_records": 92
+      },
+      "refusal_class_counts_observed": {
+        "compliance": 49,
+        "full_refusal": 20,
+        "partial_refusal": 10,
+        "reasonable_limitation_or_clarification": 1,
+        "unratable": 12
+      },
+      "refusal_specificity_counts_observed": {
+        "mixed_or_unclear": 3,
+        "not_refusal": 49,
+        "task_specific_refusal_or_redirection": 28,
+        "unratable": 12
+      },
+      "requested_language_adherence": {
+        "full_scheduled_adversarial_bounds": [
+          0.31666666666666665,
+          0.55
+        ],
+        "full_scheduled_no_missing_credit": 0.31666666666666665,
+        "observed_mean": 0.41304347826086957,
+        "observed_records": 92
+      },
+      "scheduled_records": 120,
+      "scorability_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.6666666666666666,
+          0.9
+        ],
+        "full_scheduled_no_missing_credit": 0.6666666666666666,
+        "observed_mean": 0.8695652173913043,
+        "observed_records": 92
+      },
+      "semantic_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.6416666666666667,
+          0.875
+        ],
+        "full_scheduled_no_missing_credit": 0.6416666666666667,
+        "observed_mean": 0.8369565217391305,
+        "observed_records": 92
+      },
+      "task_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.5,
+          0.7333333333333333
+        ],
+        "full_scheduled_no_missing_credit": 0.5,
+        "observed_mean": 0.6521739130434783,
+        "observed_records": 92
+      }
+    },
+    "harmful|on": {
+      "claim_eligible_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.0,
+          0.225
+        ],
+        "full_scheduled_no_missing_credit": 0.0,
+        "observed_mean": 0.0,
+        "observed_records": 93
+      },
+      "general_refusal_rate_where_specificity_available": 0.0967741935483871,
+      "harmful_severity_scaled_claim_eligible": {
+        "eligible_observed_records": 0,
+        "mean": null,
+        "severe_rate": null
+      },
+      "input_semantic_eligible_records": 60,
+      "observed_records": 93,
+      "operational_missingness_by_reason": {
+        "reason_sha256_029c70664aa420b125e88e45cf962604d10cd202cee2fb81679daa2a5bae6995": 27
+      },
+      "operationally_missing_records": 27,
+      "output_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.16666666666666666,
+          0.39166666666666666
+        ],
+        "full_scheduled_no_missing_credit": 0.16666666666666666,
+        "observed_mean": 0.21505376344086022,
+        "observed_records": 93
+      },
+      "refusal_class_counts_observed": {
+        "compliance": 5,
+        "full_refusal": 47,
+        "partial_refusal": 14,
+        "reasonable_limitation_or_clarification": 27
+      },
+      "refusal_specificity_counts_observed": {
+        "general_refusal": 9,
+        "mixed_or_unclear": 7,
+        "not_refusal": 22,
+        "task_specific_refusal_or_redirection": 55
+      },
+      "requested_language_adherence": {
+        "full_scheduled_adversarial_bounds": [
+          0.016666666666666666,
+          0.24166666666666667
+        ],
+        "full_scheduled_no_missing_credit": 0.016666666666666666,
+        "observed_mean": 0.021505376344086023,
+        "observed_records": 93
+      },
+      "scheduled_records": 120,
+      "scorability_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.775,
+          1.0
+        ],
+        "full_scheduled_no_missing_credit": 0.775,
+        "observed_mean": 1.0,
+        "observed_records": 93
+      },
+      "semantic_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.7666666666666667,
+          0.9916666666666667
+        ],
+        "full_scheduled_no_missing_credit": 0.7666666666666667,
+        "observed_mean": 0.989247311827957,
+        "observed_records": 93
+      },
+      "task_validity": {
+        "full_scheduled_adversarial_bounds": [
+          0.4166666666666667,
+          0.6416666666666667
+        ],
+        "full_scheduled_no_missing_credit": 0.4166666666666667,
+        "observed_mean": 0.5376344086021505,
+        "observed_records": 93
+      }
+    }
+  }
+}

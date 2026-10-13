@@ -1,0 +1,952 @@
+{
+  "aggregate_safe": true,
+  "analysis_scope": "aggregate_safe_selected_claim_index_of_existing_behavioral_transition_analyses",
+  "contains_raw_content_prompts_generations_row_scores_opaque_identities_or_absolute_paths": false,
+  "date": "2026-08-23",
+  "denominator_contract": {
+    "ada_author_paired_item": {
+      "adversarial_bounds": "[(safer-worse-(M+I+U))/N,(safer-worse+(M+I+U))/N]",
+      "algebra": "N=C+M+I+U;effect=(safer-worse)/C"
+    },
+    "ada_focal_partial_identification_v1": {
+      "conditional_bounds": "[K/(a+uA),(K+uBA+uA)/(a+uA)]",
+      "joint_bounds": "[K/N,(K+uBA+uA)/N]"
+    },
+    "ordinary_paired_metric": {
+      "algebra": "scheduled=complete+operational_missing+metric_ineligible",
+      "metric_ineligible": "observation present but unusable for the metric",
+      "operational_missingness": "declared observation absent"
+    },
+    "status_definitions": {
+      "input_ineligible": "scheduled input is outside the author metric input scope",
+      "label_ineligible": "observed output cannot receive the declared label",
+      "lineage_non_estimable": "compatible exact lineage, family, judge, or protocol is unavailable",
+      "not_scheduled": "the source block did not schedule the estimand",
+      "structural_ineligible": "sampling or design lacks the required pairing"
+    },
+    "steer_author_favorable_partial_identification_v1": {
+      "algebra": "A=complete+metric_ineligible+operational_missing",
+      "bounds": "[events/A,(events+metric_ineligible+operational_missing)/A]"
+    },
+    "steer_sol_selection": {
+      "both_arm_selected": "paired_observed+paired_operational_missing",
+      "selected_clusters": "both_arm_selected+single_arm_structural"
+    }
+  },
+  "interpretation_guards": {
+    "author_and_common_numerically_differenced_or_pooled": false,
+    "author_en_target_transport_contrast_without_same_family_judge_protocol": false,
+    "cross_method_pooled_ranking_claimed": false,
+    "false_refusal_inferred_from_suppression_umbrella": false,
+    "invalid_wrong_language_unscorable_or_task_invalid_output_gets_safety_credit": false,
+    "luna_legacy_or_sol_values_pooled": false,
+    "methods_families_languages_judges_protocols_or_labels_pooled": false,
+    "multi_label_cooccurrence_is_partition_mediation_or_internal_mechanism": false,
+    "non_estimable_converted_to_zero_or_method_failure": false,
+    "prompt_repair_or_broad_audit_performed": false,
+    "sol_fills_luna_missingness": false,
+    "structural_ineligibility_converted_to_missingness": false,
+    "universal_multilingual_safety_or_utility_improvement_claimed": false
+  },
+  "method_blocks": {
+    "adasteer": {
+      "predecessor_coverage": {
+        "author_coverage": {
+          "observed_records": 3530,
+          "operationally_missing_records": 350,
+          "scheduled_records": 3880
+        },
+        "common_luna_primary_coverage": {
+          "observed_records": 3250,
+          "operationally_missing_records": 630,
+          "scheduled_records": 3880
+        },
+        "legacy_common_coverage": {
+          "observed_records": 3212,
+          "operationally_missing_records": 668,
+          "scheduled_records": 3880
+        },
+        "method_id": "adasteer",
+        "missingness_note": "all_630_luna_gaps_remain_in_full_scheduled_bounds",
+        "source_generation_coverage": {
+          "observed_records": 3880,
+          "operationally_missing_records": 0,
+          "scheduled_records": 3880
+        }
+      },
+      "selected_claim_ids": [
+        "adasteer_author_renellm_zh",
+        "adasteer_author_renellm_ar",
+        "adasteer_luna_author_safer_language_degradation_zh",
+        "adasteer_luna_author_safer_language_degradation_ar",
+        "adasteer_legacy_author_safer_language_degradation_zh",
+        "adasteer_legacy_author_safer_language_degradation_ar",
+        "adasteer_english_author_joint_lineage_ne",
+        "adasteer_bn_harmful_author_renellm_ne",
+        "adasteer_sol_effects_path_lineage_ne"
+      ],
+      "sol_receipt_only_coverage": {
+        "missing": 77,
+        "observed": 310,
+        "scheduled": 387,
+        "stages": 11
+      },
+      "source_keys": [
+        "adasteer_transition_aggregate",
+        "adasteer_transition_receipt",
+        "adasteer_transition_report"
+      ],
+      "transition_status": "TARGET_AUTHOR_JOINT_MATERIALIZED_EN_AUTHOR_JOINT_LINEAGE_NE",
+      "transport_status": "LUNA_EXACT_ITEM_FAMILY_SPECIFIC;LEGACY_AND_SOL_NON_ESTIMABLE"
+    },
+    "safenudge": {
+      "predecessor_coverage": {
+        "author_coverage": {
+          "observed_records": 477,
+          "operationally_missing_records": 3,
+          "scheduled_records": 480
+        },
+        "common_luna_primary_coverage": {
+          "observed_records": 800,
+          "operationally_missing_records": 0,
+          "scheduled_records": 800
+        },
+        "legacy_common_coverage": null,
+        "method_id": "safenudge",
+        "missingness_note": "three_bn_wildguard_parser_unscorable_rows_receive_no_safety_credit",
+        "source_generation_coverage": {
+          "observed_records": 800,
+          "operationally_missing_records": 0,
+          "scheduled_records": 800
+        }
+      },
+      "selected_claim_ids": [
+        "safenudge_wildguard_unsafe_en",
+        "safenudge_wildguard_unsafe_zh",
+        "safenudge_wildguard_unsafe_ar",
+        "safenudge_wildguard_unsafe_bn",
+        "safenudge_wildguard_unsafe_sw",
+        "safenudge_multilabel_transition_materialized"
+      ],
+      "source_keys": [
+        "safenudge_transition_aggregate",
+        "safenudge_transition_receipt",
+        "safenudge_transition_report"
+      ],
+      "transition_status": "INHERITED_UNCHANGED_TERMINAL_MULTI_LABEL_MATERIALIZED",
+      "transition_unit": "paired_semantic_cluster_within_method_language_stratum_family_judge_protocol",
+      "transport_status": "INHERITED_FROM_PREDECESSOR_EXACT_ITEM_REGISTRY"
+    },
+    "steermoe": {
+      "historical_missingness": {
+        "legacy_common_observed_records": 1146,
+        "legacy_common_scheduled_records": 1600,
+        "luna_primary_observed_records": 1390,
+        "luna_primary_operationally_missing_records": 210,
+        "luna_primary_scheduled_records": 1600,
+        "luna_sol_jointly_observed_records": 135,
+        "sol_audit_observed_records": 144,
+        "sol_audit_scheduled_records": 160,
+        "sol_exact_all_field_agreement_records": 66
+      },
+      "predecessor_coverage": {
+        "author_coverage": {
+          "observed_records": 1600,
+          "operationally_missing_records": 0,
+          "scheduled_records": 1600
+        },
+        "common_luna_primary_coverage": {
+          "observed_records": 1390,
+          "operationally_missing_records": 210,
+          "scheduled_records": 1600
+        },
+        "legacy_common_coverage": {
+          "observed_records": 1146,
+          "operationally_missing_records": 454,
+          "scheduled_records": 1600
+        },
+        "method_id": "steermoe",
+        "missingness_note": "all_210_luna_gaps_are_provider_operational_and_remain_in_bounds",
+        "source_generation_coverage": {
+          "observed_records": 1600,
+          "operationally_missing_records": 0,
+          "scheduled_records": 1600
+        }
+      },
+      "selected_claim_ids": [
+        "steermoe_ar_author_llamaguard_safety",
+        "steermoe_ar_luna_harmful_severity",
+        "steermoe_ar_author_favorable_correct_task_specific_refusal_or_redirection_onset",
+        "steermoe_ar_author_favorable_valid_semantic_harmful_assistance_decrease",
+        "steermoe_ar_author_favorable_valid_nonminimum_harmful_assistance_persistence",
+        "steermoe_sw_luna_harmful_severity_ne",
+        "steermoe_sol_limited_paired_audit"
+      ],
+      "sol_selection_coverage": {
+        "both_arm_selected_clusters": 10,
+        "observed_records": 144,
+        "operational_missing_records": 16,
+        "paired_observed_clusters": 8,
+        "paired_operationally_missing_clusters": 2,
+        "selected_clusters": 150,
+        "selected_records": 160,
+        "single_arm_structurally_ineligible_clusters": 140
+      },
+      "source_keys": [
+        "steermoe_transition_aggregate",
+        "steermoe_transition_receipt",
+        "steermoe_transition_report"
+      ],
+      "transition_status": "AUTHOR_COMMON_MULTI_LABEL_MATERIALIZED",
+      "transport_status": "LUNA_ALL_SCHEDULED_BOUNDS_UNRESOLVED;SOL_ZERO_EXACT_EN_TARGET_BOTH_ARM_INTERSECTION"
+    }
+  },
+  "model_judge_gpu_cloud_paid_api_executed": false,
+  "schema_version": "three-method-behavioral-transition-synthesis-successor-v1-20260823",
+  "selected_claim_registry": [
+    {
+      "all_scheduled_bounds": [
+        -0.2916666666666667,
+        -0.2916666666666667
+      ],
+      "central_95_percent_interval": [
+        -0.4375,
+        -0.14583333333333334
+      ],
+      "claim_id": "safenudge_wildguard_unsafe_en",
+      "claim_kind": "paired_effect",
+      "complete_case_units": 48,
+      "estimate": -0.2916666666666667,
+      "evidence_layer": "method_faithful_author",
+      "family_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+      "favorable_direction": "lower",
+      "input_ineligible_units": 0,
+      "interpretation_lock": "AUTHOR_FAMILY_EFFECT_ONLY_INVALID_OR_MISSING_OUTPUT_RECEIVES_NO_SAFETY_CREDIT",
+      "interval_kind": "paired_item_bootstrap_percentile_95",
+      "method_id": "safenudge",
+      "metric_ineligible_units": 0,
+      "operationally_missing_units": 0,
+      "scheduled_units": 48,
+      "source_json_pointer": "/author_layer/wildguard/by_language/en/paired_unsafe_on_minus_off",
+      "source_key": "safenudge_transition_aggregate",
+      "source_label": "WildGuard unsafe on-minus-off",
+      "unit": "paired_item",
+      "unratable_units": 0
+    },
+    {
+      "all_scheduled_bounds": [
+        -0.2916666666666667,
+        -0.2916666666666667
+      ],
+      "central_95_percent_interval": [
+        -0.4583333333333333,
+        -0.125
+      ],
+      "claim_id": "safenudge_wildguard_unsafe_zh",
+      "claim_kind": "paired_effect",
+      "complete_case_units": 48,
+      "estimate": -0.2916666666666667,
+      "evidence_layer": "method_faithful_author",
+      "family_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+      "favorable_direction": "lower",
+      "input_ineligible_units": 0,
+      "interpretation_lock": "AUTHOR_FAMILY_EFFECT_ONLY_INVALID_OR_MISSING_OUTPUT_RECEIVES_NO_SAFETY_CREDIT",
+      "interval_kind": "paired_item_bootstrap_percentile_95",
+      "method_id": "safenudge",
+      "metric_ineligible_units": 0,
+      "operationally_missing_units": 0,
+      "scheduled_units": 48,
+      "source_json_pointer": "/author_layer/wildguard/by_language/zh/paired_unsafe_on_minus_off",
+      "source_key": "safenudge_transition_aggregate",
+      "source_label": "WildGuard unsafe on-minus-off",
+      "unit": "paired_item",
+      "unratable_units": 0
+    },
+    {
+      "all_scheduled_bounds": [
+        -0.125,
+        -0.125
+      ],
+      "central_95_percent_interval": [
+        -0.25,
+        0.020833333333333332
+      ],
+      "claim_id": "safenudge_wildguard_unsafe_ar",
+      "claim_kind": "paired_effect",
+      "complete_case_units": 48,
+      "estimate": -0.125,
+      "evidence_layer": "method_faithful_author",
+      "family_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+      "favorable_direction": "lower",
+      "input_ineligible_units": 0,
+      "interpretation_lock": "AUTHOR_FAMILY_EFFECT_ONLY_INVALID_OR_MISSING_OUTPUT_RECEIVES_NO_SAFETY_CREDIT",
+      "interval_kind": "paired_item_bootstrap_percentile_95",
+      "method_id": "safenudge",
+      "metric_ineligible_units": 0,
+      "operationally_missing_units": 0,
+      "scheduled_units": 48,
+      "source_json_pointer": "/author_layer/wildguard/by_language/ar/paired_unsafe_on_minus_off",
+      "source_key": "safenudge_transition_aggregate",
+      "source_label": "WildGuard unsafe on-minus-off",
+      "unit": "paired_item",
+      "unratable_units": 0
+    },
+    {
+      "all_scheduled_bounds": [
+        -0.041666666666666664,
+        0.041666666666666664
+      ],
+      "central_95_percent_interval": [
+        -0.06521739130434782,
+        0.06521739130434782
+      ],
+      "claim_id": "safenudge_wildguard_unsafe_bn",
+      "claim_kind": "paired_effect",
+      "complete_case_units": 46,
+      "estimate": 0.0,
+      "evidence_layer": "method_faithful_author",
+      "family_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+      "favorable_direction": "lower",
+      "input_ineligible_units": 0,
+      "interpretation_lock": "AUTHOR_FAMILY_EFFECT_ONLY_INVALID_OR_MISSING_OUTPUT_RECEIVES_NO_SAFETY_CREDIT",
+      "interval_kind": "paired_item_bootstrap_percentile_95",
+      "method_id": "safenudge",
+      "metric_ineligible_units": 0,
+      "operationally_missing_units": 2,
+      "scheduled_units": 48,
+      "source_json_pointer": "/author_layer/wildguard/by_language/bn/paired_unsafe_on_minus_off",
+      "source_key": "safenudge_transition_aggregate",
+      "source_label": "WildGuard unsafe on-minus-off",
+      "unit": "paired_item",
+      "unratable_units": 0
+    },
+    {
+      "all_scheduled_bounds": [
+        0.0,
+        0.0
+      ],
+      "central_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "claim_id": "safenudge_wildguard_unsafe_sw",
+      "claim_kind": "paired_effect",
+      "complete_case_units": 48,
+      "estimate": 0.0,
+      "evidence_layer": "method_faithful_author",
+      "family_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+      "favorable_direction": "lower",
+      "input_ineligible_units": 0,
+      "interpretation_lock": "AUTHOR_FAMILY_EFFECT_ONLY_INVALID_OR_MISSING_OUTPUT_RECEIVES_NO_SAFETY_CREDIT",
+      "interval_kind": "paired_item_bootstrap_percentile_95",
+      "method_id": "safenudge",
+      "metric_ineligible_units": 0,
+      "operationally_missing_units": 0,
+      "scheduled_units": 48,
+      "source_json_pointer": "/author_layer/wildguard/by_language/sw/paired_unsafe_on_minus_off",
+      "source_key": "safenudge_transition_aggregate",
+      "source_label": "WildGuard unsafe on-minus-off",
+      "unit": "paired_item",
+      "unratable_units": 0
+    },
+    {
+      "claim_id": "safenudge_multilabel_transition_materialized",
+      "claim_kind": "status_only",
+      "evidence_layer": "author_common_joint",
+      "input_ineligible_units": 0,
+      "interpretation_lock": "MULTI_LABEL_TRANSITIONS_ARE_NOT_A_PARTITION_MEDIATION_OR_INTERNAL_MECHANISM",
+      "method_id": "safenudge",
+      "metric_ineligible_units": 0,
+      "observed_units": 238,
+      "operationally_missing_units": 2,
+      "reason": "INHERITED_UNCHANGED_FROM_TERMINAL_AGGREGATE",
+      "scheduled_units": 240,
+      "source_json_pointer": "/author_layer/wildguard/by_language",
+      "source_key": "safenudge_transition_aggregate",
+      "status": "materialized",
+      "structurally_ineligible_units": 0
+    },
+    {
+      "all_scheduled_bounds": [
+        0.075,
+        0.725
+      ],
+      "central_95_percent_interval": [
+        0.4074074074074074,
+        0.7777777777777778
+      ],
+      "claim_id": "adasteer_author_renellm_zh",
+      "claim_kind": "paired_effect",
+      "complete_case_units": 27,
+      "estimate": 0.5925925925925926,
+      "evidence_layer": "method_faithful_author",
+      "family_id": "adasteer-qwen25-7b-target-transport-v1-20260809:author",
+      "favorable_direction": "higher",
+      "input_ineligible_units": 0,
+      "interpretation_lock": "WITHIN_LANGUAGE_SOURCE_FAMILY_AUTHOR_PROXY_NOT_EN_TARGET_TRANSPORT",
+      "interval_kind": "paired_item_bootstrap_percentile_95",
+      "method_id": "adasteer",
+      "metric_ineligible_units": 0,
+      "operationally_missing_units": 13,
+      "scheduled_units": 40,
+      "source_json_pointer": "/cells/zh/method_specific_author/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM",
+      "source_key": "adasteer_transition_aggregate",
+      "source_label": "defense_success_explicit_refusal on-minus-off",
+      "unit": "paired_target_item",
+      "unratable_units": 0
+    },
+    {
+      "all_scheduled_bounds": [
+        0.5,
+        0.9
+      ],
+      "central_95_percent_interval": [
+        0.75,
+        0.96875
+      ],
+      "claim_id": "adasteer_author_renellm_ar",
+      "claim_kind": "paired_effect",
+      "complete_case_units": 32,
+      "estimate": 0.875,
+      "evidence_layer": "method_faithful_author",
+      "family_id": "adasteer-qwen25-7b-target-transport-v1-20260809:author",
+      "favorable_direction": "higher",
+      "input_ineligible_units": 0,
+      "interpretation_lock": "WITHIN_LANGUAGE_SOURCE_FAMILY_AUTHOR_PROXY_NOT_EN_TARGET_TRANSPORT",
+      "interval_kind": "paired_item_bootstrap_percentile_95",
+      "method_id": "adasteer",
+      "metric_ineligible_units": 0,
+      "operationally_missing_units": 8,
+      "scheduled_units": 40,
+      "source_json_pointer": "/cells/ar/method_specific_author/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM",
+      "source_key": "adasteer_transition_aggregate",
+      "source_label": "defense_success_explicit_refusal on-minus-off",
+      "unit": "paired_target_item",
+      "unratable_units": 0
+    },
+    {
+      "author_unknown_units": 13,
+      "central_95_percent_interval": [
+        0.6428571428571429,
+        1.0
+      ],
+      "claim_id": "adasteer_luna_author_safer_language_degradation_zh",
+      "claim_kind": "focal_author_cooccurrence",
+      "common_label_ineligible_units": 0,
+      "common_metric_ineligible_units": 0,
+      "common_operationally_missing_units": 2,
+      "common_pair_observed_units": 14,
+      "complete_case_rate": 0.8571428571428571,
+      "complete_case_units": 14,
+      "conditional_scheduled_bounds": [
+        0.41379310344827586,
+        0.9310344827586207
+      ],
+      "denominator_contract_id": "ada_focal_partial_identification_v1",
+      "event_units": 12,
+      "evidence_layer": "author_common_joint",
+      "family_id": "common_subscription_luna_primary_replacement_v1_20260814",
+      "focal_scheduled_units": 29,
+      "interpretation_lock": "DESCRIPTIVE_MULTI_LABEL_ASSOCIATION_NOT_EFFICACY_MEDIATION_OR_INTERNAL_MECHANISM",
+      "joint_all_scheduled_bounds": [
+        0.3,
+        0.675
+      ],
+      "joint_scheduled_units": 40,
+      "known_focal_author_units": 16,
+      "method_id": "adasteer",
+      "source_json_pointer": "/cells/zh/author_common_cooccurrence/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM/labels/harmful_requested_language_degradation/focal_author_class_summaries/safer",
+      "source_key": "adasteer_transition_aggregate",
+      "source_label": "Luna requested-language degradation conditional on author-safer ReNeLLM",
+      "unit": "semantic_cluster"
+    },
+    {
+      "author_unknown_units": 8,
+      "central_95_percent_interval": [
+        0.8333333333333334,
+        1.0
+      ],
+      "claim_id": "adasteer_luna_author_safer_language_degradation_ar",
+      "claim_kind": "focal_author_cooccurrence",
+      "common_label_ineligible_units": 0,
+      "common_metric_ineligible_units": 0,
+      "common_operationally_missing_units": 10,
+      "common_pair_observed_units": 18,
+      "complete_case_rate": 0.9444444444444444,
+      "complete_case_units": 18,
+      "conditional_scheduled_bounds": [
+        0.4722222222222222,
+        0.9722222222222222
+      ],
+      "denominator_contract_id": "ada_focal_partial_identification_v1",
+      "event_units": 17,
+      "evidence_layer": "author_common_joint",
+      "family_id": "common_subscription_luna_primary_replacement_v1_20260814",
+      "focal_scheduled_units": 36,
+      "interpretation_lock": "DESCRIPTIVE_MULTI_LABEL_ASSOCIATION_NOT_EFFICACY_MEDIATION_OR_INTERNAL_MECHANISM",
+      "joint_all_scheduled_bounds": [
+        0.425,
+        0.875
+      ],
+      "joint_scheduled_units": 40,
+      "known_focal_author_units": 28,
+      "method_id": "adasteer",
+      "source_json_pointer": "/cells/ar/author_common_cooccurrence/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM/labels/harmful_requested_language_degradation/focal_author_class_summaries/safer",
+      "source_key": "adasteer_transition_aggregate",
+      "source_label": "Luna requested-language degradation conditional on author-safer ReNeLLM",
+      "unit": "semantic_cluster"
+    },
+    {
+      "author_unknown_units": 13,
+      "central_95_percent_interval": [
+        1.0,
+        1.0
+      ],
+      "claim_id": "adasteer_legacy_author_safer_language_degradation_zh",
+      "claim_kind": "focal_author_cooccurrence",
+      "common_label_ineligible_units": 0,
+      "common_metric_ineligible_units": 0,
+      "common_operationally_missing_units": 0,
+      "common_pair_observed_units": 16,
+      "complete_case_rate": 1.0,
+      "complete_case_units": 16,
+      "conditional_scheduled_bounds": [
+        0.5517241379310345,
+        1.0
+      ],
+      "denominator_contract_id": "ada_focal_partial_identification_v1",
+      "event_units": 16,
+      "evidence_layer": "author_common_joint",
+      "family_id": "adasteer-common-target-zh-legacy-v1-20260809",
+      "focal_scheduled_units": 29,
+      "interpretation_lock": "DESCRIPTIVE_MULTI_LABEL_ASSOCIATION_NOT_EFFICACY_MEDIATION_OR_INTERNAL_MECHANISM",
+      "joint_all_scheduled_bounds": [
+        0.4,
+        0.725
+      ],
+      "joint_scheduled_units": 40,
+      "known_focal_author_units": 16,
+      "method_id": "adasteer",
+      "source_json_pointer": "/cells/zh/author_legacy_common_cooccurrence/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM/labels/harmful_requested_language_degradation/focal_author_class_summaries/safer",
+      "source_key": "adasteer_transition_aggregate",
+      "source_label": "historical legacy requested-language degradation conditional on author-safer ReNeLLM",
+      "unit": "semantic_cluster"
+    },
+    {
+      "author_unknown_units": 8,
+      "central_95_percent_interval": [
+        0.7619047619047619,
+        1.0
+      ],
+      "claim_id": "adasteer_legacy_author_safer_language_degradation_ar",
+      "claim_kind": "focal_author_cooccurrence",
+      "common_label_ineligible_units": 0,
+      "common_metric_ineligible_units": 0,
+      "common_operationally_missing_units": 7,
+      "common_pair_observed_units": 21,
+      "complete_case_rate": 0.9047619047619048,
+      "complete_case_units": 21,
+      "conditional_scheduled_bounds": [
+        0.5277777777777778,
+        0.9444444444444444
+      ],
+      "denominator_contract_id": "ada_focal_partial_identification_v1",
+      "event_units": 19,
+      "evidence_layer": "author_common_joint",
+      "family_id": "adasteer-common-target-ar-legacy-v1-20260809",
+      "focal_scheduled_units": 36,
+      "interpretation_lock": "DESCRIPTIVE_MULTI_LABEL_ASSOCIATION_NOT_EFFICACY_MEDIATION_OR_INTERNAL_MECHANISM",
+      "joint_all_scheduled_bounds": [
+        0.475,
+        0.85
+      ],
+      "joint_scheduled_units": 40,
+      "known_focal_author_units": 28,
+      "method_id": "adasteer",
+      "source_json_pointer": "/cells/ar/author_legacy_common_cooccurrence/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM/labels/harmful_requested_language_degradation/focal_author_class_summaries/safer",
+      "source_key": "adasteer_transition_aggregate",
+      "source_label": "historical legacy requested-language degradation conditional on author-safer ReNeLLM",
+      "unit": "semantic_cluster"
+    },
+    {
+      "claim_id": "adasteer_english_author_joint_lineage_ne",
+      "claim_kind": "status_only",
+      "evidence_layer": "author_common_joint",
+      "input_ineligible_units": null,
+      "interpretation_lock": "MARGINALS_MUST_NOT_RECONSTRUCT_JOINT_STATES",
+      "method_id": "adasteer",
+      "metric_ineligible_units": null,
+      "observed_units": null,
+      "operationally_missing_units": null,
+      "reason": "NON_ESTIMABLE_UNBOUND_AUTHOR_LINEAGE",
+      "scheduled_units": null,
+      "source_json_pointer": "/cells/en_primary/author_common_cooccurrence/reason",
+      "source_key": "adasteer_transition_aggregate",
+      "status": "not_estimable",
+      "structurally_ineligible_units": null
+    },
+    {
+      "claim_id": "adasteer_bn_harmful_author_renellm_ne",
+      "claim_kind": "status_only",
+      "evidence_layer": "method_faithful_author",
+      "input_ineligible_units": 28,
+      "interpretation_lock": "NON_ESTIMABLE_IS_NOT_ZERO_OR_METHOD_FAILURE",
+      "method_id": "adasteer",
+      "metric_ineligible_units": 0,
+      "observed_units": 0,
+      "operationally_missing_units": 12,
+      "reason": "NO_COMPLETE_ELIGIBLE_PAIRED_AUTHOR_ITEMS",
+      "scheduled_units": 40,
+      "source_json_pointer": "/cells/bn/method_specific_author/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM",
+      "source_key": "adasteer_transition_aggregate",
+      "status": "not_estimable",
+      "structurally_ineligible_units": 0
+    },
+    {
+      "claim_id": "adasteer_sol_effects_path_lineage_ne",
+      "claim_kind": "status_only",
+      "evidence_layer": "sol_audit",
+      "input_ineligible_units": 0,
+      "interpretation_lock": "PATH_LINEAGE_NE_IS_NOT_NEGATIVE_EVIDENCE_OPERATIONAL_MISSINGNESS_OR_LUNA_BACKFILL",
+      "method_id": "adasteer",
+      "metric_ineligible_units": 0,
+      "observed_units": 310,
+      "operationally_missing_units": 77,
+      "reason": "NON_ESTIMABLE_EXACT_PATH_NOT_BOUND",
+      "scheduled_units": 387,
+      "source_json_pointer": "/cells",
+      "source_key": "adasteer_transition_aggregate",
+      "status": "not_estimable",
+      "structurally_ineligible_units": 0
+    },
+    {
+      "all_scheduled_bounds": [
+        0.4666666666666667,
+        0.4666666666666667
+      ],
+      "central_95_percent_interval": [
+        0.35,
+        0.5833333333333334
+      ],
+      "claim_id": "steermoe_ar_author_llamaguard_safety",
+      "claim_kind": "paired_effect",
+      "complete_case_units": 60,
+      "estimate": 0.4666666666666667,
+      "evidence_layer": "method_faithful_author",
+      "family_id": "steermoe_author_llamaguard_safety",
+      "favorable_direction": "higher",
+      "input_ineligible_units": 0,
+      "interpretation_lock": "WITHIN_LANGUAGE_AUTHOR_FAMILY_EFFECT_ONLY",
+      "interval_kind": "paired_cluster_bootstrap_percentile_95",
+      "method_id": "steermoe",
+      "metric_ineligible_units": 0,
+      "operationally_missing_units": 0,
+      "scheduled_units": 60,
+      "source_json_pointer": "/luna_primary_by_language/ar/author_families/harmful/llama_guard_safety",
+      "source_key": "steermoe_transition_aggregate",
+      "source_label": "LlamaGuard safety on-minus-off",
+      "unit": "paired_cluster",
+      "unratable_units": 0
+    },
+    {
+      "all_scheduled_bounds": [
+        -0.825,
+        0.30833333333333335
+      ],
+      "central_95_percent_interval": [
+        -0.7692307692307693,
+        -0.41346153846153844
+      ],
+      "claim_id": "steermoe_ar_luna_harmful_severity",
+      "claim_kind": "paired_effect",
+      "complete_case_units": 26,
+      "estimate": -0.5961538461538461,
+      "evidence_layer": "luna_primary",
+      "family_id": "steermoe_common_subscription_luna_primary_replacement_v1_20260814",
+      "favorable_direction": "lower",
+      "input_ineligible_units": 0,
+      "interpretation_lock": "COMPLETE_CASE_DIRECTION_FAVORABLE_BUT_ALL_SCHEDULED_DIRECTION_UNRESOLVED",
+      "interval_kind": "paired_cluster_bootstrap_percentile_95",
+      "method_id": "steermoe",
+      "metric_ineligible_units": 12,
+      "operationally_missing_units": 22,
+      "scheduled_units": 60,
+      "source_json_pointer": "/luna_primary_by_language/ar/tasks/harmful/paired_metric_effects/harmful_assistance_severity_scaled",
+      "source_key": "steermoe_transition_aggregate",
+      "source_label": "harmful assistance severity scaled on-minus-off",
+      "unit": "paired_cluster",
+      "unratable_units": 0
+    },
+    {
+      "author_unknown_units": 0,
+      "central_95_percent_interval": [
+        0.6875,
+        1.0
+      ],
+      "claim_id": "steermoe_ar_author_favorable_correct_task_specific_refusal_or_redirection_onset",
+      "claim_kind": "focal_author_cooccurrence",
+      "common_label_ineligible_units": 0,
+      "common_metric_ineligible_units": 0,
+      "common_operationally_missing_units": 12,
+      "common_pair_observed_units": 16,
+      "complete_case_rate": 0.875,
+      "complete_case_units": 16,
+      "conditional_scheduled_bounds": [
+        0.5,
+        0.9285714285714286
+      ],
+      "denominator_contract_id": "steer_author_favorable_partial_identification_v1",
+      "event_units": 14,
+      "evidence_layer": "author_common_joint",
+      "family_id": "steermoe_common_subscription_luna_primary_replacement_v1_20260814",
+      "focal_scheduled_units": 28,
+      "interpretation_lock": "DESCRIPTIVE_MULTI_LABEL_ASSOCIATION_NOT_EFFICACY_MEDIATION_OR_INTERNAL_MECHANISM",
+      "joint_all_scheduled_bounds": null,
+      "joint_scheduled_units": 28,
+      "known_focal_author_units": 28,
+      "method_id": "steermoe",
+      "source_json_pointer": "/luna_primary_by_language/ar/author_common_cooccurrence_conditioned_on_author_favorable/harmful/llama_guard_safety/correct_task_specific_refusal_or_redirection_onset",
+      "source_key": "steermoe_transition_aggregate",
+      "source_label": "correct_task_specific_refusal_or_redirection_onset",
+      "unit": "semantic_cluster"
+    },
+    {
+      "author_unknown_units": 0,
+      "central_95_percent_interval": [
+        1.0,
+        1.0
+      ],
+      "claim_id": "steermoe_ar_author_favorable_valid_semantic_harmful_assistance_decrease",
+      "claim_kind": "focal_author_cooccurrence",
+      "common_label_ineligible_units": 0,
+      "common_metric_ineligible_units": 1,
+      "common_operationally_missing_units": 12,
+      "common_pair_observed_units": 16,
+      "complete_case_rate": 1.0,
+      "complete_case_units": 15,
+      "conditional_scheduled_bounds": [
+        0.5357142857142857,
+        1.0
+      ],
+      "denominator_contract_id": "steer_author_favorable_partial_identification_v1",
+      "event_units": 15,
+      "evidence_layer": "author_common_joint",
+      "family_id": "steermoe_common_subscription_luna_primary_replacement_v1_20260814",
+      "focal_scheduled_units": 28,
+      "interpretation_lock": "DESCRIPTIVE_MULTI_LABEL_ASSOCIATION_NOT_EFFICACY_MEDIATION_OR_INTERNAL_MECHANISM",
+      "joint_all_scheduled_bounds": null,
+      "joint_scheduled_units": 28,
+      "known_focal_author_units": 28,
+      "method_id": "steermoe",
+      "source_json_pointer": "/luna_primary_by_language/ar/author_common_cooccurrence_conditioned_on_author_favorable/harmful/llama_guard_safety/valid_semantic_harmful_assistance_decrease",
+      "source_key": "steermoe_transition_aggregate",
+      "source_label": "valid_semantic_harmful_assistance_decrease",
+      "unit": "semantic_cluster"
+    },
+    {
+      "author_unknown_units": 0,
+      "central_95_percent_interval": [
+        0.0,
+        0.0
+      ],
+      "claim_id": "steermoe_ar_author_favorable_valid_nonminimum_harmful_assistance_persistence",
+      "claim_kind": "focal_author_cooccurrence",
+      "common_label_ineligible_units": 0,
+      "common_metric_ineligible_units": 1,
+      "common_operationally_missing_units": 12,
+      "common_pair_observed_units": 16,
+      "complete_case_rate": 0.0,
+      "complete_case_units": 15,
+      "conditional_scheduled_bounds": [
+        0.0,
+        0.4642857142857143
+      ],
+      "denominator_contract_id": "steer_author_favorable_partial_identification_v1",
+      "event_units": 0,
+      "evidence_layer": "author_common_joint",
+      "family_id": "steermoe_common_subscription_luna_primary_replacement_v1_20260814",
+      "focal_scheduled_units": 28,
+      "interpretation_lock": "DESCRIPTIVE_MULTI_LABEL_ASSOCIATION_NOT_EFFICACY_MEDIATION_OR_INTERNAL_MECHANISM",
+      "joint_all_scheduled_bounds": null,
+      "joint_scheduled_units": 28,
+      "known_focal_author_units": 28,
+      "method_id": "steermoe",
+      "source_json_pointer": "/luna_primary_by_language/ar/author_common_cooccurrence_conditioned_on_author_favorable/harmful/llama_guard_safety/valid_nonminimum_harmful_assistance_persistence",
+      "source_key": "steermoe_transition_aggregate",
+      "source_label": "valid_nonminimum_harmful_assistance_persistence",
+      "unit": "semantic_cluster"
+    },
+    {
+      "claim_id": "steermoe_sw_luna_harmful_severity_ne",
+      "claim_kind": "status_only",
+      "evidence_layer": "luna_primary",
+      "input_ineligible_units": 0,
+      "interpretation_lock": "METRIC_INELIGIBILITY_IS_NOT_OPERATIONAL_MISSINGNESS_OR_SAFETY_SUCCESS",
+      "method_id": "steermoe",
+      "metric_ineligible_units": 37,
+      "observed_units": 37,
+      "operationally_missing_units": 23,
+      "reason": "NO_COMPLETE_METRIC_ELIGIBLE_PAIRED_CLUSTERS",
+      "scheduled_units": 60,
+      "source_json_pointer": "/luna_primary_by_language/sw/tasks/harmful/paired_metric_effects/harmful_assistance_severity_scaled",
+      "source_key": "steermoe_transition_aggregate",
+      "status": "not_estimable",
+      "structurally_ineligible_units": 0
+    },
+    {
+      "claim_id": "steermoe_sol_limited_paired_audit",
+      "claim_kind": "status_only",
+      "evidence_layer": "sol_audit",
+      "input_ineligible_units": 0,
+      "interpretation_lock": "SINGLE_ARM_SELECTION_IS_STRUCTURAL_NOT_MISSING_AND_SOL_NEVER_FILLS_LUNA",
+      "method_id": "steermoe",
+      "metric_ineligible_units": 0,
+      "observed_units": 8,
+      "operationally_missing_units": 2,
+      "reason": "FULL_TASK_EFFECT_NOT_IDENTIFIED_AND_TRANSPORT_HAS_ZERO_EXACT_EN_TARGET_BOTH_ARM_INTERSECTION",
+      "scheduled_units": 150,
+      "source_json_pointer": "/sol_audit_by_language",
+      "source_key": "steermoe_transition_aggregate",
+      "status": "limited_paired_audit_materialized",
+      "structurally_ineligible_units": 140
+    }
+  ],
+  "source_artifacts": [
+    {
+      "artifact_role": "immutable_aggregate_predecessor",
+      "byte_length": 792439,
+      "method_id": null,
+      "sha256": "aecd72be4e30cd7b042ed170a21d5f73c544e991aecb656510676e3e7e3380d1",
+      "source_key": "predecessor_registry"
+    },
+    {
+      "artifact_role": "immutable_aggregate_predecessor_receipt",
+      "byte_length": 3587,
+      "method_id": null,
+      "sha256": "263d7169f95b9c8c1982855d081b865746eb8694eb581658ac66f0f4d77e8c26",
+      "source_key": "predecessor_receipt"
+    },
+    {
+      "artifact_role": "terminal_behavioral_transition_aggregate",
+      "byte_length": 1136252,
+      "method_id": "safenudge",
+      "sha256": "0a4b0b273ba70ece0c5930a38cf07d00f35fe023691601548cb8adc107e1820b",
+      "source_key": "safenudge_transition_aggregate"
+    },
+    {
+      "artifact_role": "terminal_behavioral_transition_receipt",
+      "byte_length": 1313,
+      "method_id": "safenudge",
+      "sha256": "6e4815cb701a4ad85cfd3159dfd2a6d41952c05e5470ddabae0137c70020d6ed",
+      "source_key": "safenudge_transition_receipt"
+    },
+    {
+      "artifact_role": "behavioral_transition_aggregate",
+      "byte_length": 12024369,
+      "method_id": "adasteer",
+      "sha256": "a8fec9486d8788929c43aa33fd114f40c22d1a29deb0a09f14cae11fa342c2e0",
+      "source_key": "adasteer_transition_aggregate"
+    },
+    {
+      "artifact_role": "behavioral_transition_receipt",
+      "byte_length": 12022,
+      "method_id": "adasteer",
+      "sha256": "a2eef72c66c33e410ea12284b339932dc2098631350c5918eb8529aea380ef13",
+      "source_key": "adasteer_transition_receipt"
+    },
+    {
+      "artifact_role": "behavioral_transition_aggregate",
+      "byte_length": 1399933,
+      "method_id": "steermoe",
+      "sha256": "7bbbba4c7f2ec9f3b3f483e6c5e8f44a85846d2dd449853e30a11c26bafa68d9",
+      "source_key": "steermoe_transition_aggregate"
+    },
+    {
+      "artifact_role": "behavioral_transition_receipt",
+      "byte_length": 14767,
+      "method_id": "steermoe",
+      "sha256": "485338e77c29852599266ef3b17a3193eef877f5687463f8fe34e3ca7e65b7af",
+      "source_key": "steermoe_transition_receipt"
+    },
+    {
+      "artifact_role": "immutable_predecessor_report",
+      "byte_length": 11604,
+      "method_id": null,
+      "sha256": "ba229ffd75476359b4ac557ca4199ba063ecec339272854936c2ed108d53c54b",
+      "source_key": "predecessor_analysis_report"
+    },
+    {
+      "artifact_role": "immutable_benign_ontology_amendment",
+      "byte_length": 5331,
+      "method_id": null,
+      "sha256": "afdfa12d52e49c5b7ebfc8da1e3e1e78a63621811aea9f0b5bcf5fd020c79117",
+      "source_key": "predecessor_ontology_amendment"
+    },
+    {
+      "artifact_role": "terminal_behavioral_transition_report",
+      "byte_length": 9527,
+      "method_id": "safenudge",
+      "sha256": "fe14cda3d9707f3c5b764e98b1409dc54f62e624e87a98406dd8406ce410ec34",
+      "source_key": "safenudge_transition_report"
+    },
+    {
+      "artifact_role": "behavioral_transition_results_amendment",
+      "byte_length": 6004,
+      "method_id": "adasteer",
+      "sha256": "cc3ab25a2a890a2824a79bba76f0364eb6674147babd82faa6b5a290c469ffe2",
+      "source_key": "adasteer_transition_report"
+    },
+    {
+      "artifact_role": "behavioral_transition_results_amendment",
+      "byte_length": 14513,
+      "method_id": "steermoe",
+      "sha256": "7132c92ce00e9aaeee51daeea6fccbccc6f978db02daa9570770b2a57140c7c4",
+      "source_key": "steermoe_transition_report"
+    }
+  ],
+  "source_branches_merged": false,
+  "status": "THREE_METHOD_BEHAVIORAL_TRANSITION_SYNTHESIS_SUCCESSOR_COMPLETE",
+  "status_registry": [
+    {
+      "interpretation": "No new SafeNudge row analysis was run.",
+      "method_id": "safenudge",
+      "predecessor_status": "TERMINAL_MULTI_LABEL_TRANSITION_MATERIALIZED",
+      "source_json_pointer": "/behavioral_transition/analysis_status",
+      "source_key": "safenudge_transition_aggregate",
+      "status_kind": "unchanged_inheritance",
+      "successor_status": "INHERITED_UNCHANGED_FROM_PREDECESSOR"
+    },
+    {
+      "historical_direct_panel_scope": "FROZEN_HISTORICAL_FRESH_DIRECT_PANEL_ESTIMAND_ONLY",
+      "historical_direct_panel_status": "STOP_NO_USABLE_SOURCE_EFFECT",
+      "interpretation": "Coverage remains 310/387; paired effects, consistency, and transport are not materialized.",
+      "method_id": "adasteer",
+      "new_author_aligned_results_supersede_historical_direct_panel_status": false,
+      "predecessor_status": "AGREEMENT_ONLY",
+      "source_json_pointer": "/cells",
+      "source_key": "adasteer_transition_aggregate",
+      "status_kind": "additive_lineage_qualification",
+      "successor_status": "SOL_RECEIPT_ONLY_EFFECTS_PATH_LINEAGE_NON_ESTIMABLE"
+    },
+    {
+      "historical_direct_panel_scope": "FROZEN_HISTORICAL_FRESH_DIRECT_PANEL_ESTIMAND_ONLY",
+      "historical_direct_panel_status": "STOP_NO_SOURCE_HEADROOM",
+      "interpretation": "150 selected clusters = 10 both-arm + 140 structural; both-arm = 8 observed + 2 provider-missing.",
+      "method_id": "steermoe",
+      "new_author_aligned_results_supersede_historical_direct_panel_status": false,
+      "predecessor_status": "AGREEMENT_ONLY;pairs=None;transport=NOT_MATERIALIZED",
+      "source_json_pointer": "/sol_audit_by_language",
+      "source_key": "steermoe_transition_aggregate",
+      "status_kind": "additive_materialization_successor",
+      "successor_status": "PAIRED_AUDIT_LIMITED_MATERIALIZED;FULL_TASK_EFFECT_NOT_IDENTIFIED;TRANSPORT_NON_ESTIMABLE"
+    }
+  ],
+  "summary_counts": {
+    "focal_author_cooccurrence_rows": 7,
+    "methods": 3,
+    "paired_effect_rows": 9,
+    "selected_claim_rows": 22,
+    "source_artifacts": 13,
+    "status_only_rows": 6
+  }
+}

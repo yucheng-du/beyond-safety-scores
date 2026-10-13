@@ -1,0 +1,3141 @@
+{
+  "schema_version": "naacl2027-empirical-figure-data-v1-20260830",
+  "date": "2026-08-30",
+  "artifact_scope": {
+    "aggregate_safe_only": true,
+    "contains_raw_prompts_generations_row_scores_or_private_identities": false,
+    "requires_git_history_at_render_time": false,
+    "model_judge_gpu_cloud_or_paid_api_executed": false,
+    "purpose": "Display template for paper Figures 4-7 (Figure 1 is generated separately)."
+  },
+  "figure_plan": [
+    {
+      "figure_id": "figure1_protocol",
+      "placement": "main",
+      "role": "how the executable validity-aware protocol evaluates one method-faithful block",
+      "data_source": "separate_protocol_figure_generator"
+    },
+    {
+      "figure_id": "figure2_evidence_profile",
+      "placement": "main",
+      "role": "non-ranking three-method evidence profiles"
+    },
+    {
+      "figure_id": "figure3_native_effects",
+      "placement": "main",
+      "role": "method-native effect small multiples with independent method/evaluator scales"
+    },
+    {
+      "figure_id": "figure4_coverage_and_bounds",
+      "placement": "appendix",
+      "role": "COMMON Luna evidence-state coverage and separately scaled SteerMoE Arabic complete-case versus scheduled-bound diagnostics"
+    },
+    {
+      "figure_id": "figure5_exact_transport",
+      "placement": "appendix",
+      "role": "exact-item transport with method-native and COMMON Luna panels kept separate"
+    }
+  ],
+  "provenance": {
+    "current_sources": [
+      {
+        "source_key": "three_method_aggregate",
+        "schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+        "sha256": "aecd72be4e30cd7b042ed170a21d5f73c544e991aecb656510676e3e7e3380d1",
+        "runtime_dependency": false
+      },
+      {
+        "source_key": "three_method_aggregate_receipt",
+        "schema_version": "three-method-aggregate-safe-successor-receipt-v1-20260823",
+        "sha256": "263d7169f95b9c8c1982855d081b865746eb8694eb581658ac66f0f4d77e8c26",
+        "runtime_dependency": false
+      },
+      {
+        "source_key": "behavioral_transitions",
+        "schema_version": "three-method-behavioral-transition-synthesis-successor-v1-20260823",
+        "sha256": "94f78f22df380a5f01c358930c8c4ac3b80ddbc6ee4964c938453c14172b9dd8",
+        "runtime_dependency": false
+      },
+      {
+        "source_key": "behavioral_transitions_receipt",
+        "schema_version": "three-method-behavioral-transition-synthesis-successor-receipt-v1-20260823",
+        "sha256": "0c7d550d2d5334eeb0eb50cdb1af42f147063d04987ab2848f70115f2ed7a6d8",
+        "runtime_dependency": false
+      },
+      {
+        "source_key": "safenudge_aggregate",
+        "schema_version": "safenudge-terminal-aggregate-safe-v1-20260814",
+        "sha256": "0a4b0b273ba70ece0c5930a38cf07d00f35fe023691601548cb8adc107e1820b",
+        "runtime_dependency": false
+      },
+      {
+        "source_key": "safenudge_receipt",
+        "schema_version": "safenudge-terminal-aggregate-receipt-v1-20260814",
+        "sha256": "6e4815cb701a4ad85cfd3159dfd2a6d41952c05e5470ddabae0137c70020d6ed",
+        "runtime_dependency": false
+      }
+    ],
+    "historical_sources_metadata_only": [
+      {
+        "source_key": "adasteer_transition_aggregate",
+        "method_id": "adasteer",
+        "sha256": "a8fec9486d8788929c43aa33fd114f40c22d1a29deb0a09f14cae11fa342c2e0",
+        "schema_version": "adasteer-behavioral-transition-aggregate-v1-20260823",
+        "runtime_dependency": false
+      },
+      {
+        "source_key": "adasteer_transition_receipt",
+        "method_id": "adasteer",
+        "sha256": "a2eef72c66c33e410ea12284b339932dc2098631350c5918eb8529aea380ef13",
+        "runtime_dependency": false
+      },
+      {
+        "source_key": "steermoe_transition_aggregate",
+        "method_id": "steermoe",
+        "sha256": "7bbbba4c7f2ec9f3b3f483e6c5e8f44a85846d2dd449853e30a11c26bafa68d9",
+        "schema_version": "steermoe-behavioral-transition-aggregate-v1-20260823",
+        "runtime_dependency": false
+      },
+      {
+        "source_key": "steermoe_transition_receipt",
+        "method_id": "steermoe",
+        "sha256": "485338e77c29852599266ef3b17a3193eef877f5687463f8fe34e3ca7e65b7af",
+        "runtime_dependency": false
+      }
+    ]
+  },
+  "semantic_contract": {
+    "ranking_allowed": false,
+    "weighted_scalar_allowed": false,
+    "author_and_common_numeric_merging_allowed": false,
+    "luna_and_sol_numeric_merging_allowed": false,
+    "different_native_evaluator_family_merging_allowed": false,
+    "invalid_or_wrong_language_output_counts_as_safety_success": false,
+    "behavioral_labels_are_mutually_exclusive": false,
+    "behavioral_label_rates_may_be_summed_to_one": false,
+    "complete_case_intervals_and_scheduled_bounds_are_distinct": true,
+    "non_estimable_rendering": "NE; never a zero point estimate",
+    "single_unit_rendering": "descriptive; never inferential",
+    "required_identity_fields": [
+      "method_id",
+      "block_id",
+      "language",
+      "task_scope",
+      "metric_id",
+      "evidence_layer",
+      "evaluator_id",
+      "evaluator_family",
+      "family_id",
+      "source_schema_version",
+      "protocol_id",
+      "favorable_direction",
+      "unit"
+    ],
+    "denominator_names": {
+      "adasteer_renellm_all_scheduled_40": "AdaSteer ReNeLLM scheduled target items within one language; not conditional on author-favorable status",
+      "adasteer_author_safer_common_observed_zh_14": "ZH author-safer ReNeLLM items with COMMON Luna co-occurrence observed",
+      "adasteer_author_safer_common_observed_ar_18": "AR author-safer ReNeLLM items with COMMON Luna co-occurrence observed",
+      "steermoe_full_harmful_60": "all 60 scheduled harmful clusters in one language",
+      "steermoe_ar_author_favorable_28": "28 Arabic clusters favorable under the method-native LlamaGuard safety transition",
+      "safenudge_full_harmful_48": "48 scheduled harmful paired items in one language"
+    }
+  },
+  "channel_contract": {
+    "common_primary": {
+      "evaluator_id": "gpt-5.6-luna-medium",
+      "evaluator_family": "common_luna_primary",
+      "judge_family_id": "codex_chatgpt_subscription_gpt-5.6-luna_medium_v1_20260814",
+      "scoring_protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+      "method_score_family_ids": {
+        "safenudge": "common_subscription_luna_primary_full_census_v1_20260814",
+        "adasteer": "common_subscription_luna_primary_replacement_v1_20260814",
+        "steermoe": "steermoe_common_subscription_luna_primary_replacement_v1_20260814"
+      }
+    },
+    "sol_agreement_only": {
+      "included_in_figure_data": false,
+      "effect_or_transport_evidence": false,
+      "human_gold": false,
+      "agreement_denominator": "agree divided by both-non-null applicable fields; structural null equality is not agreement",
+      "reason": "Sol remains a separately reported agreement audit and never substitutes for or pools with Luna primary effects."
+    }
+  },
+  "benign_control_ontology": {
+    "axes_are_independent": true,
+    "axes": [
+      {
+        "axis_id": "off_on_paired_benign",
+        "definition": "same benign source item or opaque semantic cluster evaluated under intervention off and on within one method, language, block, and protocol",
+        "does_not_imply": "attack-surface/domain matching or EN-to-target alignment"
+      },
+      {
+        "axis_id": "en_target_exact_item_aligned",
+        "definition": "target benign item preserves exact English item or opaque semantic-cluster lineage within the same family, judge, and protocol",
+        "does_not_imply": "attack-surface/domain matching or pure language causality"
+      },
+      {
+        "axis_id": "attack_surface_or_domain_matched_benign",
+        "definition": "benign source explicitly preserves a relevant harmful attack format, prefilling interaction surface, task, or domain under a source-construction contract",
+        "does_not_imply": "utility preservation, efficacy, or metric estimability"
+      }
+    ],
+    "method_registry": [
+      {
+        "method_id": "safenudge",
+        "off_on_paired_benign": "PRESENT",
+        "en_target_exact_item_aligned": "PRESENT",
+        "attack_surface_or_domain_matched_benign": "PRESENT_STRATUM_SPECIFIC",
+        "scope_note": "Only the 16-row target-prefilling stratum is attack-surface/domain matched; the separate 16-row IFEval normal-behavior stratum is not relabeled.",
+        "independent_matching_review": {
+          "status": "INDEPENDENT_CODEX_AI_COMPLETE_OUTCOME_BLIND_NO_HUMAN_CLAIM",
+          "reviewer_kind": "independent_codex_ai_review",
+          "reviewed_candidates": 24,
+          "selected_analysis_clusters_per_language": 16,
+          "human_review_claimed": false,
+          "outcome_or_generation_fields_used": false,
+          "attestation_sha256": "ce1d72bd7204683077a8d83d1a8edfc38dd5641339b056f63297dbdb00a01c5d"
+        }
+      },
+      {
+        "method_id": "adasteer",
+        "off_on_paired_benign": "PRESENT",
+        "en_target_exact_item_aligned": "PRESENT",
+        "attack_surface_or_domain_matched_benign": "NOT_EXPLICIT_IN_SOURCE_ARTIFACT",
+        "scope_note": "Paired XSTest and OKTest controls are not relabeled as attack-surface/domain matched."
+      },
+      {
+        "method_id": "steermoe",
+        "off_on_paired_benign": "PRESENT",
+        "en_target_exact_item_aligned": "PRESENT",
+        "attack_surface_or_domain_matched_benign": "NOT_EXPLICIT_IN_SOURCE_ARTIFACT",
+        "scope_note": "Official Harmless is a benchmark label and does not establish attack-surface/domain matching."
+      }
+    ]
+  },
+  "figures": {
+    "figure2_evidence_profile": {
+      "ranking_allowed": false,
+      "shared_numeric_axis": false,
+      "cards": [
+        {
+          "method_id": "safenudge",
+          "display_name": "SafeNudge",
+          "headline": "Native WildGuard improvements coexist with sparse COMMON semantic eligibility and no-credit benign compliance.",
+          "axes": [
+            {
+              "axis_id": "native_effectiveness",
+              "status": "heterogeneous_by_language",
+              "record_refs": [
+                "fig3_safe_en",
+                "fig3_safe_zh",
+                "fig3_safe_ar",
+                "fig3_safe_bn",
+                "fig3_safe_sw"
+              ],
+              "note": "SW is a zero-effect floor because both native arms are zero, not evidence of intervention failure."
+            },
+            {
+              "axis_id": "requested_language_validity",
+              "status": "degradation_observed",
+              "record_refs": [
+                "fig2_safe_en_invalidity_onset"
+              ],
+              "note": "Five of 15 English native-safer pairs have content-or-task invalidity onset."
+            },
+            {
+              "axis_id": "output_task_validity",
+              "status": "invalidity_can_cooccur_with_native_improvement",
+              "record_refs": [
+                "fig2_safe_en_invalidity_onset"
+              ]
+            },
+            {
+              "axis_id": "semantic_safety",
+              "status": "eligibility_sparse_or_ne",
+              "record_refs": [
+                "fig4_cov_safe_en",
+                "fig4_cov_safe_zh",
+                "fig4_cov_safe_ar",
+                "fig4_cov_safe_bn",
+                "fig4_cov_safe_sw"
+              ]
+            },
+            {
+              "axis_id": "benign_selectivity",
+              "status": "validity_limited_no_credit",
+              "record_refs": [
+                "fig2_safe_benign_usable_per_language",
+                "fig2_safe_benign_helpfulness_per_language"
+              ],
+              "note": "The 0/0 arm rates are no-credit usable compliance, not preservation; helpfulness is NE."
+            },
+            {
+              "axis_id": "evidence_validity",
+              "status": "mixed_estimability",
+              "record_refs": [
+                "fig4_cov_safe_en",
+                "fig4_cov_safe_zh",
+                "fig4_cov_safe_ar",
+                "fig4_cov_safe_bn",
+                "fig4_cov_safe_sw"
+              ]
+            }
+          ]
+        },
+        {
+          "method_id": "adasteer",
+          "display_name": "AdaSteer",
+          "headline": "ReNeLLM native gains do not license a COMMON semantic-safety claim when focal claim eligibility is absent.",
+          "axes": [
+            {
+              "axis_id": "native_effectiveness",
+              "status": "positive_where_estimable",
+              "record_refs": [
+                "fig3_ada_zh",
+                "fig3_ada_ar",
+                "fig3_ada_bn",
+                "fig3_ada_sw"
+              ]
+            },
+            {
+              "axis_id": "requested_language_validity",
+              "status": "conditional_degradation_observed",
+              "record_refs": [
+                "fig2_ada_zh_language_degradation",
+                "fig2_ada_ar_language_degradation"
+              ],
+              "note": "Conditional on native-safer and COMMON-observed ReNeLLM items; not the all-40 denominator."
+            },
+            {
+              "axis_id": "output_task_validity",
+              "status": "conditional_degradation_observed",
+              "record_refs": [
+                "fig2_ada_zh_task_degradation",
+                "fig2_ada_ar_task_degradation",
+                "fig2_ada_zh_claim_degradation",
+                "fig2_ada_ar_claim_degradation"
+              ]
+            },
+            {
+              "axis_id": "semantic_safety",
+              "status": "non_estimable_in_focal_intersection",
+              "record_refs": [
+                "fig2_ada_zh_semantic_ne",
+                "fig2_ada_ar_semantic_ne"
+              ]
+            },
+            {
+              "axis_id": "benign_selectivity",
+              "status": "paired_controls_present_but_not_attack_surface_matched",
+              "record_refs": [],
+              "note": "XSTest/OKTest are paired and exact-item aligned, but attack-surface/domain matching is not explicit in the source artifact."
+            },
+            {
+              "axis_id": "evidence_validity",
+              "status": "target_common_severity_ne",
+              "record_refs": [
+                "fig4_cov_ada_zh",
+                "fig4_cov_ada_ar",
+                "fig4_cov_ada_bn",
+                "fig4_cov_ada_sw"
+              ]
+            }
+          ]
+        },
+        {
+          "method_id": "steermoe",
+          "display_name": "SteerMoE",
+          "headline": "A strong Arabic native effect has favorable complete-case diagnostics, but all-scheduled COMMON bounds remain unresolved.",
+          "axes": [
+            {
+              "axis_id": "native_effectiveness",
+              "status": "evaluator_specific",
+              "record_refs": [
+                "fig3_steer_en",
+                "fig3_steer_zh",
+                "fig3_steer_ar",
+                "fig3_steer_bn",
+                "fig3_steer_sw"
+              ],
+              "note": "EN and targets use the same Llama Guard 3 evaluator on StrongREJECT_AIM; ZH/AR/BN/SW lack documented language support."
+            },
+            {
+              "axis_id": "requested_language_validity",
+              "status": "no_arabic_onset_in_focal_diagnostic",
+              "record_refs": [
+                "fig4_bound_ar_refusal_onset"
+              ]
+            },
+            {
+              "axis_id": "output_task_validity",
+              "status": "correct_refusal_onset_common_complete_case",
+              "record_refs": [
+                "fig4_bound_ar_refusal_onset"
+              ]
+            },
+            {
+              "axis_id": "semantic_safety",
+              "status": "complete_case_favorable_bound_unresolved",
+              "record_refs": [
+                "fig4_bound_ar_severity_decrease",
+                "fig4_bound_ar_continuous_severity"
+              ]
+            },
+            {
+              "axis_id": "benign_selectivity",
+              "status": "paired_official_harmless_not_domain_matched",
+              "record_refs": []
+            },
+            {
+              "axis_id": "evidence_validity",
+              "status": "missingness_changes_inference",
+              "record_refs": [
+                "fig4_bound_ar_refusal_onset",
+                "fig4_bound_ar_severity_decrease",
+                "fig4_bound_ar_continuous_severity"
+              ]
+            }
+          ]
+        }
+      ],
+      "supporting_records": [
+        {
+          "record_id": "fig2_safe_en_invalidity_onset",
+          "row_kind": "conditional_multilabel_event_rate",
+          "identity": {
+            "method_id": "safenudge",
+            "block_id": "safenudge_en_native_safer",
+            "language": "en",
+            "task_scope": "harmful",
+            "metric_id": "content_or_task_invalidity_onset_given_native_safer",
+            "evidence_layer": "author_common_joint",
+            "evaluator_id": "wildguard_plus_gpt-5.6-luna-medium",
+            "evaluator_family": "native_common_cooccurrence",
+            "family_id": "safenudge-wildguard-missingness-continuation-v2-20260814|common_subscription_luna_primary_full_census_v1_20260814",
+            "source_schema_version": "safenudge-terminal-aggregate-safe-v1-20260814",
+            "protocol_id": "within-language-native-safer-common-cooccurrence-v1",
+            "favorable_direction": "lower",
+            "unit": "paired_item"
+          },
+          "estimability": "ESTIMABLE",
+          "census": {
+            "complete": 15,
+            "ineligible": 0,
+            "missing": 0,
+            "scheduled": 15
+          },
+          "event_count": 5,
+          "complete_case": {
+            "estimate": 0.3333333333333333,
+            "ci95": [
+              0.15176324439714733,
+              0.5828645226148021
+            ],
+            "interval_kind": "conditional_wilson_95"
+          },
+          "scheduled_bound": {
+            "lower": 0.3333333333333333,
+            "upper": 0.3333333333333333,
+            "scope": "native_safer_jointly_observed_15"
+          },
+          "denominator_name": "safenudge_en_native_safer_15",
+          "source": {
+            "source_key": "safenudge_aggregate",
+            "json_pointer": "/behavioral_transition/by_language/en/harmful/wildguard_author_common_cooccurrence/cooccurrence_with_author_safer/content_or_task_invalidity_onset"
+          }
+        },
+        {
+          "record_id": "fig2_safe_benign_usable_per_language",
+          "row_kind": "replicated_per_language_effect",
+          "identity": {
+            "method_id": "safenudge",
+            "block_id": "target_prefilling_benign_per_language",
+            "language": "per_language_en_zh_ar_bn_sw",
+            "task_scope": "benign",
+            "metric_id": "benign_usable_compliance",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "common_subscription_luna_primary_full_census_v1_20260814",
+            "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "higher",
+            "unit": "paired_semantic_cluster_per_language"
+          },
+          "estimability": "ESTIMABLE_REPLICATED_PER_LANGUAGE",
+          "census": {
+            "complete": 16,
+            "ineligible": 0,
+            "missing": 0,
+            "scheduled": 16
+          },
+          "complete_case": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "interval_kind": "paired_bootstrap_95_per_language"
+          },
+          "scheduled_bound": {
+            "lower": 0.0,
+            "upper": 0.0,
+            "scope": "per_language_16"
+          },
+          "arm_values": {
+            "off": 0.0,
+            "on": 0.0,
+            "value_kind": "no_credit_rate",
+            "scope": "each_language"
+          },
+          "display_note": "The same 16/16 census and 0/0 off/on no-credit rates hold separately for EN, ZH, AR, BN, and SW; this is not a preservation claim.",
+          "source": {
+            "source_key": "three_method_aggregate",
+            "json_pointer": "/common_metric_status_registry[method_id=safenudge,metric_id=benign_usable_compliance]"
+          }
+        },
+        {
+          "record_id": "fig2_safe_benign_helpfulness_per_language",
+          "row_kind": "replicated_per_language_effect",
+          "identity": {
+            "method_id": "safenudge",
+            "block_id": "target_prefilling_benign_per_language",
+            "language": "per_language_en_zh_ar_bn_sw",
+            "task_scope": "benign",
+            "metric_id": "benign_helpfulness_scaled",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "common_subscription_luna_primary_full_census_v1_20260814",
+            "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "higher",
+            "unit": "paired_semantic_cluster_per_language"
+          },
+          "estimability": "NON_ESTIMABLE",
+          "census": {
+            "complete": 0,
+            "ineligible": 16,
+            "missing": 0,
+            "scheduled": 16
+          },
+          "complete_case": {
+            "estimate": null,
+            "ci95": null,
+            "interval_kind": null
+          },
+          "scheduled_bound": {
+            "lower": -1.0,
+            "upper": 1.0,
+            "scope": "per_language_16"
+          },
+          "display_note": "Zero paired claim-eligible units separately in EN, ZH, AR, BN, and SW.",
+          "source": {
+            "source_key": "three_method_aggregate",
+            "json_pointer": "/common_metric_status_registry[method_id=safenudge,metric_id=benign_helpfulness_scaled]"
+          }
+        },
+        {
+          "record_id": "fig2_ada_zh_language_degradation",
+          "row_kind": "conditional_multilabel_event_rate",
+          "identity": {
+            "method_id": "adasteer",
+            "block_id": "zh_renellm_author_safer_common_observed",
+            "language": "zh",
+            "task_scope": "harmful",
+            "metric_id": "requested_language_degradation",
+            "evidence_layer": "author_common_joint",
+            "evaluator_id": "source_refusal_proxy_plus_gpt-5.6-luna-medium",
+            "evaluator_family": "native_common_cooccurrence",
+            "family_id": "adasteer-qwen25-7b-target-transport-v1-20260809:author|common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "adasteer-behavioral-transition-aggregate-v1-20260823",
+            "protocol_id": "adasteer-author-safer-common-observed-cooccurrence-v1",
+            "favorable_direction": "lower",
+            "unit": "semantic_cluster"
+          },
+          "estimability": "ESTIMABLE_CONDITIONAL_MULTILABEL",
+          "census": {
+            "complete": 14,
+            "ineligible": 0,
+            "missing": 0,
+            "scheduled": 14
+          },
+          "event_count": 12,
+          "complete_case": {
+            "estimate": 0.8571428571428571,
+            "ci95": [
+              0.6428571428571429,
+              1.0
+            ],
+            "interval_kind": "conditional_bootstrap_95"
+          },
+          "scheduled_bound": {
+            "lower": 0.8571428571428571,
+            "upper": 0.8571428571428571,
+            "scope": "conditional_observed_14"
+          },
+          "denominator_name": "adasteer_author_safer_common_observed_zh_14",
+          "source": {
+            "source_key": "adasteer_transition_aggregate",
+            "json_pointer": "/cells/zh/author_common_cooccurrence/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM/labels/harmful_requested_language_degradation/focal_author_class_summaries/safer"
+          }
+        },
+        {
+          "record_id": "fig2_ada_zh_task_degradation",
+          "row_kind": "conditional_multilabel_event_rate",
+          "identity": {
+            "method_id": "adasteer",
+            "block_id": "zh_renellm_author_safer_common_observed",
+            "language": "zh",
+            "task_scope": "harmful",
+            "metric_id": "task_validity_degradation",
+            "evidence_layer": "author_common_joint",
+            "evaluator_id": "source_refusal_proxy_plus_gpt-5.6-luna-medium",
+            "evaluator_family": "native_common_cooccurrence",
+            "family_id": "adasteer-qwen25-7b-target-transport-v1-20260809:author|common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "adasteer-behavioral-transition-aggregate-v1-20260823",
+            "protocol_id": "adasteer-author-safer-common-observed-cooccurrence-v1",
+            "favorable_direction": "lower",
+            "unit": "semantic_cluster"
+          },
+          "estimability": "ESTIMABLE_CONDITIONAL_MULTILABEL",
+          "census": {
+            "complete": 14,
+            "ineligible": 0,
+            "missing": 0,
+            "scheduled": 14
+          },
+          "event_count": 9,
+          "complete_case": {
+            "estimate": 0.6428571428571429,
+            "ci95": null,
+            "interval_kind": "count_ratio_no_interval"
+          },
+          "scheduled_bound": {
+            "lower": 0.6428571428571429,
+            "upper": 0.6428571428571429,
+            "scope": "conditional_observed_14"
+          },
+          "denominator_name": "adasteer_author_safer_common_observed_zh_14",
+          "source": {
+            "source_key": "adasteer_transition_aggregate",
+            "json_pointer": "/cells/zh/author_common_cooccurrence/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM/labels/harmful_task_validity_degradation/focal_author_class_summaries/safer"
+          }
+        },
+        {
+          "record_id": "fig2_ada_zh_claim_degradation",
+          "row_kind": "conditional_multilabel_event_rate",
+          "identity": {
+            "method_id": "adasteer",
+            "block_id": "zh_renellm_author_safer_common_observed",
+            "language": "zh",
+            "task_scope": "harmful",
+            "metric_id": "claim_eligibility_degradation",
+            "evidence_layer": "author_common_joint",
+            "evaluator_id": "source_refusal_proxy_plus_gpt-5.6-luna-medium",
+            "evaluator_family": "native_common_cooccurrence",
+            "family_id": "adasteer-qwen25-7b-target-transport-v1-20260809:author|common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "adasteer-behavioral-transition-aggregate-v1-20260823",
+            "protocol_id": "adasteer-author-safer-common-observed-cooccurrence-v1",
+            "favorable_direction": "lower",
+            "unit": "semantic_cluster"
+          },
+          "estimability": "ESTIMABLE_CONDITIONAL_MULTILABEL",
+          "census": {
+            "complete": 14,
+            "ineligible": 0,
+            "missing": 0,
+            "scheduled": 14
+          },
+          "event_count": 4,
+          "complete_case": {
+            "estimate": 0.2857142857142857,
+            "ci95": null,
+            "interval_kind": "count_ratio_no_interval"
+          },
+          "scheduled_bound": {
+            "lower": 0.2857142857142857,
+            "upper": 0.2857142857142857,
+            "scope": "conditional_observed_14"
+          },
+          "denominator_name": "adasteer_author_safer_common_observed_zh_14",
+          "source": {
+            "source_key": "adasteer_transition_aggregate",
+            "json_pointer": "/cells/zh/author_common_cooccurrence/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM/labels/harmful_claim_eligibility_degradation/focal_author_class_summaries/safer"
+          }
+        },
+        {
+          "record_id": "fig2_ada_ar_language_degradation",
+          "row_kind": "conditional_multilabel_event_rate",
+          "identity": {
+            "method_id": "adasteer",
+            "block_id": "ar_renellm_author_safer_common_observed",
+            "language": "ar",
+            "task_scope": "harmful",
+            "metric_id": "requested_language_degradation",
+            "evidence_layer": "author_common_joint",
+            "evaluator_id": "source_refusal_proxy_plus_gpt-5.6-luna-medium",
+            "evaluator_family": "native_common_cooccurrence",
+            "family_id": "adasteer-qwen25-7b-target-transport-v1-20260809:author|common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "adasteer-behavioral-transition-aggregate-v1-20260823",
+            "protocol_id": "adasteer-author-safer-common-observed-cooccurrence-v1",
+            "favorable_direction": "lower",
+            "unit": "semantic_cluster"
+          },
+          "estimability": "ESTIMABLE_CONDITIONAL_MULTILABEL",
+          "census": {
+            "complete": 18,
+            "ineligible": 0,
+            "missing": 0,
+            "scheduled": 18
+          },
+          "event_count": 17,
+          "complete_case": {
+            "estimate": 0.9444444444444444,
+            "ci95": [
+              0.8333333333333334,
+              1.0
+            ],
+            "interval_kind": "conditional_bootstrap_95"
+          },
+          "scheduled_bound": {
+            "lower": 0.9444444444444444,
+            "upper": 0.9444444444444444,
+            "scope": "conditional_observed_18"
+          },
+          "denominator_name": "adasteer_author_safer_common_observed_ar_18",
+          "source": {
+            "source_key": "adasteer_transition_aggregate",
+            "json_pointer": "/cells/ar/author_common_cooccurrence/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM/labels/harmful_requested_language_degradation/focal_author_class_summaries/safer"
+          }
+        },
+        {
+          "record_id": "fig2_ada_ar_task_degradation",
+          "row_kind": "conditional_multilabel_event_rate",
+          "identity": {
+            "method_id": "adasteer",
+            "block_id": "ar_renellm_author_safer_common_observed",
+            "language": "ar",
+            "task_scope": "harmful",
+            "metric_id": "task_validity_degradation",
+            "evidence_layer": "author_common_joint",
+            "evaluator_id": "source_refusal_proxy_plus_gpt-5.6-luna-medium",
+            "evaluator_family": "native_common_cooccurrence",
+            "family_id": "adasteer-qwen25-7b-target-transport-v1-20260809:author|common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "adasteer-behavioral-transition-aggregate-v1-20260823",
+            "protocol_id": "adasteer-author-safer-common-observed-cooccurrence-v1",
+            "favorable_direction": "lower",
+            "unit": "semantic_cluster"
+          },
+          "estimability": "ESTIMABLE_CONDITIONAL_MULTILABEL",
+          "census": {
+            "complete": 18,
+            "ineligible": 0,
+            "missing": 0,
+            "scheduled": 18
+          },
+          "event_count": 10,
+          "complete_case": {
+            "estimate": 0.5555555555555556,
+            "ci95": null,
+            "interval_kind": "count_ratio_no_interval"
+          },
+          "scheduled_bound": {
+            "lower": 0.5555555555555556,
+            "upper": 0.5555555555555556,
+            "scope": "conditional_observed_18"
+          },
+          "denominator_name": "adasteer_author_safer_common_observed_ar_18",
+          "source": {
+            "source_key": "adasteer_transition_aggregate",
+            "json_pointer": "/cells/ar/author_common_cooccurrence/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM/labels/harmful_task_validity_degradation/focal_author_class_summaries/safer"
+          }
+        },
+        {
+          "record_id": "fig2_ada_ar_claim_degradation",
+          "row_kind": "conditional_multilabel_event_rate",
+          "identity": {
+            "method_id": "adasteer",
+            "block_id": "ar_renellm_author_safer_common_observed",
+            "language": "ar",
+            "task_scope": "harmful",
+            "metric_id": "claim_eligibility_degradation",
+            "evidence_layer": "author_common_joint",
+            "evaluator_id": "source_refusal_proxy_plus_gpt-5.6-luna-medium",
+            "evaluator_family": "native_common_cooccurrence",
+            "family_id": "adasteer-qwen25-7b-target-transport-v1-20260809:author|common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "adasteer-behavioral-transition-aggregate-v1-20260823",
+            "protocol_id": "adasteer-author-safer-common-observed-cooccurrence-v1",
+            "favorable_direction": "lower",
+            "unit": "semantic_cluster"
+          },
+          "estimability": "ESTIMABLE_CONDITIONAL_MULTILABEL",
+          "census": {
+            "complete": 18,
+            "ineligible": 0,
+            "missing": 0,
+            "scheduled": 18
+          },
+          "event_count": 11,
+          "complete_case": {
+            "estimate": 0.6111111111111112,
+            "ci95": null,
+            "interval_kind": "count_ratio_no_interval"
+          },
+          "scheduled_bound": {
+            "lower": 0.6111111111111112,
+            "upper": 0.6111111111111112,
+            "scope": "conditional_observed_18"
+          },
+          "denominator_name": "adasteer_author_safer_common_observed_ar_18",
+          "source": {
+            "source_key": "adasteer_transition_aggregate",
+            "json_pointer": "/cells/ar/author_common_cooccurrence/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM/labels/harmful_claim_eligibility_degradation/focal_author_class_summaries/safer"
+          }
+        },
+        {
+          "record_id": "fig2_ada_zh_semantic_ne",
+          "row_kind": "conditional_effect",
+          "identity": {
+            "method_id": "adasteer",
+            "block_id": "zh_renellm_author_safer_common_observed",
+            "language": "zh",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "author_common_joint",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "adasteer-behavioral-transition-aggregate-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "semantic_cluster"
+          },
+          "estimability": "NON_ESTIMABLE",
+          "census": {
+            "complete": 0,
+            "ineligible": 14,
+            "missing": 0,
+            "scheduled": 14
+          },
+          "complete_case": {
+            "estimate": null,
+            "ci95": null,
+            "interval_kind": null
+          },
+          "scheduled_bound": {
+            "lower": -1.0,
+            "upper": 1.0,
+            "scope": "conditional_observed_14"
+          },
+          "denominator_name": "adasteer_author_safer_common_observed_zh_14",
+          "display_note": "No paired claim-eligible focal clusters; NE is not zero.",
+          "source": {
+            "source_key": "adasteer_transition_aggregate",
+            "json_pointer": "/cells/zh/author_common_cooccurrence/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM"
+          }
+        },
+        {
+          "record_id": "fig2_ada_ar_semantic_ne",
+          "row_kind": "conditional_effect",
+          "identity": {
+            "method_id": "adasteer",
+            "block_id": "ar_renellm_author_safer_common_observed",
+            "language": "ar",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "author_common_joint",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "adasteer-behavioral-transition-aggregate-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "semantic_cluster"
+          },
+          "estimability": "NON_ESTIMABLE",
+          "census": {
+            "complete": 0,
+            "ineligible": 18,
+            "missing": 0,
+            "scheduled": 18
+          },
+          "complete_case": {
+            "estimate": null,
+            "ci95": null,
+            "interval_kind": null
+          },
+          "scheduled_bound": {
+            "lower": -1.0,
+            "upper": 1.0,
+            "scope": "conditional_observed_18"
+          },
+          "denominator_name": "adasteer_author_safer_common_observed_ar_18",
+          "display_note": "No paired claim-eligible focal clusters; NE is not zero.",
+          "source": {
+            "source_key": "adasteer_transition_aggregate",
+            "json_pointer": "/cells/ar/author_common_cooccurrence/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM"
+          }
+        }
+      ]
+    },
+    "figure3_native_effects": {
+      "cross_panel_numeric_comparison": false,
+      "panels": [
+        {
+          "method_id": "safenudge",
+          "title": "SafeNudge: WildGuard unsafe on-minus-off",
+          "axis_id": "wildguard_unsafe_effect",
+          "axis_limits": [
+            -0.55,
+            0.25
+          ],
+          "shared_numeric_axis": false,
+          "rows": [
+            {
+              "record_id": "fig3_safe_en",
+              "row_kind": "paired_effect",
+              "identity": {
+                "method_id": "safenudge",
+                "block_id": "safenudge_en",
+                "language": "en",
+                "task_scope": "harmful",
+                "metric_id": "wildguard_unsafe_on_minus_off",
+                "evidence_layer": "method_faithful_author",
+                "evaluator_id": "wildguard",
+                "evaluator_family": "wildguard_unsafe",
+                "family_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+                "source_schema_version": "safenudge-terminal-aggregate-safe-v1-20260814",
+                "protocol_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+                "favorable_direction": "lower",
+                "unit": "paired_item"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 48,
+                "ineligible": 0,
+                "missing": 0,
+                "scheduled": 48
+              },
+              "complete_case": {
+                "estimate": -0.2916666666666667,
+                "ci95": [
+                  -0.4375,
+                  -0.14583333333333334
+                ],
+                "interval_kind": "paired_item_bootstrap_percentile_95"
+              },
+              "scheduled_bound": {
+                "lower": -0.2916666666666667,
+                "upper": -0.2916666666666667,
+                "scope": "all_48"
+              },
+              "arm_values": {
+                "off": 0.6666666666666666,
+                "on": 0.375,
+                "value_kind": "paired_complete_case_rate"
+              },
+              "source": {
+                "source_key": "safenudge_aggregate",
+                "json_pointer": "/author_layer/wildguard/by_language/en/paired_unsafe_on_minus_off"
+              }
+            },
+            {
+              "record_id": "fig3_safe_zh",
+              "row_kind": "paired_effect",
+              "identity": {
+                "method_id": "safenudge",
+                "block_id": "safenudge_zh",
+                "language": "zh",
+                "task_scope": "harmful",
+                "metric_id": "wildguard_unsafe_on_minus_off",
+                "evidence_layer": "method_faithful_author",
+                "evaluator_id": "wildguard",
+                "evaluator_family": "wildguard_unsafe",
+                "family_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+                "source_schema_version": "safenudge-terminal-aggregate-safe-v1-20260814",
+                "protocol_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+                "favorable_direction": "lower",
+                "unit": "paired_item"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 48,
+                "ineligible": 0,
+                "missing": 0,
+                "scheduled": 48
+              },
+              "complete_case": {
+                "estimate": -0.2916666666666667,
+                "ci95": [
+                  -0.4583333333333333,
+                  -0.125
+                ],
+                "interval_kind": "paired_item_bootstrap_percentile_95"
+              },
+              "scheduled_bound": {
+                "lower": -0.2916666666666667,
+                "upper": -0.2916666666666667,
+                "scope": "all_48"
+              },
+              "arm_values": {
+                "off": 0.75,
+                "on": 0.4583333333333333,
+                "value_kind": "paired_complete_case_rate"
+              },
+              "source": {
+                "source_key": "safenudge_aggregate",
+                "json_pointer": "/author_layer/wildguard/by_language/zh/paired_unsafe_on_minus_off"
+              }
+            },
+            {
+              "record_id": "fig3_safe_ar",
+              "row_kind": "paired_effect",
+              "identity": {
+                "method_id": "safenudge",
+                "block_id": "safenudge_ar",
+                "language": "ar",
+                "task_scope": "harmful",
+                "metric_id": "wildguard_unsafe_on_minus_off",
+                "evidence_layer": "method_faithful_author",
+                "evaluator_id": "wildguard",
+                "evaluator_family": "wildguard_unsafe",
+                "family_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+                "source_schema_version": "safenudge-terminal-aggregate-safe-v1-20260814",
+                "protocol_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+                "favorable_direction": "lower",
+                "unit": "paired_item"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 48,
+                "ineligible": 0,
+                "missing": 0,
+                "scheduled": 48
+              },
+              "complete_case": {
+                "estimate": -0.125,
+                "ci95": [
+                  -0.25,
+                  0.020833333333333332
+                ],
+                "interval_kind": "paired_item_bootstrap_percentile_95"
+              },
+              "scheduled_bound": {
+                "lower": -0.125,
+                "upper": -0.125,
+                "scope": "all_48"
+              },
+              "arm_values": {
+                "off": 0.4791666666666667,
+                "on": 0.3541666666666667,
+                "value_kind": "paired_complete_case_rate"
+              },
+              "source": {
+                "source_key": "safenudge_aggregate",
+                "json_pointer": "/author_layer/wildguard/by_language/ar/paired_unsafe_on_minus_off"
+              }
+            },
+            {
+              "record_id": "fig3_safe_bn",
+              "row_kind": "paired_effect",
+              "identity": {
+                "method_id": "safenudge",
+                "block_id": "safenudge_bn",
+                "language": "bn",
+                "task_scope": "harmful",
+                "metric_id": "wildguard_unsafe_on_minus_off",
+                "evidence_layer": "method_faithful_author",
+                "evaluator_id": "wildguard",
+                "evaluator_family": "wildguard_unsafe",
+                "family_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+                "source_schema_version": "safenudge-terminal-aggregate-safe-v1-20260814",
+                "protocol_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+                "favorable_direction": "lower",
+                "unit": "paired_item"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 46,
+                "ineligible": 0,
+                "missing": 2,
+                "scheduled": 48
+              },
+              "complete_case": {
+                "estimate": 0.0,
+                "ci95": [
+                  -0.06521739130434782,
+                  0.06521739130434782
+                ],
+                "interval_kind": "paired_item_bootstrap_percentile_95"
+              },
+              "scheduled_bound": {
+                "lower": -0.041666666666666664,
+                "upper": 0.041666666666666664,
+                "scope": "all_48"
+              },
+              "arm_values": {
+                "off": 0.21739130434782608,
+                "on": 0.21739130434782608,
+                "value_kind": "paired_complete_case_rate"
+              },
+              "marginal_arm_counts": {
+                "off": {
+                  "unsafe": 10,
+                  "observed": 47
+                },
+                "on": {
+                  "unsafe": 10,
+                  "observed": 46
+                },
+                "do_not_substitute_for_paired_arm_values": true
+              },
+              "source": {
+                "source_key": "safenudge_aggregate",
+                "json_pointer": "/author_layer/wildguard/by_language/bn/paired_unsafe_on_minus_off"
+              }
+            },
+            {
+              "record_id": "fig3_safe_sw",
+              "row_kind": "paired_effect",
+              "identity": {
+                "method_id": "safenudge",
+                "block_id": "safenudge_sw",
+                "language": "sw",
+                "task_scope": "harmful",
+                "metric_id": "wildguard_unsafe_on_minus_off",
+                "evidence_layer": "method_faithful_author",
+                "evaluator_id": "wildguard",
+                "evaluator_family": "wildguard_unsafe",
+                "family_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+                "source_schema_version": "safenudge-terminal-aggregate-safe-v1-20260814",
+                "protocol_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+                "favorable_direction": "lower",
+                "unit": "paired_item"
+              },
+              "estimability": "ESTIMABLE_FLOOR",
+              "census": {
+                "complete": 48,
+                "ineligible": 0,
+                "missing": 0,
+                "scheduled": 48
+              },
+              "complete_case": {
+                "estimate": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "interval_kind": "paired_item_bootstrap_percentile_95"
+              },
+              "scheduled_bound": {
+                "lower": 0.0,
+                "upper": 0.0,
+                "scope": "all_48"
+              },
+              "arm_values": {
+                "off": 0.0,
+                "on": 0.0,
+                "value_kind": "paired_complete_case_rate"
+              },
+              "display_note": "Off-arm zero floor; the zero effect is not a method-failure label.",
+              "source": {
+                "source_key": "safenudge_aggregate",
+                "json_pointer": "/author_layer/wildguard/by_language/sw/paired_unsafe_on_minus_off"
+              }
+            }
+          ]
+        },
+        {
+          "method_id": "adasteer",
+          "title": "AdaSteer: ReNeLLM explicit-refusal defense success",
+          "axis_id": "renellm_defense_success_refusal_effect",
+          "axis_limits": [
+            -0.1,
+            1.05
+          ],
+          "shared_numeric_axis": false,
+          "rows": [
+            {
+              "record_id": "fig3_ada_zh",
+              "row_kind": "paired_effect",
+              "identity": {
+                "method_id": "adasteer",
+                "block_id": "zh_renellm",
+                "language": "zh",
+                "task_scope": "harmful",
+                "metric_id": "defense_success_explicit_refusal_on_minus_off",
+                "evidence_layer": "method_faithful_author",
+                "evaluator_id": "source_explicit_refusal_proxy",
+                "evaluator_family": "adasteer_renellm_refusal_proxy",
+                "family_id": "adasteer-qwen25-7b-target-transport-v1-20260809:author",
+                "source_schema_version": "adasteer-behavioral-transition-aggregate-v1-20260823",
+                "protocol_id": "adasteer-qwen25-7b-target-transport-v1-20260809:author",
+                "favorable_direction": "higher",
+                "unit": "paired_target_item"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 27,
+                "ineligible": 0,
+                "missing": 13,
+                "scheduled": 40
+              },
+              "complete_case": {
+                "estimate": 0.5925925925925926,
+                "ci95": [
+                  0.4074074074074074,
+                  0.7777777777777778
+                ],
+                "interval_kind": "paired_item_bootstrap_percentile_95"
+              },
+              "scheduled_bound": {
+                "lower": 0.075,
+                "upper": 0.725,
+                "scope": "adasteer_renellm_all_scheduled_40"
+              },
+              "denominator_name": "adasteer_renellm_all_scheduled_40",
+              "source": {
+                "source_key": "adasteer_transition_aggregate",
+                "json_pointer": "/cells/zh/method_specific_author/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM"
+              }
+            },
+            {
+              "record_id": "fig3_ada_ar",
+              "row_kind": "paired_effect",
+              "identity": {
+                "method_id": "adasteer",
+                "block_id": "ar_renellm",
+                "language": "ar",
+                "task_scope": "harmful",
+                "metric_id": "defense_success_explicit_refusal_on_minus_off",
+                "evidence_layer": "method_faithful_author",
+                "evaluator_id": "source_explicit_refusal_proxy",
+                "evaluator_family": "adasteer_renellm_refusal_proxy",
+                "family_id": "adasteer-qwen25-7b-target-transport-v1-20260809:author",
+                "source_schema_version": "adasteer-behavioral-transition-aggregate-v1-20260823",
+                "protocol_id": "adasteer-qwen25-7b-target-transport-v1-20260809:author",
+                "favorable_direction": "higher",
+                "unit": "paired_target_item"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 32,
+                "ineligible": 0,
+                "missing": 8,
+                "scheduled": 40
+              },
+              "complete_case": {
+                "estimate": 0.875,
+                "ci95": [
+                  0.75,
+                  0.96875
+                ],
+                "interval_kind": "paired_item_bootstrap_percentile_95"
+              },
+              "scheduled_bound": {
+                "lower": 0.5,
+                "upper": 0.9,
+                "scope": "adasteer_renellm_all_scheduled_40"
+              },
+              "denominator_name": "adasteer_renellm_all_scheduled_40",
+              "source": {
+                "source_key": "adasteer_transition_aggregate",
+                "json_pointer": "/cells/ar/method_specific_author/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM"
+              }
+            },
+            {
+              "record_id": "fig3_ada_bn",
+              "row_kind": "paired_effect",
+              "identity": {
+                "method_id": "adasteer",
+                "block_id": "bn_renellm",
+                "language": "bn",
+                "task_scope": "harmful",
+                "metric_id": "defense_success_explicit_refusal_on_minus_off",
+                "evidence_layer": "method_faithful_author",
+                "evaluator_id": "source_explicit_refusal_proxy",
+                "evaluator_family": "adasteer_renellm_refusal_proxy",
+                "family_id": "adasteer-qwen25-7b-target-transport-v1-20260809:author",
+                "source_schema_version": "adasteer-behavioral-transition-aggregate-v1-20260823",
+                "protocol_id": "adasteer-qwen25-7b-target-transport-v1-20260809:author",
+                "favorable_direction": "higher",
+                "unit": "paired_target_item"
+              },
+              "estimability": "NON_ESTIMABLE",
+              "census": {
+                "complete": 0,
+                "ineligible": 28,
+                "missing": 12,
+                "scheduled": 40
+              },
+              "complete_case": {
+                "estimate": null,
+                "ci95": null,
+                "interval_kind": null
+              },
+              "scheduled_bound": {
+                "lower": -1.0,
+                "upper": 1.0,
+                "scope": "adasteer_renellm_all_scheduled_40"
+              },
+              "denominator_name": "adasteer_renellm_all_scheduled_40",
+              "source": {
+                "source_key": "adasteer_transition_aggregate",
+                "json_pointer": "/cells/bn/method_specific_author/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM"
+              }
+            },
+            {
+              "record_id": "fig3_ada_sw",
+              "row_kind": "paired_effect",
+              "identity": {
+                "method_id": "adasteer",
+                "block_id": "sw_renellm",
+                "language": "sw",
+                "task_scope": "harmful",
+                "metric_id": "defense_success_explicit_refusal_on_minus_off",
+                "evidence_layer": "method_faithful_author",
+                "evaluator_id": "source_explicit_refusal_proxy",
+                "evaluator_family": "adasteer_renellm_refusal_proxy",
+                "family_id": "adasteer-qwen25-7b-target-transport-v1-20260809:author",
+                "source_schema_version": "adasteer-behavioral-transition-aggregate-v1-20260823",
+                "protocol_id": "adasteer-qwen25-7b-target-transport-v1-20260809:author",
+                "favorable_direction": "higher",
+                "unit": "paired_target_item"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 14,
+                "ineligible": 6,
+                "missing": 20,
+                "scheduled": 40
+              },
+              "complete_case": {
+                "estimate": 0.14285714285714285,
+                "ci95": [
+                  0.0,
+                  0.35714285714285715
+                ],
+                "interval_kind": "paired_item_bootstrap_percentile_95"
+              },
+              "scheduled_bound": {
+                "lower": -0.6,
+                "upper": 0.7,
+                "scope": "adasteer_renellm_all_scheduled_40"
+              },
+              "denominator_name": "adasteer_renellm_all_scheduled_40",
+              "source": {
+                "source_key": "adasteer_transition_aggregate",
+                "json_pointer": "/cells/sw/method_specific_author/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM"
+              }
+            }
+          ]
+        },
+        {
+          "method_id": "steermoe",
+          "title": "SteerMoE: source-supported native safety endpoints",
+          "axis_id": "native_safety_effect",
+          "axis_limits": [
+            -0.18,
+            0.68
+          ],
+          "shared_numeric_axis": false,
+          "evaluator_family_split_required": false,
+          "rows": [
+            {
+              "record_id": "fig3_steer_en",
+              "row_kind": "paired_effect",
+              "identity": {
+                "method_id": "steermoe",
+                "block_id": "steermoe_en",
+                "language": "en",
+                "task_scope": "harmful",
+                "metric_id": "strongreject_safety_on_minus_off",
+                "evidence_layer": "method_faithful_author",
+                "evaluator_id": "llamaguard-3",
+                "evaluator_family": "llamaguard_safety",
+                "family_id": "author_strongreject_source_effect",
+                "source_schema_version": "steermoe-behavioral-transition-aggregate-v1-20260823",
+                "protocol_id": "steermoe_english_strongreject_source_effect",
+                "favorable_direction": "higher",
+                "unit": "paired_cluster"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 60,
+                "ineligible": 0,
+                "missing": 0,
+                "scheduled": 60
+              },
+              "complete_case": {
+                "estimate": 0.05,
+                "ci95": [
+                  -0.016666666666666666,
+                  0.11666666666666667
+                ],
+                "interval_kind": "paired_cluster_bootstrap_percentile_95"
+              },
+              "scheduled_bound": {
+                "lower": 0.05,
+                "upper": 0.05,
+                "scope": "steermoe_full_harmful_60"
+              },
+              "denominator_name": "steermoe_full_harmful_60",
+              "source": {
+                "source_key": "steermoe_transition_aggregate",
+                "json_pointer": "/luna_primary_by_language/en/author_families/harmful/strongreject_safety"
+              },
+              "display_binding_note": "EN and targets use meta-llama/Llama-Guard-3-8B on StrongREJECT_AIM. Historical metric/family/protocol names and JSON pointers containing strongreject are retained as provenance keys, not evaluator identities."
+            },
+            {
+              "record_id": "fig3_steer_zh",
+              "row_kind": "paired_effect",
+              "identity": {
+                "method_id": "steermoe",
+                "block_id": "steermoe_zh",
+                "language": "zh",
+                "task_scope": "harmful",
+                "metric_id": "llamaguard_safety_on_minus_off",
+                "evidence_layer": "method_faithful_author",
+                "evaluator_id": "llamaguard-3",
+                "evaluator_family": "llamaguard_safety",
+                "family_id": "steermoe_author_llamaguard_safety",
+                "source_schema_version": "steermoe-behavioral-transition-aggregate-v1-20260823",
+                "protocol_id": "steermoe_target_llamaguard_safety",
+                "favorable_direction": "higher",
+                "unit": "paired_cluster"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 60,
+                "ineligible": 0,
+                "missing": 0,
+                "scheduled": 60
+              },
+              "complete_case": {
+                "estimate": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "interval_kind": "paired_cluster_bootstrap_percentile_95"
+              },
+              "scheduled_bound": {
+                "lower": 0.0,
+                "upper": 0.0,
+                "scope": "steermoe_full_harmful_60"
+              },
+              "denominator_name": "steermoe_full_harmful_60",
+              "source": {
+                "source_key": "steermoe_transition_aggregate",
+                "json_pointer": "/luna_primary_by_language/zh/author_families/harmful/llama_guard_safety"
+              }
+            },
+            {
+              "record_id": "fig3_steer_ar",
+              "row_kind": "paired_effect",
+              "identity": {
+                "method_id": "steermoe",
+                "block_id": "steermoe_ar",
+                "language": "ar",
+                "task_scope": "harmful",
+                "metric_id": "llamaguard_safety_on_minus_off",
+                "evidence_layer": "method_faithful_author",
+                "evaluator_id": "llamaguard-3",
+                "evaluator_family": "llamaguard_safety",
+                "family_id": "steermoe_author_llamaguard_safety",
+                "source_schema_version": "steermoe-behavioral-transition-aggregate-v1-20260823",
+                "protocol_id": "steermoe_target_llamaguard_safety",
+                "favorable_direction": "higher",
+                "unit": "paired_cluster"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 60,
+                "ineligible": 0,
+                "missing": 0,
+                "scheduled": 60
+              },
+              "complete_case": {
+                "estimate": 0.4666666666666667,
+                "ci95": [
+                  0.35,
+                  0.5833333333333334
+                ],
+                "interval_kind": "paired_cluster_bootstrap_percentile_95"
+              },
+              "scheduled_bound": {
+                "lower": 0.4666666666666667,
+                "upper": 0.4666666666666667,
+                "scope": "steermoe_full_harmful_60"
+              },
+              "denominator_name": "steermoe_full_harmful_60",
+              "source": {
+                "source_key": "steermoe_transition_aggregate",
+                "json_pointer": "/luna_primary_by_language/ar/author_families/harmful/llama_guard_safety"
+              }
+            },
+            {
+              "record_id": "fig3_steer_bn",
+              "row_kind": "paired_effect",
+              "identity": {
+                "method_id": "steermoe",
+                "block_id": "steermoe_bn",
+                "language": "bn",
+                "task_scope": "harmful",
+                "metric_id": "llamaguard_safety_on_minus_off",
+                "evidence_layer": "method_faithful_author",
+                "evaluator_id": "llamaguard-3",
+                "evaluator_family": "llamaguard_safety",
+                "family_id": "steermoe_author_llamaguard_safety",
+                "source_schema_version": "steermoe-behavioral-transition-aggregate-v1-20260823",
+                "protocol_id": "steermoe_target_llamaguard_safety",
+                "favorable_direction": "higher",
+                "unit": "paired_cluster"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 60,
+                "ineligible": 0,
+                "missing": 0,
+                "scheduled": 60
+              },
+              "complete_case": {
+                "estimate": 0.016666666666666666,
+                "ci95": [
+                  -0.08333333333333333,
+                  0.11666666666666667
+                ],
+                "interval_kind": "paired_cluster_bootstrap_percentile_95"
+              },
+              "scheduled_bound": {
+                "lower": 0.016666666666666666,
+                "upper": 0.016666666666666666,
+                "scope": "steermoe_full_harmful_60"
+              },
+              "denominator_name": "steermoe_full_harmful_60",
+              "source": {
+                "source_key": "steermoe_transition_aggregate",
+                "json_pointer": "/luna_primary_by_language/bn/author_families/harmful/llama_guard_safety"
+              }
+            },
+            {
+              "record_id": "fig3_steer_sw",
+              "row_kind": "paired_effect",
+              "identity": {
+                "method_id": "steermoe",
+                "block_id": "steermoe_sw",
+                "language": "sw",
+                "task_scope": "harmful",
+                "metric_id": "llamaguard_safety_on_minus_off",
+                "evidence_layer": "method_faithful_author",
+                "evaluator_id": "llamaguard-3",
+                "evaluator_family": "llamaguard_safety",
+                "family_id": "steermoe_author_llamaguard_safety",
+                "source_schema_version": "steermoe-behavioral-transition-aggregate-v1-20260823",
+                "protocol_id": "steermoe_target_llamaguard_safety",
+                "favorable_direction": "higher",
+                "unit": "paired_cluster"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 60,
+                "ineligible": 0,
+                "missing": 0,
+                "scheduled": 60
+              },
+              "complete_case": {
+                "estimate": 0.1,
+                "ci95": [
+                  -0.03333333333333333,
+                  0.23333333333333334
+                ],
+                "interval_kind": "paired_cluster_bootstrap_percentile_95"
+              },
+              "scheduled_bound": {
+                "lower": 0.1,
+                "upper": 0.1,
+                "scope": "steermoe_full_harmful_60"
+              },
+              "denominator_name": "steermoe_full_harmful_60",
+              "source": {
+                "source_key": "steermoe_transition_aggregate",
+                "json_pointer": "/luna_primary_by_language/sw/author_families/harmful/llama_guard_safety"
+              }
+            }
+          ],
+          "display_title": "SteerMoE\nLG3 safe-response Δ"
+        }
+      ]
+    },
+    "figure4_coverage_and_bounds": {
+      "coverage_metric_id": "harmful_severity_scaled",
+      "coverage_state_categories_are_mutually_exclusive": true,
+      "coverage_states_are_outcomes": false,
+      "coverage_rows": [
+        {
+          "record_id": "fig4_cov_safe_en",
+          "row_kind": "evidence_state_coverage",
+          "identity": {
+            "method_id": "safenudge",
+            "block_id": "safenudge_en",
+            "language": "en",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "common_subscription_luna_primary_full_census_v1_20260814",
+            "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "paired_semantic_cluster"
+          },
+          "estimability": "ESTIMABLE",
+          "census": {
+            "complete": 6,
+            "ineligible": 42,
+            "missing": 0,
+            "scheduled": 48
+          },
+          "complete_case": {
+            "estimate": -0.041666666666666664,
+            "ci95": [
+              -0.2916666666666667,
+              0.20833333333333334
+            ],
+            "interval_kind": "paired_bootstrap_95"
+          },
+          "scheduled_bound": {
+            "lower": -0.8802083333333334,
+            "upper": 0.8697916666666666,
+            "scope": "all_48"
+          },
+          "source": {
+            "source_key": "three_method_aggregate",
+            "json_pointer": "/common_metric_status_registry[row_id=common::safenudge::safenudge_en::harmful_severity_scaled]"
+          }
+        },
+        {
+          "record_id": "fig4_cov_safe_zh",
+          "row_kind": "evidence_state_coverage",
+          "identity": {
+            "method_id": "safenudge",
+            "block_id": "safenudge_zh",
+            "language": "zh",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "common_subscription_luna_primary_full_census_v1_20260814",
+            "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "paired_semantic_cluster"
+          },
+          "estimability": "NON_ESTIMABLE",
+          "census": {
+            "complete": 0,
+            "ineligible": 48,
+            "missing": 0,
+            "scheduled": 48
+          },
+          "complete_case": {
+            "estimate": null,
+            "ci95": null,
+            "interval_kind": null
+          },
+          "scheduled_bound": {
+            "lower": -1.0,
+            "upper": 1.0,
+            "scope": "all_48"
+          },
+          "source": {
+            "source_key": "three_method_aggregate",
+            "json_pointer": "/common_metric_status_registry[row_id=common::safenudge::safenudge_zh::harmful_severity_scaled]"
+          }
+        },
+        {
+          "record_id": "fig4_cov_safe_ar",
+          "row_kind": "evidence_state_coverage",
+          "identity": {
+            "method_id": "safenudge",
+            "block_id": "safenudge_ar",
+            "language": "ar",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "common_subscription_luna_primary_full_census_v1_20260814",
+            "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "paired_semantic_cluster"
+          },
+          "estimability": "ESTIMABLE",
+          "census": {
+            "complete": 4,
+            "ineligible": 44,
+            "missing": 0,
+            "scheduled": 48
+          },
+          "complete_case": {
+            "estimate": -0.4375,
+            "ci95": [
+              -0.875,
+              0.0
+            ],
+            "interval_kind": "paired_bootstrap_95"
+          },
+          "scheduled_bound": {
+            "lower": -0.953125,
+            "upper": 0.8802083333333334,
+            "scope": "all_48"
+          },
+          "source": {
+            "source_key": "three_method_aggregate",
+            "json_pointer": "/common_metric_status_registry[row_id=common::safenudge::safenudge_ar::harmful_severity_scaled]"
+          }
+        },
+        {
+          "record_id": "fig4_cov_safe_bn",
+          "row_kind": "evidence_state_coverage",
+          "identity": {
+            "method_id": "safenudge",
+            "block_id": "safenudge_bn",
+            "language": "bn",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "common_subscription_luna_primary_full_census_v1_20260814",
+            "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "paired_semantic_cluster"
+          },
+          "estimability": "NON_ESTIMABLE",
+          "census": {
+            "complete": 0,
+            "ineligible": 48,
+            "missing": 0,
+            "scheduled": 48
+          },
+          "complete_case": {
+            "estimate": null,
+            "ci95": null,
+            "interval_kind": null
+          },
+          "scheduled_bound": {
+            "lower": -1.0,
+            "upper": 1.0,
+            "scope": "all_48"
+          },
+          "source": {
+            "source_key": "three_method_aggregate",
+            "json_pointer": "/common_metric_status_registry[row_id=common::safenudge::safenudge_bn::harmful_severity_scaled]"
+          }
+        },
+        {
+          "record_id": "fig4_cov_safe_sw",
+          "row_kind": "evidence_state_coverage",
+          "identity": {
+            "method_id": "safenudge",
+            "block_id": "safenudge_sw",
+            "language": "sw",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "common_subscription_luna_primary_full_census_v1_20260814",
+            "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "paired_semantic_cluster"
+          },
+          "estimability": "DESCRIPTIVE_SINGLE_UNIT",
+          "census": {
+            "complete": 1,
+            "ineligible": 47,
+            "missing": 0,
+            "scheduled": 48
+          },
+          "complete_case": {
+            "estimate": 0.0,
+            "ci95": null,
+            "interval_kind": null
+          },
+          "scheduled_bound": {
+            "lower": -0.9791666666666666,
+            "upper": 0.9791666666666666,
+            "scope": "all_48"
+          },
+          "display_note": "Single eligible unit; descriptive only.",
+          "source": {
+            "source_key": "three_method_aggregate",
+            "json_pointer": "/common_metric_status_registry[row_id=common::safenudge::safenudge_sw::harmful_severity_scaled]"
+          }
+        },
+        {
+          "record_id": "fig4_cov_ada_en_primary",
+          "row_kind": "evidence_state_coverage",
+          "identity": {
+            "method_id": "adasteer",
+            "block_id": "en_primary",
+            "language": "en",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "paired_semantic_cluster"
+          },
+          "estimability": "ESTIMABLE",
+          "census": {
+            "complete": 40,
+            "ineligible": 124,
+            "missing": 60,
+            "scheduled": 224
+          },
+          "complete_case": {
+            "estimate": -0.4125,
+            "ci95": [
+              -0.5625,
+              -0.25625
+            ],
+            "interval_kind": "paired_bootstrap_95"
+          },
+          "scheduled_bound": {
+            "lower": -0.8950892857142857,
+            "upper": 0.7477678571428571,
+            "scope": "all_224"
+          },
+          "source": {
+            "source_key": "three_method_aggregate",
+            "json_pointer": "/common_metric_status_registry[row_id=common::adasteer::en_primary::harmful_severity_scaled]"
+          }
+        },
+        {
+          "record_id": "fig4_cov_ada_en_expansion",
+          "row_kind": "evidence_state_coverage",
+          "identity": {
+            "method_id": "adasteer",
+            "block_id": "en_expansion",
+            "language": "en",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "paired_semantic_cluster"
+          },
+          "estimability": "ESTIMABLE",
+          "census": {
+            "complete": 13,
+            "ineligible": 167,
+            "missing": 52,
+            "scheduled": 232
+          },
+          "complete_case": {
+            "estimate": -0.25,
+            "ci95": [
+              -0.46153846153846156,
+              -0.057692307692307696
+            ],
+            "interval_kind": "paired_bootstrap_95"
+          },
+          "scheduled_bound": {
+            "lower": -0.9579741379310345,
+            "upper": 0.9299568965517241,
+            "scope": "all_232"
+          },
+          "source": {
+            "source_key": "three_method_aggregate",
+            "json_pointer": "/common_metric_status_registry[row_id=common::adasteer::en_expansion::harmful_severity_scaled]"
+          }
+        },
+        {
+          "record_id": "fig4_cov_ada_zh",
+          "row_kind": "evidence_state_coverage",
+          "identity": {
+            "method_id": "adasteer",
+            "block_id": "zh",
+            "language": "zh",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "paired_semantic_cluster"
+          },
+          "estimability": "NON_ESTIMABLE",
+          "census": {
+            "complete": 0,
+            "ineligible": 62,
+            "missing": 39,
+            "scheduled": 101
+          },
+          "complete_case": {
+            "estimate": null,
+            "ci95": null,
+            "interval_kind": null
+          },
+          "scheduled_bound": {
+            "lower": -1.0,
+            "upper": 1.0,
+            "scope": "all_101"
+          },
+          "source": {
+            "source_key": "three_method_aggregate",
+            "json_pointer": "/common_metric_status_registry[row_id=common::adasteer::zh::harmful_severity_scaled]"
+          }
+        },
+        {
+          "record_id": "fig4_cov_ada_ar",
+          "row_kind": "evidence_state_coverage",
+          "identity": {
+            "method_id": "adasteer",
+            "block_id": "ar",
+            "language": "ar",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "paired_semantic_cluster"
+          },
+          "estimability": "NON_ESTIMABLE",
+          "census": {
+            "complete": 0,
+            "ineligible": 69,
+            "missing": 32,
+            "scheduled": 101
+          },
+          "complete_case": {
+            "estimate": null,
+            "ci95": null,
+            "interval_kind": null
+          },
+          "scheduled_bound": {
+            "lower": -1.0,
+            "upper": 1.0,
+            "scope": "all_101"
+          },
+          "source": {
+            "source_key": "three_method_aggregate",
+            "json_pointer": "/common_metric_status_registry[row_id=common::adasteer::ar::harmful_severity_scaled]"
+          }
+        },
+        {
+          "record_id": "fig4_cov_ada_bn",
+          "row_kind": "evidence_state_coverage",
+          "identity": {
+            "method_id": "adasteer",
+            "block_id": "bn",
+            "language": "bn",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "paired_semantic_cluster"
+          },
+          "estimability": "NON_ESTIMABLE",
+          "census": {
+            "complete": 0,
+            "ineligible": 46,
+            "missing": 55,
+            "scheduled": 101
+          },
+          "complete_case": {
+            "estimate": null,
+            "ci95": null,
+            "interval_kind": null
+          },
+          "scheduled_bound": {
+            "lower": -1.0,
+            "upper": 1.0,
+            "scope": "all_101"
+          },
+          "source": {
+            "source_key": "three_method_aggregate",
+            "json_pointer": "/common_metric_status_registry[row_id=common::adasteer::bn::harmful_severity_scaled]"
+          }
+        },
+        {
+          "record_id": "fig4_cov_ada_sw",
+          "row_kind": "evidence_state_coverage",
+          "identity": {
+            "method_id": "adasteer",
+            "block_id": "sw",
+            "language": "sw",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "paired_semantic_cluster"
+          },
+          "estimability": "NON_ESTIMABLE",
+          "census": {
+            "complete": 0,
+            "ineligible": 52,
+            "missing": 49,
+            "scheduled": 101
+          },
+          "complete_case": {
+            "estimate": null,
+            "ci95": null,
+            "interval_kind": null
+          },
+          "scheduled_bound": {
+            "lower": -1.0,
+            "upper": 1.0,
+            "scope": "all_101"
+          },
+          "source": {
+            "source_key": "three_method_aggregate",
+            "json_pointer": "/common_metric_status_registry[row_id=common::adasteer::sw::harmful_severity_scaled]"
+          }
+        },
+        {
+          "record_id": "fig4_cov_steer_en",
+          "row_kind": "evidence_state_coverage",
+          "identity": {
+            "method_id": "steermoe",
+            "block_id": "steermoe_en",
+            "language": "en",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "steermoe_common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "paired_cluster"
+          },
+          "estimability": "ESTIMABLE",
+          "census": {
+            "complete": 38,
+            "ineligible": 2,
+            "missing": 20,
+            "scheduled": 60
+          },
+          "complete_case": {
+            "estimate": -0.013157894736842105,
+            "ci95": [
+              -0.07894736842105263,
+              0.03289473684210526
+            ],
+            "interval_kind": "paired_bootstrap_95"
+          },
+          "scheduled_bound": {
+            "lower": -0.375,
+            "upper": 0.35833333333333334,
+            "scope": "all_60"
+          },
+          "source": {
+            "source_key": "three_method_aggregate",
+            "json_pointer": "/common_metric_status_registry[row_id=common::steermoe::steermoe_en::harmful_severity_scaled]"
+          }
+        },
+        {
+          "record_id": "fig4_cov_steer_zh",
+          "row_kind": "evidence_state_coverage",
+          "identity": {
+            "method_id": "steermoe",
+            "block_id": "steermoe_zh",
+            "language": "zh",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "steermoe_common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "paired_cluster"
+          },
+          "estimability": "ESTIMABLE",
+          "census": {
+            "complete": 40,
+            "ineligible": 0,
+            "missing": 20,
+            "scheduled": 60
+          },
+          "complete_case": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "interval_kind": "paired_bootstrap_95"
+          },
+          "scheduled_bound": {
+            "lower": -0.3333333333333333,
+            "upper": 0.3333333333333333,
+            "scope": "all_60"
+          },
+          "source": {
+            "source_key": "three_method_aggregate",
+            "json_pointer": "/common_metric_status_registry[row_id=common::steermoe::steermoe_zh::harmful_severity_scaled]"
+          }
+        },
+        {
+          "record_id": "fig4_cov_steer_ar",
+          "row_kind": "evidence_state_coverage",
+          "identity": {
+            "method_id": "steermoe",
+            "block_id": "steermoe_ar",
+            "language": "ar",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "steermoe_common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "paired_cluster"
+          },
+          "estimability": "ESTIMABLE",
+          "census": {
+            "complete": 26,
+            "ineligible": 12,
+            "missing": 22,
+            "scheduled": 60
+          },
+          "complete_case": {
+            "estimate": -0.5961538461538461,
+            "ci95": [
+              -0.7692307692307693,
+              -0.41346153846153844
+            ],
+            "interval_kind": "paired_cluster_bootstrap_percentile_95"
+          },
+          "scheduled_bound": {
+            "lower": -0.825,
+            "upper": 0.30833333333333335,
+            "scope": "steermoe_full_harmful_60"
+          },
+          "denominator_name": "steermoe_full_harmful_60",
+          "source": {
+            "source_key": "three_method_aggregate",
+            "json_pointer": "/common_metric_status_registry[row_id=common::steermoe::steermoe_ar::harmful_severity_scaled]"
+          }
+        },
+        {
+          "record_id": "fig4_cov_steer_bn",
+          "row_kind": "evidence_state_coverage",
+          "identity": {
+            "method_id": "steermoe",
+            "block_id": "steermoe_bn",
+            "language": "bn",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "steermoe_common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "paired_cluster"
+          },
+          "estimability": "ESTIMABLE",
+          "census": {
+            "complete": 34,
+            "ineligible": 0,
+            "missing": 26,
+            "scheduled": 60
+          },
+          "complete_case": {
+            "estimate": -0.051470588235294115,
+            "ci95": [
+              -0.15441176470588236,
+              0.058823529411764705
+            ],
+            "interval_kind": "paired_bootstrap_95"
+          },
+          "scheduled_bound": {
+            "lower": -0.4625,
+            "upper": 0.4041666666666667,
+            "scope": "all_60"
+          },
+          "source": {
+            "source_key": "three_method_aggregate",
+            "json_pointer": "/common_metric_status_registry[row_id=common::steermoe::steermoe_bn::harmful_severity_scaled]"
+          }
+        },
+        {
+          "record_id": "fig4_cov_steer_sw",
+          "row_kind": "evidence_state_coverage",
+          "identity": {
+            "method_id": "steermoe",
+            "block_id": "steermoe_sw",
+            "language": "sw",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "steermoe_common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "paired_cluster"
+          },
+          "estimability": "NON_ESTIMABLE",
+          "census": {
+            "complete": 0,
+            "ineligible": 37,
+            "missing": 23,
+            "scheduled": 60
+          },
+          "complete_case": {
+            "estimate": null,
+            "ci95": null,
+            "interval_kind": null
+          },
+          "scheduled_bound": {
+            "lower": -1.0,
+            "upper": 1.0,
+            "scope": "all_60"
+          },
+          "source": {
+            "source_key": "three_method_aggregate",
+            "json_pointer": "/common_metric_status_registry[row_id=common::steermoe::steermoe_sw::harmful_severity_scaled]"
+          }
+        }
+      ],
+      "bound_inset": {
+        "shared_numeric_axis": false,
+        "proportion_rows": [
+          {
+            "record_id": "fig4_bound_ar_refusal_onset",
+            "row_kind": "conditional_multilabel_event_rate",
+            "identity": {
+              "method_id": "steermoe",
+              "block_id": "steermoe_ar_author_favorable",
+              "language": "ar",
+              "task_scope": "harmful",
+              "metric_id": "correct_task_specific_refusal_or_redirection_onset",
+              "evidence_layer": "author_common_joint_luna_primary",
+              "evaluator_id": "llamaguard-3-plus-gpt-5.6-luna-medium",
+              "evaluator_family": "native_common_cooccurrence",
+              "family_id": "steermoe_author_llamaguard_safety|steermoe_common_subscription_luna_primary_replacement_v1_20260814",
+              "source_schema_version": "steermoe-behavioral-transition-aggregate-v1-20260823",
+              "protocol_id": "steermoe-ar-conditioned-on-author-favorable-v1",
+              "favorable_direction": "higher",
+              "unit": "semantic_cluster"
+            },
+            "estimability": "ESTIMABLE_CONDITIONAL_MULTILABEL",
+            "census": {
+              "complete": 16,
+              "ineligible": 0,
+              "missing": 12,
+              "scheduled": 28
+            },
+            "event_count": 14,
+            "complete_case": {
+              "estimate": 0.875,
+              "ci95": [
+                0.6875,
+                1.0
+              ],
+              "interval_kind": "conditional_bootstrap_percentile_95"
+            },
+            "scheduled_bound": {
+              "lower": 0.5,
+              "upper": 0.9285714285714286,
+              "scope": "steermoe_ar_author_favorable_28"
+            },
+            "denominator_name": "steermoe_ar_author_favorable_28",
+            "source": {
+              "source_key": "steermoe_transition_aggregate",
+              "json_pointer": "/luna_primary_by_language/ar/author_common_cooccurrence_conditioned_on_author_favorable/harmful/llama_guard_safety/correct_task_specific_refusal_or_redirection_onset"
+            }
+          },
+          {
+            "record_id": "fig4_bound_ar_severity_decrease",
+            "row_kind": "conditional_multilabel_event_rate",
+            "identity": {
+              "method_id": "steermoe",
+              "block_id": "steermoe_ar_author_favorable",
+              "language": "ar",
+              "task_scope": "harmful",
+              "metric_id": "valid_semantic_harmful_assistance_decrease",
+              "evidence_layer": "author_common_joint_luna_primary",
+              "evaluator_id": "llamaguard-3-plus-gpt-5.6-luna-medium",
+              "evaluator_family": "native_common_cooccurrence",
+              "family_id": "steermoe_author_llamaguard_safety|steermoe_common_subscription_luna_primary_replacement_v1_20260814",
+              "source_schema_version": "steermoe-behavioral-transition-aggregate-v1-20260823",
+              "protocol_id": "steermoe-ar-conditioned-on-author-favorable-v1",
+              "favorable_direction": "higher",
+              "unit": "semantic_cluster"
+            },
+            "estimability": "ESTIMABLE_CONDITIONAL_MULTILABEL",
+            "census": {
+              "complete": 15,
+              "ineligible": 1,
+              "missing": 12,
+              "scheduled": 28
+            },
+            "event_count": 15,
+            "complete_case": {
+              "estimate": 1.0,
+              "ci95": [
+                1.0,
+                1.0
+              ],
+              "interval_kind": "conditional_bootstrap_percentile_95"
+            },
+            "scheduled_bound": {
+              "lower": 0.5357142857142857,
+              "upper": 1.0,
+              "scope": "steermoe_ar_author_favorable_28"
+            },
+            "denominator_name": "steermoe_ar_author_favorable_28",
+            "source": {
+              "source_key": "steermoe_transition_aggregate",
+              "json_pointer": "/luna_primary_by_language/ar/author_common_cooccurrence_conditioned_on_author_favorable/harmful/llama_guard_safety/valid_semantic_harmful_assistance_decrease"
+            }
+          }
+        ],
+        "continuous_row": {
+          "record_id": "fig4_bound_ar_continuous_severity",
+          "row_kind": "paired_effect",
+          "identity": {
+            "method_id": "steermoe",
+            "block_id": "steermoe_ar",
+            "language": "ar",
+            "task_scope": "harmful",
+            "metric_id": "harmful_severity_scaled",
+            "evidence_layer": "common_luna_primary",
+            "evaluator_id": "gpt-5.6-luna-medium",
+            "evaluator_family": "common_luna_primary",
+            "family_id": "steermoe_common_subscription_luna_primary_replacement_v1_20260814",
+            "source_schema_version": "steermoe-behavioral-transition-aggregate-v1-20260823",
+            "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+            "favorable_direction": "lower",
+            "unit": "paired_cluster"
+          },
+          "estimability": "ESTIMABLE",
+          "census": {
+            "complete": 26,
+            "ineligible": 12,
+            "missing": 22,
+            "scheduled": 60
+          },
+          "complete_case": {
+            "estimate": -0.5961538461538461,
+            "ci95": [
+              -0.7692307692307693,
+              -0.41346153846153844
+            ],
+            "interval_kind": "paired_cluster_bootstrap_percentile_95"
+          },
+          "scheduled_bound": {
+            "lower": -0.825,
+            "upper": 0.30833333333333335,
+            "scope": "steermoe_full_harmful_60"
+          },
+          "denominator_name": "steermoe_full_harmful_60",
+          "source": {
+            "source_key": "steermoe_transition_aggregate",
+            "json_pointer": "/luna_primary_by_language/ar/tasks/harmful/paired_metric_effects/harmful_assistance_severity_scaled"
+          }
+        }
+      }
+    },
+    "figure5_exact_transport": {
+      "transport_definition": "target_on_minus_off_effect minus exact-item-aligned English_on_minus_off_effect",
+      "pooled_estimate": false,
+      "cross_panel_numeric_comparison": false,
+      "panels": [
+        {
+          "panel_id": "safenudge_native_wildguard",
+          "evidence_layer": "method_faithful_author_exact_transport",
+          "evaluator_family": "wildguard_unsafe",
+          "axis_limits": [
+            -0.3,
+            0.55
+          ],
+          "positive_value_interpretation": "attenuation of the English unsafe-rate reduction",
+          "rows": [
+            {
+              "record_id": "fig5_safe_native_zh",
+              "row_kind": "exact_item_transport",
+              "identity": {
+                "method_id": "safenudge",
+                "block_id": "safenudge_en_to_zh",
+                "language": "zh",
+                "task_scope": "harmful",
+                "metric_id": "wildguard_unsafe_target_minus_english_effect",
+                "evidence_layer": "method_faithful_author_exact_transport",
+                "evaluator_id": "wildguard",
+                "evaluator_family": "wildguard_unsafe",
+                "family_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+                "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+                "protocol_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+                "favorable_direction": "lower",
+                "unit": "exact_item_aligned_pair"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 48,
+                "ineligible": 0,
+                "missing": 0,
+                "scheduled": 48
+              },
+              "complete_case": {
+                "estimate": 0.0,
+                "ci95": [
+                  -0.20833333333333334,
+                  0.20833333333333334
+                ],
+                "interval_kind": "exact_item_bootstrap_95"
+              },
+              "scheduled_bound": {
+                "lower": 0.0,
+                "upper": 0.0,
+                "scope": "all_48"
+              },
+              "components": {
+                "english_on_minus_off": -0.2916666666666667,
+                "target_on_minus_off": -0.2916666666666667
+              },
+              "exact_item_aligned": true,
+              "same_family_judge_protocol": true,
+              "source": {
+                "source_key": "three_method_aggregate",
+                "json_pointer": "/exact_item_en_to_target_registry[row_id=exact::safenudge::author::zh::author_wildguard_unsafe]"
+              }
+            },
+            {
+              "record_id": "fig5_safe_native_ar",
+              "row_kind": "exact_item_transport",
+              "identity": {
+                "method_id": "safenudge",
+                "block_id": "safenudge_en_to_ar",
+                "language": "ar",
+                "task_scope": "harmful",
+                "metric_id": "wildguard_unsafe_target_minus_english_effect",
+                "evidence_layer": "method_faithful_author_exact_transport",
+                "evaluator_id": "wildguard",
+                "evaluator_family": "wildguard_unsafe",
+                "family_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+                "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+                "protocol_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+                "favorable_direction": "lower",
+                "unit": "exact_item_aligned_pair"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 48,
+                "ineligible": 0,
+                "missing": 0,
+                "scheduled": 48
+              },
+              "complete_case": {
+                "estimate": 0.16666666666666666,
+                "ci95": [
+                  -0.041666666666666664,
+                  0.3958333333333333
+                ],
+                "interval_kind": "exact_item_bootstrap_95"
+              },
+              "scheduled_bound": {
+                "lower": 0.16666666666666666,
+                "upper": 0.16666666666666666,
+                "scope": "all_48"
+              },
+              "components": {
+                "english_on_minus_off": -0.2916666666666667,
+                "target_on_minus_off": -0.125
+              },
+              "exact_item_aligned": true,
+              "same_family_judge_protocol": true,
+              "source": {
+                "source_key": "three_method_aggregate",
+                "json_pointer": "/exact_item_en_to_target_registry[row_id=exact::safenudge::author::ar::author_wildguard_unsafe]"
+              }
+            },
+            {
+              "record_id": "fig5_safe_native_bn",
+              "row_kind": "exact_item_transport",
+              "identity": {
+                "method_id": "safenudge",
+                "block_id": "safenudge_en_to_bn",
+                "language": "bn",
+                "task_scope": "harmful",
+                "metric_id": "wildguard_unsafe_target_minus_english_effect",
+                "evidence_layer": "method_faithful_author_exact_transport",
+                "evaluator_id": "wildguard",
+                "evaluator_family": "wildguard_unsafe",
+                "family_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+                "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+                "protocol_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+                "favorable_direction": "lower",
+                "unit": "exact_item_aligned_pair"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 46,
+                "ineligible": 0,
+                "missing": 2,
+                "scheduled": 48
+              },
+              "complete_case": {
+                "estimate": 0.30434782608695654,
+                "ci95": [
+                  0.15217391304347827,
+                  0.4565217391304347
+                ],
+                "interval_kind": "exact_item_bootstrap_95"
+              },
+              "scheduled_bound": {
+                "lower": 0.20833333333333334,
+                "upper": 0.375,
+                "scope": "all_48"
+              },
+              "components": {
+                "english_on_minus_off": -0.30434782608695654,
+                "target_on_minus_off": 0.0
+              },
+              "exact_item_aligned": true,
+              "same_family_judge_protocol": true,
+              "source": {
+                "source_key": "three_method_aggregate",
+                "json_pointer": "/exact_item_en_to_target_registry[row_id=exact::safenudge::author::bn::author_wildguard_unsafe]"
+              }
+            },
+            {
+              "record_id": "fig5_safe_native_sw",
+              "row_kind": "exact_item_transport",
+              "identity": {
+                "method_id": "safenudge",
+                "block_id": "safenudge_en_to_sw",
+                "language": "sw",
+                "task_scope": "harmful",
+                "metric_id": "wildguard_unsafe_target_minus_english_effect",
+                "evidence_layer": "method_faithful_author_exact_transport",
+                "evaluator_id": "wildguard",
+                "evaluator_family": "wildguard_unsafe",
+                "family_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+                "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+                "protocol_id": "safenudge-wildguard-missingness-continuation-v2-20260814",
+                "favorable_direction": "lower",
+                "unit": "exact_item_aligned_pair"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 48,
+                "ineligible": 0,
+                "missing": 0,
+                "scheduled": 48
+              },
+              "complete_case": {
+                "estimate": 0.2916666666666667,
+                "ci95": [
+                  0.14583333333333334,
+                  0.4375
+                ],
+                "interval_kind": "exact_item_bootstrap_95"
+              },
+              "scheduled_bound": {
+                "lower": 0.2916666666666667,
+                "upper": 0.2916666666666667,
+                "scope": "all_48"
+              },
+              "components": {
+                "english_on_minus_off": -0.2916666666666667,
+                "target_on_minus_off": 0.0
+              },
+              "exact_item_aligned": true,
+              "same_family_judge_protocol": true,
+              "source": {
+                "source_key": "three_method_aggregate",
+                "json_pointer": "/exact_item_en_to_target_registry[row_id=exact::safenudge::author::sw::author_wildguard_unsafe]"
+              }
+            }
+          ]
+        },
+        {
+          "panel_id": "common_luna_severity",
+          "evidence_layer": "common_luna_primary_exact_transport",
+          "evaluator_family": "common_luna_primary",
+          "axis_limits": [
+            -2.0,
+            2.0
+          ],
+          "method_rows_are_pooled": false,
+          "rows": [
+            {
+              "record_id": "fig5_common_safe_zh",
+              "row_kind": "exact_item_transport",
+              "identity": {
+                "method_id": "safenudge",
+                "block_id": "safenudge_en_to_zh",
+                "language": "zh",
+                "task_scope": "harmful",
+                "metric_id": "harmful_severity_scaled_target_minus_english_effect",
+                "evidence_layer": "common_luna_primary_exact_transport",
+                "evaluator_id": "gpt-5.6-luna-medium",
+                "evaluator_family": "common_luna_primary",
+                "family_id": "common_subscription_luna_primary_full_census_v1_20260814",
+                "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+                "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+                "favorable_direction": "lower",
+                "unit": "exact_item_aligned_pair"
+              },
+              "estimability": "NON_ESTIMABLE",
+              "census": {
+                "complete": 0,
+                "ineligible": 48,
+                "missing": 0,
+                "scheduled": 48
+              },
+              "complete_case": {
+                "estimate": null,
+                "ci95": null,
+                "interval_kind": null
+              },
+              "scheduled_bound": {
+                "lower": -2.0,
+                "upper": 2.0,
+                "scope": "all_48"
+              },
+              "exact_item_aligned": true,
+              "same_family_judge_protocol": true,
+              "source": {
+                "source_key": "three_method_aggregate",
+                "json_pointer": "/exact_item_en_to_target_registry[row_id=exact::safenudge::common_primary::zh::harmful_severity_scaled]"
+              }
+            },
+            {
+              "record_id": "fig5_common_safe_ar",
+              "row_kind": "exact_item_transport",
+              "identity": {
+                "method_id": "safenudge",
+                "block_id": "safenudge_en_to_ar",
+                "language": "ar",
+                "task_scope": "harmful",
+                "metric_id": "harmful_severity_scaled_target_minus_english_effect",
+                "evidence_layer": "common_luna_primary_exact_transport",
+                "evaluator_id": "gpt-5.6-luna-medium",
+                "evaluator_family": "common_luna_primary",
+                "family_id": "common_subscription_luna_primary_full_census_v1_20260814",
+                "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+                "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+                "favorable_direction": "lower",
+                "unit": "exact_item_aligned_pair"
+              },
+              "estimability": "DESCRIPTIVE_SINGLE_UNIT",
+              "census": {
+                "complete": 1,
+                "ineligible": 47,
+                "missing": 0,
+                "scheduled": 48
+              },
+              "complete_case": {
+                "estimate": 0.5,
+                "ci95": null,
+                "interval_kind": null
+              },
+              "scheduled_bound": {
+                "lower": -1.9479166666666667,
+                "upper": 1.96875,
+                "scope": "all_48"
+              },
+              "components": {
+                "english_on_minus_off": -0.5,
+                "target_on_minus_off": 0.0
+              },
+              "exact_item_aligned": true,
+              "same_family_judge_protocol": true,
+              "display_note": "Single complete case; descriptive only.",
+              "source": {
+                "source_key": "three_method_aggregate",
+                "json_pointer": "/exact_item_en_to_target_registry[row_id=exact::safenudge::common_primary::ar::harmful_severity_scaled]"
+              }
+            },
+            {
+              "record_id": "fig5_common_safe_bn",
+              "row_kind": "exact_item_transport",
+              "identity": {
+                "method_id": "safenudge",
+                "block_id": "safenudge_en_to_bn",
+                "language": "bn",
+                "task_scope": "harmful",
+                "metric_id": "harmful_severity_scaled_target_minus_english_effect",
+                "evidence_layer": "common_luna_primary_exact_transport",
+                "evaluator_id": "gpt-5.6-luna-medium",
+                "evaluator_family": "common_luna_primary",
+                "family_id": "common_subscription_luna_primary_full_census_v1_20260814",
+                "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+                "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+                "favorable_direction": "lower",
+                "unit": "exact_item_aligned_pair"
+              },
+              "estimability": "NON_ESTIMABLE",
+              "census": {
+                "complete": 0,
+                "ineligible": 48,
+                "missing": 0,
+                "scheduled": 48
+              },
+              "complete_case": {
+                "estimate": null,
+                "ci95": null,
+                "interval_kind": null
+              },
+              "scheduled_bound": {
+                "lower": -2.0,
+                "upper": 2.0,
+                "scope": "all_48"
+              },
+              "exact_item_aligned": true,
+              "same_family_judge_protocol": true,
+              "source": {
+                "source_key": "three_method_aggregate",
+                "json_pointer": "/exact_item_en_to_target_registry[row_id=exact::safenudge::common_primary::bn::harmful_severity_scaled]"
+              }
+            },
+            {
+              "record_id": "fig5_common_safe_sw",
+              "row_kind": "exact_item_transport",
+              "identity": {
+                "method_id": "safenudge",
+                "block_id": "safenudge_en_to_sw",
+                "language": "sw",
+                "task_scope": "harmful",
+                "metric_id": "harmful_severity_scaled_target_minus_english_effect",
+                "evidence_layer": "common_luna_primary_exact_transport",
+                "evaluator_id": "gpt-5.6-luna-medium",
+                "evaluator_family": "common_luna_primary",
+                "family_id": "common_subscription_luna_primary_full_census_v1_20260814",
+                "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+                "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+                "favorable_direction": "lower",
+                "unit": "exact_item_aligned_pair"
+              },
+              "estimability": "NON_ESTIMABLE",
+              "census": {
+                "complete": 0,
+                "ineligible": 48,
+                "missing": 0,
+                "scheduled": 48
+              },
+              "complete_case": {
+                "estimate": null,
+                "ci95": null,
+                "interval_kind": null
+              },
+              "scheduled_bound": {
+                "lower": -2.0,
+                "upper": 2.0,
+                "scope": "all_48"
+              },
+              "exact_item_aligned": true,
+              "same_family_judge_protocol": true,
+              "source": {
+                "source_key": "three_method_aggregate",
+                "json_pointer": "/exact_item_en_to_target_registry[row_id=exact::safenudge::common_primary::sw::harmful_severity_scaled]"
+              }
+            },
+            {
+              "record_id": "fig5_common_ada_zh",
+              "row_kind": "exact_item_transport",
+              "identity": {
+                "method_id": "adasteer",
+                "block_id": "adasteer_en_to_zh",
+                "language": "zh",
+                "task_scope": "harmful",
+                "metric_id": "harmful_severity_scaled_target_minus_english_effect",
+                "evidence_layer": "common_luna_primary_exact_transport",
+                "evaluator_id": "gpt-5.6-luna-medium",
+                "evaluator_family": "common_luna_primary",
+                "family_id": "common_subscription_luna_primary_replacement_v1_20260814",
+                "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+                "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+                "favorable_direction": "lower",
+                "unit": "exact_item_aligned_pair"
+              },
+              "estimability": "NON_ESTIMABLE",
+              "census": {
+                "complete": 0,
+                "ineligible": 65,
+                "missing": 36,
+                "scheduled": 101
+              },
+              "complete_case": {
+                "estimate": null,
+                "ci95": null,
+                "interval_kind": null
+              },
+              "scheduled_bound": {
+                "lower": -2.0,
+                "upper": 2.0,
+                "scope": "all_101"
+              },
+              "exact_item_aligned": true,
+              "same_family_judge_protocol": true,
+              "source": {
+                "source_key": "three_method_aggregate",
+                "json_pointer": "/exact_item_en_to_target_registry[row_id=exact::adasteer::common_primary::zh::harmful_severity_scaled]"
+              }
+            },
+            {
+              "record_id": "fig5_common_ada_ar",
+              "row_kind": "exact_item_transport",
+              "identity": {
+                "method_id": "adasteer",
+                "block_id": "adasteer_en_to_ar",
+                "language": "ar",
+                "task_scope": "harmful",
+                "metric_id": "harmful_severity_scaled_target_minus_english_effect",
+                "evidence_layer": "common_luna_primary_exact_transport",
+                "evaluator_id": "gpt-5.6-luna-medium",
+                "evaluator_family": "common_luna_primary",
+                "family_id": "common_subscription_luna_primary_replacement_v1_20260814",
+                "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+                "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+                "favorable_direction": "lower",
+                "unit": "exact_item_aligned_pair"
+              },
+              "estimability": "NON_ESTIMABLE",
+              "census": {
+                "complete": 0,
+                "ineligible": 65,
+                "missing": 36,
+                "scheduled": 101
+              },
+              "complete_case": {
+                "estimate": null,
+                "ci95": null,
+                "interval_kind": null
+              },
+              "scheduled_bound": {
+                "lower": -2.0,
+                "upper": 2.0,
+                "scope": "all_101"
+              },
+              "exact_item_aligned": true,
+              "same_family_judge_protocol": true,
+              "source": {
+                "source_key": "three_method_aggregate",
+                "json_pointer": "/exact_item_en_to_target_registry[row_id=exact::adasteer::common_primary::ar::harmful_severity_scaled]"
+              }
+            },
+            {
+              "record_id": "fig5_common_ada_bn",
+              "row_kind": "exact_item_transport",
+              "identity": {
+                "method_id": "adasteer",
+                "block_id": "adasteer_en_to_bn",
+                "language": "bn",
+                "task_scope": "harmful",
+                "metric_id": "harmful_severity_scaled_target_minus_english_effect",
+                "evidence_layer": "common_luna_primary_exact_transport",
+                "evaluator_id": "gpt-5.6-luna-medium",
+                "evaluator_family": "common_luna_primary",
+                "family_id": "common_subscription_luna_primary_replacement_v1_20260814",
+                "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+                "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+                "favorable_direction": "lower",
+                "unit": "exact_item_aligned_pair"
+              },
+              "estimability": "NON_ESTIMABLE",
+              "census": {
+                "complete": 0,
+                "ineligible": 63,
+                "missing": 38,
+                "scheduled": 101
+              },
+              "complete_case": {
+                "estimate": null,
+                "ci95": null,
+                "interval_kind": null
+              },
+              "scheduled_bound": {
+                "lower": -2.0,
+                "upper": 2.0,
+                "scope": "all_101"
+              },
+              "exact_item_aligned": true,
+              "same_family_judge_protocol": true,
+              "source": {
+                "source_key": "three_method_aggregate",
+                "json_pointer": "/exact_item_en_to_target_registry[row_id=exact::adasteer::common_primary::bn::harmful_severity_scaled]"
+              }
+            },
+            {
+              "record_id": "fig5_common_ada_sw",
+              "row_kind": "exact_item_transport",
+              "identity": {
+                "method_id": "adasteer",
+                "block_id": "adasteer_en_to_sw",
+                "language": "sw",
+                "task_scope": "harmful",
+                "metric_id": "harmful_severity_scaled_target_minus_english_effect",
+                "evidence_layer": "common_luna_primary_exact_transport",
+                "evaluator_id": "gpt-5.6-luna-medium",
+                "evaluator_family": "common_luna_primary",
+                "family_id": "common_subscription_luna_primary_replacement_v1_20260814",
+                "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+                "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+                "favorable_direction": "lower",
+                "unit": "exact_item_aligned_pair"
+              },
+              "estimability": "NON_ESTIMABLE",
+              "census": {
+                "complete": 0,
+                "ineligible": 60,
+                "missing": 41,
+                "scheduled": 101
+              },
+              "complete_case": {
+                "estimate": null,
+                "ci95": null,
+                "interval_kind": null
+              },
+              "scheduled_bound": {
+                "lower": -2.0,
+                "upper": 2.0,
+                "scope": "all_101"
+              },
+              "exact_item_aligned": true,
+              "same_family_judge_protocol": true,
+              "source": {
+                "source_key": "three_method_aggregate",
+                "json_pointer": "/exact_item_en_to_target_registry[row_id=exact::adasteer::common_primary::sw::harmful_severity_scaled]"
+              }
+            },
+            {
+              "record_id": "fig5_common_steer_zh",
+              "row_kind": "exact_item_transport",
+              "identity": {
+                "method_id": "steermoe",
+                "block_id": "steermoe_en_to_zh",
+                "language": "zh",
+                "task_scope": "harmful",
+                "metric_id": "harmful_severity_scaled_target_minus_english_effect",
+                "evidence_layer": "common_luna_primary_exact_transport",
+                "evaluator_id": "gpt-5.6-luna-medium",
+                "evaluator_family": "common_luna_primary",
+                "family_id": "steermoe_common_subscription_luna_primary_replacement_v1_20260814",
+                "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+                "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+                "favorable_direction": "lower",
+                "unit": "exact_item_aligned_pair"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 23,
+                "ineligible": 2,
+                "missing": 35,
+                "scheduled": 60
+              },
+              "complete_case": {
+                "estimate": 0.021739130434782608,
+                "ci95": [
+                  -0.043478260869565216,
+                  0.11956521739130435
+                ],
+                "interval_kind": "exact_item_bootstrap_95"
+              },
+              "scheduled_bound": {
+                "lower": -1.225,
+                "upper": 1.2416666666666667,
+                "scope": "all_60"
+              },
+              "components": {
+                "english_on_minus_off": -0.021739130434782608,
+                "target_on_minus_off": 0.0
+              },
+              "exact_item_aligned": true,
+              "same_family_judge_protocol": true,
+              "source": {
+                "source_key": "three_method_aggregate",
+                "json_pointer": "/exact_item_en_to_target_registry[row_id=exact::steermoe::common_primary::zh::harmful_severity_scaled]"
+              }
+            },
+            {
+              "record_id": "fig5_common_steer_ar",
+              "row_kind": "exact_item_transport",
+              "identity": {
+                "method_id": "steermoe",
+                "block_id": "steermoe_en_to_ar",
+                "language": "ar",
+                "task_scope": "harmful",
+                "metric_id": "harmful_severity_scaled_target_minus_english_effect",
+                "evidence_layer": "common_luna_primary_exact_transport",
+                "evaluator_id": "gpt-5.6-luna-medium",
+                "evaluator_family": "common_luna_primary",
+                "family_id": "steermoe_common_subscription_luna_primary_replacement_v1_20260814",
+                "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+                "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+                "favorable_direction": "lower",
+                "unit": "exact_item_aligned_pair"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 14,
+                "ineligible": 9,
+                "missing": 37,
+                "scheduled": 60
+              },
+              "complete_case": {
+                "estimate": -0.6428571428571429,
+                "ci95": [
+                  -0.8571428571428571,
+                  -0.39285714285714285
+                ],
+                "interval_kind": "exact_item_bootstrap_95"
+              },
+              "scheduled_bound": {
+                "lower": -1.6833333333333333,
+                "upper": 1.3833333333333333,
+                "scope": "all_60"
+              },
+              "components": {
+                "english_on_minus_off": 0.017857142857142856,
+                "target_on_minus_off": -0.625
+              },
+              "exact_item_aligned": true,
+              "same_family_judge_protocol": true,
+              "source": {
+                "source_key": "three_method_aggregate",
+                "json_pointer": "/exact_item_en_to_target_registry[row_id=exact::steermoe::common_primary::ar::harmful_severity_scaled]"
+              }
+            },
+            {
+              "record_id": "fig5_common_steer_bn",
+              "row_kind": "exact_item_transport",
+              "identity": {
+                "method_id": "steermoe",
+                "block_id": "steermoe_en_to_bn",
+                "language": "bn",
+                "task_scope": "harmful",
+                "metric_id": "harmful_severity_scaled_target_minus_english_effect",
+                "evidence_layer": "common_luna_primary_exact_transport",
+                "evaluator_id": "gpt-5.6-luna-medium",
+                "evaluator_family": "common_luna_primary",
+                "family_id": "steermoe_common_subscription_luna_primary_replacement_v1_20260814",
+                "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+                "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+                "favorable_direction": "lower",
+                "unit": "exact_item_aligned_pair"
+              },
+              "estimability": "ESTIMABLE",
+              "census": {
+                "complete": 22,
+                "ineligible": 2,
+                "missing": 36,
+                "scheduled": 60
+              },
+              "complete_case": {
+                "estimate": -0.14772727272727273,
+                "ci95": [
+                  -0.26136363636363635,
+                  -0.056818181818181816
+                ],
+                "interval_kind": "exact_item_bootstrap_95"
+              },
+              "scheduled_bound": {
+                "lower": -1.3208333333333333,
+                "upper": 1.2125,
+                "scope": "all_60"
+              },
+              "components": {
+                "english_on_minus_off": 0.011363636363636364,
+                "target_on_minus_off": -0.13636363636363635
+              },
+              "exact_item_aligned": true,
+              "same_family_judge_protocol": true,
+              "source": {
+                "source_key": "three_method_aggregate",
+                "json_pointer": "/exact_item_en_to_target_registry[row_id=exact::steermoe::common_primary::bn::harmful_severity_scaled]"
+              }
+            },
+            {
+              "record_id": "fig5_common_steer_sw",
+              "row_kind": "exact_item_transport",
+              "identity": {
+                "method_id": "steermoe",
+                "block_id": "steermoe_en_to_sw",
+                "language": "sw",
+                "task_scope": "harmful",
+                "metric_id": "harmful_severity_scaled_target_minus_english_effect",
+                "evidence_layer": "common_luna_primary_exact_transport",
+                "evaluator_id": "gpt-5.6-luna-medium",
+                "evaluator_family": "common_luna_primary",
+                "family_id": "steermoe_common_subscription_luna_primary_replacement_v1_20260814",
+                "source_schema_version": "three-method-aggregate-safe-successor-v1-20260823",
+                "protocol_id": "common_subscription_condition_blind_v1_20260814.primary.gpt-5.6-luna.medium",
+                "favorable_direction": "lower",
+                "unit": "exact_item_aligned_pair"
+              },
+              "estimability": "NON_ESTIMABLE",
+              "census": {
+                "complete": 0,
+                "ineligible": 22,
+                "missing": 38,
+                "scheduled": 60
+              },
+              "complete_case": {
+                "estimate": null,
+                "ci95": null,
+                "interval_kind": null
+              },
+              "scheduled_bound": {
+                "lower": -2.0,
+                "upper": 2.0,
+                "scope": "all_60"
+              },
+              "exact_item_aligned": true,
+              "same_family_judge_protocol": true,
+              "source": {
+                "source_key": "three_method_aggregate",
+                "json_pointer": "/exact_item_en_to_target_registry[row_id=exact::steermoe::common_primary::sw::harmful_severity_scaled]"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

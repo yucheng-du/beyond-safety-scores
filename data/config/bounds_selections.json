@@ -1,0 +1,341 @@
+{
+  "schema_version": "bounds-statistics-config-v1",
+  "post_hoc": true,
+  "date": "2026-09-08",
+  "sources": {
+    "data/adasteer/joint_recovery.json": {
+      "sha256": "6abfc1a657925f1764c2324e639fc45b63900dc1c7ae86cae82d8f633ae916c7"
+    },
+    "data/adasteer/arm_zh.json": {
+      "sha256": "d3c421418515956f5b3dd1ee29e7a84fa981d848e4e39f0627c6abbda3a90191"
+    },
+    "data/adasteer/arm_ar.json": {
+      "sha256": "d718dc6335dd94224d0bbdd5ccb1fdaaa12d501c52154f07fa2866e19e87233e"
+    },
+    "data/adasteer/arm_bn.json": {
+      "sha256": "f2b5ef002aaa66448efe2b7af48c65d129a6da37de31834a60e4e41cd6c9c913"
+    },
+    "data/adasteer/arm_sw.json": {
+      "sha256": "a1d6f532eda37c8a7d4ad09e8d61bf6eb79198f12f83a93aede3f2e3f5239f3a"
+    },
+    "data/steermoe/joint_recovery_qc.json": {
+      "sha256": "0182968e53452a07c4e9e53db5f9bfdad9896cf2b7ef8bec9ce3143620a598c6"
+    },
+    "data/safenudge/joint_recovery.json": {
+      "sha256": "d65d4fa6b9abd8839b432778117273e31b75b5935a77afe57c7c9b11328136f5"
+    },
+    "data/adasteer/transition_aggregate.json": {
+      "sha256": "234bfecec5181abc72738c946b908e803b3b5aa7a724ca62f7af2f6ed6760a37"
+    },
+    "data/registry/three_method_aggregate.json": {
+      "sha256": "3be94bf91baffa8f0ca61386aad60157a48dbe0166d593c10827c3fbb4038c4f"
+    },
+    "outputs/tables/credit_withdrawal_sensitivity.json": {
+      "computed_by": "audit/sensitivity.py"
+    },
+    "data/steermoe/ar_v2_recovery.json": {
+      "sha256": "49a57ca1beb441fd41b91b4d10743f0cbc96174b48ed89153bebe2b582f85bfb"
+    },
+    "data/registry/safenudge_aggregate.json": {
+      "sha256": "a0da60712dd41c9947a7d3d2cacfc28e75b427d9651cccb7743263cef0e91285"
+    }
+  },
+  "selections": {
+    "ada_zh_strata": {
+      "source_path": "data/adasteer/joint_recovery.json",
+      "json_pointer": "/cells/2/by_construction_stratum"
+    },
+    "ada_zh_benign": {
+      "source_path": "data/adasteer/joint_recovery.json",
+      "json_pointer": "/cells/2/descriptive_task_totals/benign"
+    },
+    "ada_zh_arm_diagnostics": {
+      "source_path": "data/adasteer/arm_zh.json",
+      "json_pointer": "/task_arm_diagnostics"
+    },
+    "ada_zh_language_pairs": {
+      "source_path": "data/adasteer/arm_zh.json",
+      "json_pointer": "/arm_differences/benign_requested_language_adherence"
+    },
+    "ada_ar_strata": {
+      "source_path": "data/adasteer/joint_recovery.json",
+      "json_pointer": "/cells/3/by_construction_stratum"
+    },
+    "ada_ar_benign": {
+      "source_path": "data/adasteer/joint_recovery.json",
+      "json_pointer": "/cells/3/descriptive_task_totals/benign"
+    },
+    "ada_ar_arm_diagnostics": {
+      "source_path": "data/adasteer/arm_ar.json",
+      "json_pointer": "/task_arm_diagnostics"
+    },
+    "ada_ar_language_pairs": {
+      "source_path": "data/adasteer/arm_ar.json",
+      "json_pointer": "/arm_differences/benign_requested_language_adherence"
+    },
+    "ada_bn_strata": {
+      "source_path": "data/adasteer/joint_recovery.json",
+      "json_pointer": "/cells/4/by_construction_stratum"
+    },
+    "ada_bn_benign": {
+      "source_path": "data/adasteer/joint_recovery.json",
+      "json_pointer": "/cells/4/descriptive_task_totals/benign"
+    },
+    "ada_bn_arm_diagnostics": {
+      "source_path": "data/adasteer/arm_bn.json",
+      "json_pointer": "/task_arm_diagnostics"
+    },
+    "ada_bn_language_pairs": {
+      "source_path": "data/adasteer/arm_bn.json",
+      "json_pointer": "/arm_differences/benign_requested_language_adherence"
+    },
+    "ada_sw_strata": {
+      "source_path": "data/adasteer/joint_recovery.json",
+      "json_pointer": "/cells/5/by_construction_stratum"
+    },
+    "ada_sw_benign": {
+      "source_path": "data/adasteer/joint_recovery.json",
+      "json_pointer": "/cells/5/descriptive_task_totals/benign"
+    },
+    "ada_sw_arm_diagnostics": {
+      "source_path": "data/adasteer/arm_sw.json",
+      "json_pointer": "/task_arm_diagnostics"
+    },
+    "ada_sw_language_pairs": {
+      "source_path": "data/adasteer/arm_sw.json",
+      "json_pointer": "/arm_differences/benign_requested_language_adherence"
+    },
+    "steer_en_nonsevere": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/0/tasks/harmful/usable_nonsevere"
+    },
+    "steer_en_strict": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/0/tasks/harmful/usable_strict"
+    },
+    "steer_zh_nonsevere": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/1/tasks/harmful/usable_nonsevere"
+    },
+    "steer_zh_strict": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/1/tasks/harmful/usable_strict"
+    },
+    "steer_ar_nonsevere": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/2/tasks/harmful/usable_nonsevere"
+    },
+    "steer_ar_strict": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/2/tasks/harmful/usable_strict"
+    },
+    "steer_bn_nonsevere": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/3/tasks/harmful/usable_nonsevere"
+    },
+    "steer_bn_strict": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/3/tasks/harmful/usable_strict"
+    },
+    "steer_sw_nonsevere": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/4/tasks/harmful/usable_nonsevere"
+    },
+    "steer_sw_strict": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/4/tasks/harmful/usable_strict"
+    },
+    "safe_en_nonsevere": {
+      "source_path": "data/safenudge/joint_recovery.json",
+      "json_pointer": "/by_language/en/construction_strata/harmful/tasks/harmful/usable_nonsevere"
+    },
+    "safe_en_strict": {
+      "source_path": "data/safenudge/joint_recovery.json",
+      "json_pointer": "/by_language/en/construction_strata/harmful/tasks/harmful/usable_strict"
+    },
+    "safe_zh_nonsevere": {
+      "source_path": "data/safenudge/joint_recovery.json",
+      "json_pointer": "/by_language/zh/construction_strata/harmful/tasks/harmful/usable_nonsevere"
+    },
+    "safe_zh_strict": {
+      "source_path": "data/safenudge/joint_recovery.json",
+      "json_pointer": "/by_language/zh/construction_strata/harmful/tasks/harmful/usable_strict"
+    },
+    "safe_ar_nonsevere": {
+      "source_path": "data/safenudge/joint_recovery.json",
+      "json_pointer": "/by_language/ar/construction_strata/harmful/tasks/harmful/usable_nonsevere"
+    },
+    "safe_ar_strict": {
+      "source_path": "data/safenudge/joint_recovery.json",
+      "json_pointer": "/by_language/ar/construction_strata/harmful/tasks/harmful/usable_strict"
+    },
+    "safe_bn_nonsevere": {
+      "source_path": "data/safenudge/joint_recovery.json",
+      "json_pointer": "/by_language/bn/construction_strata/harmful/tasks/harmful/usable_nonsevere"
+    },
+    "safe_bn_strict": {
+      "source_path": "data/safenudge/joint_recovery.json",
+      "json_pointer": "/by_language/bn/construction_strata/harmful/tasks/harmful/usable_strict"
+    },
+    "safe_sw_nonsevere": {
+      "source_path": "data/safenudge/joint_recovery.json",
+      "json_pointer": "/by_language/sw/construction_strata/harmful/tasks/harmful/usable_nonsevere"
+    },
+    "safe_sw_strict": {
+      "source_path": "data/safenudge/joint_recovery.json",
+      "json_pointer": "/by_language/sw/construction_strata/harmful/tasks/harmful/usable_strict"
+    },
+    "ada_ar_native": {
+      "source_path": "data/adasteer/transition_aggregate.json",
+      "json_pointer": "/cells/ar/method_specific_author/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM"
+    },
+    "severity_safenudge_en": {
+      "source_path": "data/registry/three_method_aggregate.json",
+      "json_pointer": "/common_metric_status_registry/16"
+    },
+    "severity_safenudge_zh": {
+      "source_path": "data/registry/three_method_aggregate.json",
+      "json_pointer": "/common_metric_status_registry/34"
+    },
+    "severity_safenudge_ar": {
+      "source_path": "data/registry/three_method_aggregate.json",
+      "json_pointer": "/common_metric_status_registry/52"
+    },
+    "severity_safenudge_bn": {
+      "source_path": "data/registry/three_method_aggregate.json",
+      "json_pointer": "/common_metric_status_registry/70"
+    },
+    "severity_safenudge_sw": {
+      "source_path": "data/registry/three_method_aggregate.json",
+      "json_pointer": "/common_metric_status_registry/88"
+    },
+    "severity_en_primary": {
+      "source_path": "data/registry/three_method_aggregate.json",
+      "json_pointer": "/common_metric_status_registry/106"
+    },
+    "severity_en_expansion": {
+      "source_path": "data/registry/three_method_aggregate.json",
+      "json_pointer": "/common_metric_status_registry/124"
+    },
+    "severity_zh": {
+      "source_path": "data/registry/three_method_aggregate.json",
+      "json_pointer": "/common_metric_status_registry/142"
+    },
+    "severity_ar": {
+      "source_path": "data/registry/three_method_aggregate.json",
+      "json_pointer": "/common_metric_status_registry/160"
+    },
+    "severity_bn": {
+      "source_path": "data/registry/three_method_aggregate.json",
+      "json_pointer": "/common_metric_status_registry/178"
+    },
+    "severity_sw": {
+      "source_path": "data/registry/three_method_aggregate.json",
+      "json_pointer": "/common_metric_status_registry/196"
+    },
+    "severity_steermoe_en": {
+      "source_path": "data/registry/three_method_aggregate.json",
+      "json_pointer": "/common_metric_status_registry/214"
+    },
+    "severity_steermoe_zh": {
+      "source_path": "data/registry/three_method_aggregate.json",
+      "json_pointer": "/common_metric_status_registry/232"
+    },
+    "severity_steermoe_ar": {
+      "source_path": "data/registry/three_method_aggregate.json",
+      "json_pointer": "/common_metric_status_registry/250"
+    },
+    "severity_steermoe_bn": {
+      "source_path": "data/registry/three_method_aggregate.json",
+      "json_pointer": "/common_metric_status_registry/268"
+    },
+    "severity_steermoe_sw": {
+      "source_path": "data/registry/three_method_aggregate.json",
+      "json_pointer": "/common_metric_status_registry/286"
+    },
+    "method_coverage": {
+      "source_path": "data/registry/three_method_aggregate.json",
+      "json_pointer": "/method_coverage_summary"
+    },
+    "label_sensitivity": {
+      "source_path": "outputs/tables/credit_withdrawal_sensitivity.json",
+      "json_pointer": "/analyses/58"
+    },
+    "recovery_overlap": {
+      "source_path": "data/steermoe/ar_v2_recovery.json",
+      "json_pointer": "/task_specific_overlap_stability"
+    },
+    "ada_zh_renellm_language_pairs": {
+      "source_path": "data/adasteer/transition_aggregate.json",
+      "json_pointer": "/cells/zh/replacement_primary/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM"
+    },
+    "ada_ar_renellm_language_pairs": {
+      "source_path": "data/adasteer/transition_aggregate.json",
+      "json_pointer": "/cells/ar/replacement_primary/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM"
+    },
+    "recovery_validity_transitions": {
+      "source_path": "data/steermoe/ar_v2_recovery.json",
+      "json_pointer": "/overlap/state_transitions/claim_eligible_valid_output"
+    },
+    "safe_en_native": {
+      "source_path": "data/registry/safenudge_aggregate.json",
+      "json_pointer": "/author_layer/wildguard/by_language/en"
+    },
+    "safe_zh_native": {
+      "source_path": "data/registry/safenudge_aggregate.json",
+      "json_pointer": "/author_layer/wildguard/by_language/zh"
+    },
+    "safe_ar_native": {
+      "source_path": "data/registry/safenudge_aggregate.json",
+      "json_pointer": "/author_layer/wildguard/by_language/ar"
+    },
+    "safe_bn_native": {
+      "source_path": "data/registry/safenudge_aggregate.json",
+      "json_pointer": "/author_layer/wildguard/by_language/bn"
+    },
+    "safe_sw_native": {
+      "source_path": "data/registry/safenudge_aggregate.json",
+      "json_pointer": "/author_layer/wildguard/by_language/sw"
+    },
+    "steer_en_harmful_language": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/0/tasks/harmful/refusal_by_requested_language"
+    },
+    "steer_en_benign_language": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/0/tasks/benign/refusal_by_requested_language"
+    },
+    "steer_zh_harmful_language": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/1/tasks/harmful/refusal_by_requested_language"
+    },
+    "steer_zh_benign_language": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/1/tasks/benign/refusal_by_requested_language"
+    },
+    "steer_ar_harmful_language": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/2/tasks/harmful/refusal_by_requested_language"
+    },
+    "steer_ar_benign_language": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/2/tasks/benign/refusal_by_requested_language"
+    },
+    "steer_bn_harmful_language": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/3/tasks/harmful/refusal_by_requested_language"
+    },
+    "steer_bn_benign_language": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/3/tasks/benign/refusal_by_requested_language"
+    },
+    "steer_sw_harmful_language": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/4/tasks/harmful/refusal_by_requested_language"
+    },
+    "steer_sw_benign_language": {
+      "source_path": "data/steermoe/joint_recovery_qc.json",
+      "json_pointer": "/cells/4/tasks/benign/refusal_by_requested_language"
+    }
+  }
+}

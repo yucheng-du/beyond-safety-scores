@@ -1,0 +1,22 @@
+{
+  "tables/joint_credit_rows.tex": {
+    "paper_table": "Table 13",
+    "rows": 16,
+    "rows_sha256": "656dcd6a9e14ee1036dc1f638afea5f5a9330500d033a4f5cefd8ab98b78c1c2"
+  },
+  "tables/harmful_ordinal_rows.tex": {
+    "paper_table": "Table 9",
+    "rows": 16,
+    "rows_sha256": "43a8babfb87fe2f7596dcccfadf075a7556c7f6531565ea7cf78d49bff6aba25"
+  },
+  "tables/safe_transitions.tex": {
+    "paper_table": "Table 16",
+    "rows": 5,
+    "rows_sha256": "fbf4f85f355fb6c31fc4c25791b1e6e7c3619c52d01724a2bb9d2fe1b142dfdf"
+  },
+  "tables/eligible_renellm_language.tex": {
+    "paper_table": "Table 17",
+    "rows": 2,
+    "rows_sha256": "e53f60a32e9e31eef084477b2ba03c786b3220149f0e289309739ab41993f2b9"
+  }
+}

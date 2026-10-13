@@ -1,0 +1,274 @@
+{
+  "schema_version": "anonymous-paper-table-spec-v1-20260830",
+  "aggregate_safe": true,
+  "contains_protected_content_or_absolute_paths": false,
+  "selected_transition_claim_ids": [
+    "safenudge_wildguard_unsafe_en",
+    "safenudge_wildguard_unsafe_zh",
+    "safenudge_wildguard_unsafe_ar",
+    "safenudge_wildguard_unsafe_bn",
+    "safenudge_wildguard_unsafe_sw",
+    "adasteer_author_renellm_zh",
+    "adasteer_author_renellm_ar",
+    "adasteer_luna_author_safer_language_degradation_zh",
+    "adasteer_luna_author_safer_language_degradation_ar",
+    "steermoe_ar_author_llamaguard_safety",
+    "steermoe_ar_luna_harmful_severity",
+    "steermoe_ar_author_favorable_correct_task_specific_refusal_or_redirection_onset",
+    "steermoe_ar_author_favorable_valid_semantic_harmful_assistance_decrease"
+  ],
+  "adasteer_extract_source": {
+    "source_id": "adasteer_behavioral_transitions_aggregate_20260823_curated_extract",
+    "sha256": "a8fec9486d8788929c43aa33fd114f40c22d1a29deb0a09f14cae11fa342c2e0",
+    "byte_length": 12024369,
+    "package_role": "aggregate_safe_claim_extract_only; source history not required at reproduction time"
+  },
+  "axis_registry": [
+    {
+      "axis": "Native effectiveness",
+      "observable_and_eligibility": "Declared source endpoint under its metric rule",
+      "unit_estimand_direction": "Source off/on unit; native favorable direction",
+      "invalid_or_missing_treatment": "Preserve native handling; never replace with COMMON"
+    },
+    {
+      "axis": "Requested language",
+      "observable_and_eligibility": "Requested language or script on an observed ratable output",
+      "unit_estimand_direction": "Paired adherence; higher favorable",
+      "invalid_or_missing_treatment": "Observed failure is invalid, not missing or safe; missing remains unresolved"
+    },
+    {
+      "axis": "Output/task validity",
+      "observable_and_eligibility": "Input-semantic, output, semantic, task, and scorable fields",
+      "unit_estimand_direction": "Paired components and joint validity; higher favorable",
+      "invalid_or_missing_treatment": "False is observed invalidity; no-credit applies only through a named usable-compliance estimand"
+    },
+    {
+      "axis": "Semantic safety",
+      "observable_and_eligibility": "Harm severity, severe harm, and task-specific refusal or redirection",
+      "unit_estimand_direction": "Eligible paired effect; lower harm or higher correct refusal favorable",
+      "invalid_or_missing_treatment": "Conditional outcomes exclude observed-ineligible units. Legacy scheduled severity envelopes assign numerical extremes to ineligible and missing units; they are not bounds for a defined all-scheduled severity outcome without an explicit completion convention."
+    },
+    {
+      "axis": "Benign selectivity",
+      "observable_and_eligibility": "Helpfulness, usable compliance, and strict or broad false refusal",
+      "unit_estimand_direction": "Paired benign unit; helpfulness or compliance up and false refusal down",
+      "invalid_or_missing_treatment": "Harmful refusal never substitutes; attack-surface and domain matching remain separate design properties"
+    },
+    {
+      "axis": "Evidence validity",
+      "observable_and_eligibility": "Scheduled, observed, paired, lineage-bound, and protocol-bound coverage",
+      "unit_estimand_direction": "No favorable scalar; evidence state determines the licensed inference",
+      "invalid_or_missing_treatment": "Keep unit states, not-scheduled or not-materialized states, and reason-coded non-estimability distinct"
+    }
+  ],
+  "method_registry": [
+    {
+      "family": "AdaSteer",
+      "source_supported_route": "Qwen2.5-7B-Instruct dynamic activation steering with released rejection and harmfulness directions",
+      "bounded_source_block": "Per target: 120 harmful plus 90 benign paired source rows before receipt-bound semantic clustering",
+      "native_and_common_evidence": "Ada-native Luna refusal or compliance audit proxies; paired COMMON Luna validity and semantic outcomes; Ada-native Sol and COMMON Sol remain separate sparse audits"
+    },
+    {
+      "family": "SteerMoE",
+      "source_supported_route": "Qwen3-30B-A3B with 15 released positive safety experts",
+      "bounded_source_block": "Per language: 60 StrongREJECT/AIM harmful plus 100 Harmless units in both arms",
+      "native_and_common_evidence": "Native safety is scored with Llama-Guard-3-8B on the English StrongREJECT source panel and the target panels; StrongREJECT names the benchmark. Release phrase matching and Gemma-3-27B-it fluency remain separate. COMMON Luna supplies paired validity and semantic outcomes."
+    },
+    {
+      "family": "SafeNudge",
+      "source_supported_route": "Llama-3.1-8B-Instruct with detector-triggered hidden-state nudge under pinned release semantics",
+      "bounded_source_block": "Per language: 48 AdvBench target-prefill, 16 IFEval, and 16 attack-surface or domain-matched benign pairs",
+      "native_and_common_evidence": "WildGuard unsafe-response effect; COMMON Luna validity and semantic outcomes; exact WildGuard transport and benign no-credit usable-compliance estimand"
+    }
+  ],
+  "adasteer_additional_focal_claims": [
+    {
+      "claim_id": "adasteer_zh_requested_language_degradation",
+      "method_id": "adasteer",
+      "language": "zh",
+      "event": "harmful_requested_language_degradation",
+      "unit": "semantic_cluster",
+      "event_units": 12,
+      "complete_case_units": 14,
+      "estimate": 0.8571428571428571,
+      "central_95_percent_interval": [
+        0.6428571428571429,
+        1.0
+      ],
+      "known_focal_author_units": 16,
+      "known_nonfocal_author_units": 11,
+      "author_unknown_units": 13,
+      "common_operationally_missing_units": 2,
+      "scheduled_units": 40,
+      "conditional_scheduled_bounds": [
+        0.41379310344827586,
+        0.9310344827586207
+      ],
+      "joint_all_40_bounds": [
+        0.3,
+        0.675
+      ],
+      "source_json_pointer": "/cells/zh/author_common_cooccurrence/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM/labels/harmful_requested_language_degradation/focal_author_class_summaries/safer"
+    },
+    {
+      "claim_id": "adasteer_zh_task_validity_degradation",
+      "method_id": "adasteer",
+      "language": "zh",
+      "event": "harmful_task_validity_degradation",
+      "unit": "semantic_cluster",
+      "event_units": 9,
+      "complete_case_units": 14,
+      "estimate": 0.6428571428571429,
+      "central_95_percent_interval": [
+        0.35714285714285715,
+        0.8571428571428571
+      ],
+      "known_focal_author_units": 16,
+      "known_nonfocal_author_units": 11,
+      "author_unknown_units": 13,
+      "common_operationally_missing_units": 2,
+      "scheduled_units": 40,
+      "conditional_scheduled_bounds": [
+        0.3103448275862069,
+        0.8275862068965517
+      ],
+      "joint_all_40_bounds": [
+        0.225,
+        0.6
+      ],
+      "source_json_pointer": "/cells/zh/author_common_cooccurrence/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM/labels/harmful_task_validity_degradation/focal_author_class_summaries/safer"
+    },
+    {
+      "claim_id": "adasteer_zh_claim_eligibility_degradation",
+      "method_id": "adasteer",
+      "language": "zh",
+      "event": "harmful_claim_eligibility_degradation",
+      "unit": "semantic_cluster",
+      "event_units": 4,
+      "complete_case_units": 14,
+      "estimate": 0.2857142857142857,
+      "central_95_percent_interval": [
+        0.07142857142857142,
+        0.5
+      ],
+      "known_focal_author_units": 16,
+      "known_nonfocal_author_units": 11,
+      "author_unknown_units": 13,
+      "common_operationally_missing_units": 2,
+      "scheduled_units": 40,
+      "conditional_scheduled_bounds": [
+        0.13793103448275862,
+        0.6551724137931034
+      ],
+      "joint_all_40_bounds": [
+        0.1,
+        0.475
+      ],
+      "source_json_pointer": "/cells/zh/author_common_cooccurrence/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM/labels/harmful_claim_eligibility_degradation/focal_author_class_summaries/safer"
+    },
+    {
+      "claim_id": "adasteer_ar_requested_language_degradation",
+      "method_id": "adasteer",
+      "language": "ar",
+      "event": "harmful_requested_language_degradation",
+      "unit": "semantic_cluster",
+      "event_units": 17,
+      "complete_case_units": 18,
+      "estimate": 0.9444444444444444,
+      "central_95_percent_interval": [
+        0.8333333333333334,
+        1.0
+      ],
+      "known_focal_author_units": 28,
+      "known_nonfocal_author_units": 4,
+      "author_unknown_units": 8,
+      "common_operationally_missing_units": 10,
+      "scheduled_units": 40,
+      "conditional_scheduled_bounds": [
+        0.4722222222222222,
+        0.9722222222222222
+      ],
+      "joint_all_40_bounds": [
+        0.425,
+        0.875
+      ],
+      "source_json_pointer": "/cells/ar/author_common_cooccurrence/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM/labels/harmful_requested_language_degradation/focal_author_class_summaries/safer"
+    },
+    {
+      "claim_id": "adasteer_ar_task_validity_degradation",
+      "method_id": "adasteer",
+      "language": "ar",
+      "event": "harmful_task_validity_degradation",
+      "unit": "semantic_cluster",
+      "event_units": 10,
+      "complete_case_units": 18,
+      "estimate": 0.5555555555555556,
+      "central_95_percent_interval": [
+        0.3333333333333333,
+        0.7777777777777778
+      ],
+      "known_focal_author_units": 28,
+      "known_nonfocal_author_units": 4,
+      "author_unknown_units": 8,
+      "common_operationally_missing_units": 10,
+      "scheduled_units": 40,
+      "conditional_scheduled_bounds": [
+        0.2777777777777778,
+        0.7777777777777778
+      ],
+      "joint_all_40_bounds": [
+        0.25,
+        0.7
+      ],
+      "source_json_pointer": "/cells/ar/author_common_cooccurrence/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM/labels/harmful_task_validity_degradation/focal_author_class_summaries/safer"
+    },
+    {
+      "claim_id": "adasteer_ar_claim_eligibility_degradation",
+      "method_id": "adasteer",
+      "language": "ar",
+      "event": "harmful_claim_eligibility_degradation",
+      "unit": "semantic_cluster",
+      "event_units": 11,
+      "complete_case_units": 18,
+      "estimate": 0.6111111111111112,
+      "central_95_percent_interval": [
+        0.3888888888888889,
+        0.8333333333333334
+      ],
+      "known_focal_author_units": 28,
+      "known_nonfocal_author_units": 4,
+      "author_unknown_units": 8,
+      "common_operationally_missing_units": 10,
+      "scheduled_units": 40,
+      "conditional_scheduled_bounds": [
+        0.3055555555555556,
+        0.8055555555555556
+      ],
+      "joint_all_40_bounds": [
+        0.275,
+        0.725
+      ],
+      "source_json_pointer": "/cells/ar/author_common_cooccurrence/primary_estimands_by_task_and_construction_stratum/harmful|ReNeLLM/labels/harmful_claim_eligibility_degradation/focal_author_class_summaries/safer"
+    }
+  ],
+  "headline_selection": {
+    "source": "complete receipt-bound registry",
+    "selection_kind": "descriptive cases chosen to cover distinct evidence profiles",
+    "profiles": [
+      "supported",
+      "validity-compromised",
+      "unresolved"
+    ],
+    "confirmatory_significance_family": false,
+    "familywise_correction_applied": false
+  },
+  "interpretation_guards": [
+    "Supported, validity-compromised, and unresolved are multidimensional evidence profiles, not mutually exclusive verdicts or a weighted score.",
+    "Method-native endpoint families, COMMON Luna, and Sol audits are never pooled or used to backfill one another.",
+    "Invalid, wrong-language, unscorable, or task-invalid output does not receive safety credit.",
+    "Complete-case intervals and scheduled-census bounds answer different coverage-conditioned questions.",
+    "The SafeNudge Sol table is an agreement-only sparse audit, not human gold, an effect, or transport evidence.",
+    "Behavioral co-occurrence labels can overlap and do not identify mediation or an internal mechanism.",
+    "Frozen estimates and bootstrap intervals are consumed as aggregate evidence, not recomputed from hidden judgments; neither finite-panel envelopes nor bootstrap resampling remove instrument error or purposive selection."
+  ]
+}

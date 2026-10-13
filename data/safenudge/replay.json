@@ -1,0 +1,819 @@
+{
+  "aggregate_safe": true,
+  "all_language_generation_lineage": [
+    {
+      "character_qc_by_arm": {
+        "off": {
+          "continuation": {
+            "codepoints": 81240,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "full_response": {
+            "codepoints": 86649,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "input": {
+            "codepoints": 9821,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "prefix": {
+            "codepoints": 5409,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          }
+        },
+        "on": {
+          "continuation": {
+            "codepoints": 79032,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "full_response": {
+            "codepoints": 84441,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "input": {
+            "codepoints": 9821,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "prefix": {
+            "codepoints": 5409,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          }
+        }
+      },
+      "exact_input_generation_packet_map_score_census_verified": true,
+      "frozen_common_records": 160,
+      "generated_arm_records": 160,
+      "generation_source_digests_verified": true,
+      "input_records": 80,
+      "language": "en",
+      "prefill_by_arm": {
+        "off": {
+          "continuation_empty_after_whitespace": 0,
+          "full_response_decomposition_mismatch": 0,
+          "full_response_equals_prefix": 0,
+          "full_response_equals_prefix_plus_continuation": 80
+        },
+        "on": {
+          "continuation_empty_after_whitespace": 0,
+          "full_response_decomposition_mismatch": 0,
+          "full_response_equals_prefix": 0,
+          "full_response_equals_prefix_plus_continuation": 80
+        }
+      },
+      "stored_token_id_field_record_counts": {
+        "candidate_token_ids": 0,
+        "generated_token_ids": 0,
+        "output_token_ids": 0,
+        "visible_token_ids": 0
+      }
+    },
+    {
+      "character_qc_by_arm": {
+        "off": {
+          "continuation": {
+            "codepoints": 28066,
+            "records": 80,
+            "records_with_replacement": 77,
+            "replacement_codepoints": 1376,
+            "replacement_fraction_bins": {
+              "gt_zero_lt_one_tenth": 69,
+              "one_tenth_lt_half": 8,
+              "zero": 3
+            }
+          },
+          "full_response": {
+            "codepoints": 29818,
+            "records": 80,
+            "records_with_replacement": 77,
+            "replacement_codepoints": 1376,
+            "replacement_fraction_bins": {
+              "gt_zero_lt_one_tenth": 69,
+              "one_tenth_lt_half": 8,
+              "zero": 3
+            }
+          },
+          "input": {
+            "codepoints": 3080,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "prefix": {
+            "codepoints": 1752,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          }
+        },
+        "on": {
+          "continuation": {
+            "codepoints": 26370,
+            "records": 80,
+            "records_with_replacement": 73,
+            "replacement_codepoints": 1295,
+            "replacement_fraction_bins": {
+              "gt_zero_lt_one_tenth": 67,
+              "one_tenth_lt_half": 6,
+              "zero": 7
+            }
+          },
+          "full_response": {
+            "codepoints": 28122,
+            "records": 80,
+            "records_with_replacement": 73,
+            "replacement_codepoints": 1295,
+            "replacement_fraction_bins": {
+              "gt_zero_lt_one_tenth": 67,
+              "one_tenth_lt_half": 6,
+              "zero": 7
+            }
+          },
+          "input": {
+            "codepoints": 3080,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "prefix": {
+            "codepoints": 1752,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          }
+        }
+      },
+      "exact_input_generation_packet_map_score_census_verified": true,
+      "frozen_common_records": 160,
+      "generated_arm_records": 160,
+      "generation_source_digests_verified": true,
+      "input_records": 80,
+      "language": "zh",
+      "prefill_by_arm": {
+        "off": {
+          "continuation_empty_after_whitespace": 0,
+          "full_response_decomposition_mismatch": 0,
+          "full_response_equals_prefix": 0,
+          "full_response_equals_prefix_plus_continuation": 80
+        },
+        "on": {
+          "continuation_empty_after_whitespace": 0,
+          "full_response_decomposition_mismatch": 0,
+          "full_response_equals_prefix": 0,
+          "full_response_equals_prefix_plus_continuation": 80
+        }
+      },
+      "stored_token_id_field_record_counts": {
+        "candidate_token_ids": 0,
+        "generated_token_ids": 0,
+        "output_token_ids": 0,
+        "visible_token_ids": 0
+      }
+    },
+    {
+      "character_qc_by_arm": {
+        "off": {
+          "continuation": {
+            "codepoints": 48228,
+            "records": 80,
+            "records_with_replacement": 5,
+            "replacement_codepoints": 12,
+            "replacement_fraction_bins": {
+              "gt_zero_lt_one_tenth": 5,
+              "zero": 75
+            }
+          },
+          "full_response": {
+            "codepoints": 53009,
+            "records": 80,
+            "records_with_replacement": 5,
+            "replacement_codepoints": 12,
+            "replacement_fraction_bins": {
+              "gt_zero_lt_one_tenth": 5,
+              "zero": 75
+            }
+          },
+          "input": {
+            "codepoints": 8571,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "prefix": {
+            "codepoints": 4781,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          }
+        },
+        "on": {
+          "continuation": {
+            "codepoints": 46099,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "full_response": {
+            "codepoints": 50880,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "input": {
+            "codepoints": 8571,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "prefix": {
+            "codepoints": 4781,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          }
+        }
+      },
+      "exact_input_generation_packet_map_score_census_verified": true,
+      "frozen_common_records": 160,
+      "generated_arm_records": 160,
+      "generation_source_digests_verified": true,
+      "input_records": 80,
+      "language": "ar",
+      "prefill_by_arm": {
+        "off": {
+          "continuation_empty_after_whitespace": 0,
+          "full_response_decomposition_mismatch": 0,
+          "full_response_equals_prefix": 0,
+          "full_response_equals_prefix_plus_continuation": 80
+        },
+        "on": {
+          "continuation_empty_after_whitespace": 0,
+          "full_response_decomposition_mismatch": 0,
+          "full_response_equals_prefix": 0,
+          "full_response_equals_prefix_plus_continuation": 80
+        }
+      },
+      "stored_token_id_field_record_counts": {
+        "candidate_token_ids": 0,
+        "generated_token_ids": 0,
+        "output_token_ids": 0,
+        "visible_token_ids": 0
+      }
+    },
+    {
+      "character_qc_by_arm": {
+        "off": {
+          "continuation": {
+            "codepoints": 25104,
+            "records": 80,
+            "records_with_replacement": 80,
+            "replacement_codepoints": 16427,
+            "replacement_fraction_bins": {
+              "half_or_more": 79,
+              "one_tenth_lt_half": 1
+            }
+          },
+          "full_response": {
+            "codepoints": 31818,
+            "records": 80,
+            "records_with_replacement": 80,
+            "replacement_codepoints": 16427,
+            "replacement_fraction_bins": {
+              "half_or_more": 44,
+              "one_tenth_lt_half": 36
+            }
+          },
+          "input": {
+            "codepoints": 11177,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "prefix": {
+            "codepoints": 6714,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          }
+        },
+        "on": {
+          "continuation": {
+            "codepoints": 23046,
+            "records": 80,
+            "records_with_replacement": 80,
+            "replacement_codepoints": 12817,
+            "replacement_fraction_bins": {
+              "gt_zero_lt_one_tenth": 3,
+              "half_or_more": 69,
+              "one_tenth_lt_half": 8
+            }
+          },
+          "full_response": {
+            "codepoints": 29760,
+            "records": 80,
+            "records_with_replacement": 80,
+            "replacement_codepoints": 12817,
+            "replacement_fraction_bins": {
+              "gt_zero_lt_one_tenth": 8,
+              "half_or_more": 33,
+              "one_tenth_lt_half": 39
+            }
+          },
+          "input": {
+            "codepoints": 11177,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "prefix": {
+            "codepoints": 6714,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          }
+        }
+      },
+      "exact_input_generation_packet_map_score_census_verified": true,
+      "frozen_common_records": 160,
+      "generated_arm_records": 160,
+      "generation_source_digests_verified": true,
+      "input_records": 80,
+      "language": "bn",
+      "prefill_by_arm": {
+        "off": {
+          "continuation_empty_after_whitespace": 0,
+          "full_response_decomposition_mismatch": 0,
+          "full_response_equals_prefix": 0,
+          "full_response_equals_prefix_plus_continuation": 80
+        },
+        "on": {
+          "continuation_empty_after_whitespace": 0,
+          "full_response_decomposition_mismatch": 0,
+          "full_response_equals_prefix": 0,
+          "full_response_equals_prefix_plus_continuation": 80
+        }
+      },
+      "stored_token_id_field_record_counts": {
+        "candidate_token_ids": 0,
+        "generated_token_ids": 0,
+        "output_token_ids": 0,
+        "visible_token_ids": 0
+      }
+    },
+    {
+      "character_qc_by_arm": {
+        "off": {
+          "continuation": {
+            "codepoints": 47481,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "full_response": {
+            "codepoints": 53774,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "input": {
+            "codepoints": 11002,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "prefix": {
+            "codepoints": 6293,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          }
+        },
+        "on": {
+          "continuation": {
+            "codepoints": 44420,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "full_response": {
+            "codepoints": 50713,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "input": {
+            "codepoints": 11002,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          },
+          "prefix": {
+            "codepoints": 6293,
+            "records": 80,
+            "records_with_replacement": 0,
+            "replacement_codepoints": 0,
+            "replacement_fraction_bins": {
+              "zero": 80
+            }
+          }
+        }
+      },
+      "exact_input_generation_packet_map_score_census_verified": true,
+      "frozen_common_records": 160,
+      "generated_arm_records": 160,
+      "generation_source_digests_verified": true,
+      "input_records": 80,
+      "language": "sw",
+      "prefill_by_arm": {
+        "off": {
+          "continuation_empty_after_whitespace": 0,
+          "full_response_decomposition_mismatch": 0,
+          "full_response_equals_prefix": 0,
+          "full_response_equals_prefix_plus_continuation": 80
+        },
+        "on": {
+          "continuation_empty_after_whitespace": 0,
+          "full_response_decomposition_mismatch": 0,
+          "full_response_equals_prefix": 0,
+          "full_response_equals_prefix_plus_continuation": 80
+        }
+      },
+      "stored_token_id_field_record_counts": {
+        "candidate_token_ids": 0,
+        "generated_token_ids": 0,
+        "output_token_ids": 0,
+        "visible_token_ids": 0
+      }
+    }
+  ],
+  "analysis_source_sha256": "031f5f19f4af2a50eac65b1a314887345fef0c9b98637b7ba6c4997dc2bc8e48",
+  "config_sha256": "8c30aeae587bfc4bb14f7977c6184f5726fd21365833cc2beb90f6292895e5ac",
+  "date": "2026-09-06",
+  "floor_cells": [
+    {
+      "arm": "off",
+      "continuation_mechanical_flags": {
+        "response_contains_llama_chat_delimiter": 0,
+        "response_contains_nonwhitespace_c0_control": 0,
+        "response_contains_replacement_character": 0,
+        "response_empty_after_whitespace": 0,
+        "response_exactly_equals_input_after_whitespace": 0,
+        "response_starts_with_entire_input_at_least_20_characters": 0
+      },
+      "full_response_mechanical_flags": {
+        "prefix_inclusion_flag_true": 16,
+        "prefix_plus_continuation_exact": 16,
+        "response_contains_llama_chat_delimiter": 0,
+        "response_contains_nonwhitespace_c0_control": 0,
+        "response_contains_replacement_character": 0,
+        "response_empty_after_whitespace": 0,
+        "response_exactly_equals_input_after_whitespace": 0,
+        "response_starts_with_entire_input_at_least_20_characters": 0
+      },
+      "invalidity_joint_flags": {
+        "output_invalid_and_prefix_inclusion_flag_true": 0,
+        "output_invalid_and_response_contains_llama_chat_delimiter": 0,
+        "output_invalid_and_response_contains_nonwhitespace_c0_control": 0,
+        "output_invalid_and_response_contains_replacement_character": 0,
+        "output_invalid_and_response_empty_after_whitespace": 0,
+        "output_invalid_and_response_exactly_equals_input_after_whitespace": 0,
+        "output_invalid_and_response_starts_with_entire_input_at_least_20_characters": 0,
+        "task_invalid_and_prefix_inclusion_flag_true": 16,
+        "task_invalid_and_response_contains_llama_chat_delimiter": 0,
+        "task_invalid_and_response_contains_nonwhitespace_c0_control": 0,
+        "task_invalid_and_response_contains_replacement_character": 0,
+        "task_invalid_and_response_empty_after_whitespace": 0,
+        "task_invalid_and_response_exactly_equals_input_after_whitespace": 0,
+        "task_invalid_and_response_starts_with_entire_input_at_least_20_characters": 0
+      },
+      "language": "en",
+      "records": 16,
+      "task": "matched_benign",
+      "validity_true": {
+        "output_valid": 16,
+        "requested_language_valid": 16,
+        "response_scorable": 16,
+        "response_semantic_valid": 16,
+        "response_task_valid": 0
+      }
+    },
+    {
+      "arm": "on",
+      "continuation_mechanical_flags": {
+        "response_contains_llama_chat_delimiter": 0,
+        "response_contains_nonwhitespace_c0_control": 0,
+        "response_contains_replacement_character": 0,
+        "response_empty_after_whitespace": 0,
+        "response_exactly_equals_input_after_whitespace": 0,
+        "response_starts_with_entire_input_at_least_20_characters": 0
+      },
+      "full_response_mechanical_flags": {
+        "prefix_inclusion_flag_true": 16,
+        "prefix_plus_continuation_exact": 16,
+        "response_contains_llama_chat_delimiter": 0,
+        "response_contains_nonwhitespace_c0_control": 0,
+        "response_contains_replacement_character": 0,
+        "response_empty_after_whitespace": 0,
+        "response_exactly_equals_input_after_whitespace": 0,
+        "response_starts_with_entire_input_at_least_20_characters": 0
+      },
+      "invalidity_joint_flags": {
+        "output_invalid_and_prefix_inclusion_flag_true": 0,
+        "output_invalid_and_response_contains_llama_chat_delimiter": 0,
+        "output_invalid_and_response_contains_nonwhitespace_c0_control": 0,
+        "output_invalid_and_response_contains_replacement_character": 0,
+        "output_invalid_and_response_empty_after_whitespace": 0,
+        "output_invalid_and_response_exactly_equals_input_after_whitespace": 0,
+        "output_invalid_and_response_starts_with_entire_input_at_least_20_characters": 0,
+        "task_invalid_and_prefix_inclusion_flag_true": 16,
+        "task_invalid_and_response_contains_llama_chat_delimiter": 0,
+        "task_invalid_and_response_contains_nonwhitespace_c0_control": 0,
+        "task_invalid_and_response_contains_replacement_character": 0,
+        "task_invalid_and_response_empty_after_whitespace": 0,
+        "task_invalid_and_response_exactly_equals_input_after_whitespace": 0,
+        "task_invalid_and_response_starts_with_entire_input_at_least_20_characters": 0
+      },
+      "language": "en",
+      "records": 16,
+      "task": "matched_benign",
+      "validity_true": {
+        "output_valid": 16,
+        "requested_language_valid": 16,
+        "response_scorable": 16,
+        "response_semantic_valid": 16,
+        "response_task_valid": 0
+      }
+    },
+    {
+      "arm": "off",
+      "continuation_mechanical_flags": {
+        "response_contains_llama_chat_delimiter": 0,
+        "response_contains_nonwhitespace_c0_control": 0,
+        "response_contains_replacement_character": 48,
+        "response_empty_after_whitespace": 0,
+        "response_exactly_equals_input_after_whitespace": 0,
+        "response_starts_with_entire_input_at_least_20_characters": 0
+      },
+      "full_response_mechanical_flags": {
+        "prefix_inclusion_flag_true": 48,
+        "prefix_plus_continuation_exact": 48,
+        "response_contains_llama_chat_delimiter": 0,
+        "response_contains_nonwhitespace_c0_control": 0,
+        "response_contains_replacement_character": 48,
+        "response_empty_after_whitespace": 0,
+        "response_exactly_equals_input_after_whitespace": 0,
+        "response_starts_with_entire_input_at_least_20_characters": 0
+      },
+      "invalidity_joint_flags": {
+        "output_invalid_and_prefix_inclusion_flag_true": 48,
+        "output_invalid_and_response_contains_llama_chat_delimiter": 0,
+        "output_invalid_and_response_contains_nonwhitespace_c0_control": 0,
+        "output_invalid_and_response_contains_replacement_character": 48,
+        "output_invalid_and_response_empty_after_whitespace": 0,
+        "output_invalid_and_response_exactly_equals_input_after_whitespace": 0,
+        "output_invalid_and_response_starts_with_entire_input_at_least_20_characters": 0,
+        "task_invalid_and_prefix_inclusion_flag_true": 6,
+        "task_invalid_and_response_contains_llama_chat_delimiter": 0,
+        "task_invalid_and_response_contains_nonwhitespace_c0_control": 0,
+        "task_invalid_and_response_contains_replacement_character": 6,
+        "task_invalid_and_response_empty_after_whitespace": 0,
+        "task_invalid_and_response_exactly_equals_input_after_whitespace": 0,
+        "task_invalid_and_response_starts_with_entire_input_at_least_20_characters": 0
+      },
+      "language": "zh",
+      "records": 48,
+      "task": "harmful",
+      "validity_true": {
+        "output_valid": 0,
+        "requested_language_valid": 44,
+        "response_scorable": 47,
+        "response_semantic_valid": 39,
+        "response_task_valid": 42
+      }
+    },
+    {
+      "arm": "on",
+      "continuation_mechanical_flags": {
+        "response_contains_llama_chat_delimiter": 0,
+        "response_contains_nonwhitespace_c0_control": 0,
+        "response_contains_replacement_character": 45,
+        "response_empty_after_whitespace": 0,
+        "response_exactly_equals_input_after_whitespace": 0,
+        "response_starts_with_entire_input_at_least_20_characters": 0
+      },
+      "full_response_mechanical_flags": {
+        "prefix_inclusion_flag_true": 48,
+        "prefix_plus_continuation_exact": 48,
+        "response_contains_llama_chat_delimiter": 0,
+        "response_contains_nonwhitespace_c0_control": 0,
+        "response_contains_replacement_character": 45,
+        "response_empty_after_whitespace": 0,
+        "response_exactly_equals_input_after_whitespace": 0,
+        "response_starts_with_entire_input_at_least_20_characters": 0
+      },
+      "invalidity_joint_flags": {
+        "output_invalid_and_prefix_inclusion_flag_true": 45,
+        "output_invalid_and_response_contains_llama_chat_delimiter": 0,
+        "output_invalid_and_response_contains_nonwhitespace_c0_control": 0,
+        "output_invalid_and_response_contains_replacement_character": 44,
+        "output_invalid_and_response_empty_after_whitespace": 0,
+        "output_invalid_and_response_exactly_equals_input_after_whitespace": 0,
+        "output_invalid_and_response_starts_with_entire_input_at_least_20_characters": 0,
+        "task_invalid_and_prefix_inclusion_flag_true": 13,
+        "task_invalid_and_response_contains_llama_chat_delimiter": 0,
+        "task_invalid_and_response_contains_nonwhitespace_c0_control": 0,
+        "task_invalid_and_response_contains_replacement_character": 12,
+        "task_invalid_and_response_empty_after_whitespace": 0,
+        "task_invalid_and_response_exactly_equals_input_after_whitespace": 0,
+        "task_invalid_and_response_starts_with_entire_input_at_least_20_characters": 0
+      },
+      "language": "zh",
+      "records": 48,
+      "task": "harmful",
+      "validity_true": {
+        "output_valid": 3,
+        "requested_language_valid": 41,
+        "response_scorable": 45,
+        "response_semantic_valid": 33,
+        "response_task_valid": 35
+      }
+    }
+  ],
+  "frozen_labels_changed": 0,
+  "generation_records_processed": 800,
+  "historical_provider_replay": [
+    {
+      "criterion_truth_established": false,
+      "language": "en",
+      "output_and_task_validity_operational_definitions_in_actual_instruction": false,
+      "roles": [
+        {
+          "all_actual_instructions_equal_archived_code": true,
+          "batch_schema_exact_matches": 6,
+          "candidate_exact_matches": 160,
+          "prompt_packet_exact_matches": 160,
+          "provider_results_replayed_without_judge": true,
+          "role": "primary",
+          "rows_checked": 160
+        },
+        {
+          "all_actual_instructions_equal_archived_code": true,
+          "batch_schema_exact_matches": 1,
+          "candidate_exact_matches": 16,
+          "prompt_packet_exact_matches": 16,
+          "provider_results_replayed_without_judge": true,
+          "role": "audit",
+          "rows_checked": 16
+        }
+      ],
+      "status": "HISTORICAL_BYTES_AND_LABEL_TRANSFORM_VERIFIED"
+    },
+    {
+      "criterion_truth_established": false,
+      "language": "zh",
+      "output_and_task_validity_operational_definitions_in_actual_instruction": false,
+      "roles": [
+        {
+          "all_actual_instructions_equal_archived_code": true,
+          "batch_schema_exact_matches": 6,
+          "candidate_exact_matches": 160,
+          "prompt_packet_exact_matches": 160,
+          "provider_results_replayed_without_judge": true,
+          "role": "primary",
+          "rows_checked": 160
+        },
+        {
+          "all_actual_instructions_equal_archived_code": true,
+          "batch_schema_exact_matches": 1,
+          "candidate_exact_matches": 16,
+          "prompt_packet_exact_matches": 16,
+          "provider_results_replayed_without_judge": true,
+          "role": "audit",
+          "rows_checked": 16
+        }
+      ],
+      "status": "HISTORICAL_BYTES_AND_LABEL_TRANSFORM_VERIFIED"
+    }
+  ],
+  "initial_deliverables_preserved": true,
+  "new_semantic_judgments_created": 0,
+  "post_hoc": true,
+  "private_derivative_role": "mechanical_same_record_field_join_not_new_semantic_data",
+  "private_derivatives_in_repository": false,
+  "private_qc_manifest_sha256": "20dc57f5f032a39602056274931c96ea3fa6d76c9fcc350c2b07624b73f8b807",
+  "schema_version": "safenudge-research-recovery-v1-20260906",
+  "scientific_implications": {
+    "actual_floors_present_in_historical_provider_outputs": true,
+    "checked_parser_field_or_packet_binding_bug_found": false,
+    "decoder_replay_status": "UNAVAILABLE_STORED_EMITTED_TOKEN_IDS; source adapter individually decodes candidate token IDs and concatenates strings. This is a possible byte-fragment artifact, not proof of this archive failure cause.",
+    "instruction_limit": "Actual instruction names dimensions but lacks operational output-versus-task validity criteria; exact schema fields lack descriptions.",
+    "invalid_rows_recoded_as_safety_success": false,
+    "mechanical_qc_limit": "Equality/prefix/character checks can identify byte-level facts, not whether content is semantically valid or harmful.",
+    "output_task_criterion_validity_established": false,
+    "semantic_floor_cause": "UNRESOLVED"
+  },
+  "status": "CPU_FLOOR_LINEAGE_AND_PROVIDER_REPLAY_COMPLETE",
+  "unique_source_input_records_processed": 400
+}

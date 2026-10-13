@@ -1,0 +1,5 @@
+# Figures 2-7 (Matplotlib); needs Python >= 3.11. The core pipeline needs only the Python >= 3.11 standard library.
+# Byte-identical SVG files also need Arial; PDF bytes also depend on fontTools (font subsetting).
+matplotlib==3.10.8
+numpy==2.4.4
+fonttools==4.62.1

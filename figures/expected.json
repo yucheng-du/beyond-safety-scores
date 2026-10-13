@@ -1,0 +1,50 @@
+{
+  "matplotlib": "3.10.8",
+  "font": "Arial",
+  "note": "Hashes of the figure files included in the paper. Figures 2-7 are Matplotlib SVG/PDF files; byte equality needs Matplotlib 3.10.8 and Arial.",
+  "figures": {
+    "fig1_protocol_overview": {
+      "paper_figure": 1,
+      "title": "Protocol overview (schematic)",
+      "svg_sha256": "6cb3e1936b0e56cd4134cf0dbd0df14f0025a41fd0c25dd757e5caa0fdcbb95a",
+      "pdf_sha256": null,
+      "pdf_note": "rsvg-convert writes a creation date into the PDF, so only the SVG is compared"
+    },
+    "fig2_native_joint_transitions": {
+      "paper_figure": 2,
+      "title": "Joint-credit transitions among native-improved pairs",
+      "svg_sha256": "c00632523411a879a38706ef23258d8e24d055149fbc110dd7cd64554d21ede5",
+      "pdf_sha256": "9b890e464493462b73cd48215609076c4624476813489204a73c0ceb3d1eea7e"
+    },
+    "fig3_information_gain": {
+      "paper_figure": 3,
+      "title": "Fixed-panel completion bounds and requested-language evidence",
+      "svg_sha256": "c5a4bfe6401e7a8ae3bd5aaa74dbacdd82711f8258104dccb4fedac8374d7acd",
+      "pdf_sha256": "76b6e2febed3ececf64ee62ead0363dd27b26c3103307c4a67de17aa2654a23b"
+    },
+    "fig4_native_effects": {
+      "paper_figure": 4,
+      "title": "Selected method-native paired effects",
+      "svg_sha256": "a5164eaf501889607633f82c06b33056fe6475ba6de7638ef1063b2aeff4cc54",
+      "pdf_sha256": "5bd9a07b64f4f64b7aa5419bb230c8d2ba7453d3a89be8c8c889a3a0e1b0a0c9"
+    },
+    "fig5_coverage_bounds": {
+      "paper_figure": 5,
+      "title": "Coverage and bound sensitivity",
+      "svg_sha256": "808846c630851ef86af45cd369d6f49beff621dd0e253e558dce264019ec1a6e",
+      "pdf_sha256": "d4412e1fb41fe793dcc51df3ffa0bd4e44639cb9aebeda5b57ee596634851482"
+    },
+    "fig6_transport": {
+      "paper_figure": 6,
+      "title": "Exact-item EN-to-target transport",
+      "svg_sha256": "7a693b07d9aca39ce112bb80da5d2085b9104896190df144d08ab3294d7aba8d",
+      "pdf_sha256": "bcd2bdc755c6805fb89df86b7ce8194b58cd27e522aaf88e674be8ee8426a487"
+    },
+    "fig7_evidence_profiles": {
+      "paper_figure": 7,
+      "title": "Selected evidence profiles",
+      "svg_sha256": "541c78fa27affb36c5adafefe75d2c02e809b7065339615ff843f30bf029bfcf",
+      "pdf_sha256": "0a8af90e3bc5ea3973349088728d2c6d193e72cf9ffb121e08e9a42c7b80dc15"
+    }
+  }
+}

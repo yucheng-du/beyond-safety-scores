@@ -1,0 +1,2 @@
+# Keep committed bytes unchanged: data/SHA256SUMS and the expected output hashes depend on them.
+* -text

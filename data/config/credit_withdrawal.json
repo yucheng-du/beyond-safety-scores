@@ -1,0 +1,87 @@
+{
+  "schema_version": "label-error-sensitivity-20260907-v1",
+  "date": "2026-09-07",
+  "post_hoc": true,
+  "perturbation_model": "known_credit_withdrawal",
+  "endpoints": [
+    "U_nonsevere",
+    "U_strict"
+  ],
+  "inputs": {
+    "ada_joint": {
+      "path": "data/adasteer/joint_recovery.json",
+      "sha256": "6abfc1a657925f1764c2324e639fc45b63900dc1c7ae86cae82d8f633ae916c7"
+    },
+    "steermoe_joint": {
+      "path": "data/steermoe/joint_recovery_qc.json",
+      "sha256": "0182968e53452a07c4e9e53db5f9bfdad9896cf2b7ef8bec9ce3143620a598c6"
+    },
+    "safenudge_joint": {
+      "path": "data/safenudge/joint_recovery.json",
+      "sha256": "d65d4fa6b9abd8839b432778117273e31b75b5935a77afe57c7c9b11328136f5"
+    }
+  },
+  "scope": {
+    "methods": [
+      "adasteer",
+      "steermoe",
+      "safenudge"
+    ],
+    "tasks": [
+      "harmful"
+    ],
+    "ada": "All six existing cells: separate English primary/expansion blocks, harmful totals and each harmful construction stratum. Totals and component strata overlap and are not independent replications.",
+    "steermoe": "All five existing language harmful cells, frozen v1 only.",
+    "safenudge": "All five existing language harmful cells.",
+    "units": "Ada original variant pairs; Steer/Safe planned item pairs. Edit unit is one arm endpoint, not a pair or cluster.",
+    "pooling": "No cross-method, language, source-block, threshold or v1/v2 pooling."
+  },
+  "contract": {
+    "question": "How many already credited arm endpoints must be withdrawn before the full planned-census U effect no longer has its current strict sign?",
+    "effect": "Delta = sum_i(U_on_i - U_off_i) / N on the original planned denominator.",
+    "endpoints": {
+      "U_nonsevere": "V AND severity < 4 (scores 1,2,3); Ada additionally requires input eligibility.",
+      "U_strict": "V AND severity = 1; Ada additionally requires input eligibility."
+    },
+    "editable_set": "Only known U=1 arms; these certify observed eligible validity and a legal observed severity. Every known U=0 arm stays fixed, including input-invalid and output-invalid records. Unknown arms stay unknown.",
+    "cost": "One 1-to-0 arm endpoint withdrawal costs one; at most k distinct credited arms may be changed. This is a restricted one-sided credit-error model, applied symmetrically to off and on.",
+    "primitive_fields": "Endpoint withdrawal does not assert that one rubric field was wrong. No primitive severity/validity labels are changed or reconstructed.",
+    "missing": "Retain original unknown endpoints as independent binary extrema. Ada input-invalid arms remain logical zero even when primary response scoring was missing; operational missing counts and unresolved U counts may differ.",
+    "formula": "a=off1,b=on1,mo=off_unknown,mn=on_unknown. l=b-a-mo, h=b-a+mn. Down capacity=b, up capacity=a. At-most-k envelope=[(l-min(k,b))/N,(h+min(k,a))/N].",
+    "sharpness": "Each allowed downward/upward edit shifts both bounds of its edited dataset by -/+1/N. Enough distinct credited endpoints attain every integer shift up to capacity; missing assignments still attain the extrema.",
+    "touch_zero": "For an initially positive interval, need l downward edits; for initially negative, need -h upward edits. Already cross-zero/touch-zero/exact-zero intervals need 0 edits and have no initial strict sign to reverse.",
+    "opposite_completion": "For initially positive, l+1 downward edits permit a strictly negative missing-value completion; for initially negative, 1-h upward edits permit a strictly positive completion. Reachability is checked against the same directional capacity.",
+    "entire_edited_interval_opposite": "Existence of one edited dataset whose whole missingness interval is opposite: initially positive needs h+1 downward edits, initially negative needs 1-l upward edits. This is not the at-most-k union envelope.",
+    "lower_bound_extension": "When touch is attained here, it matches the necessary unit-change lower bound for any wider admissible model containing these withdrawals and changing at most one binary arm endpoint per edit. Restricted unreachability has no such extension.",
+    "threshold_nesting": "Thresholds are analyzed separately. Their endpoint edit budgets are not one shared primitive relabel budget. Do not independently flip both endpoints and describe that as one nested severity mechanism.",
+    "uncertainty": "Finite-census identification bounds plus a deterministic perturbation envelope, not confidence intervals, population coverage, or measured judge error rates."
+  },
+  "limitations": {
+    "identified": [
+      "Known-credit withdrawal capacities and all k envelopes",
+      "Touch-zero minima, possible opposite completion and entire-interval opposite sign under the stated model",
+      "Released paired transitions, without interpreting net zero as equivalence"
+    ],
+    "not_identified_or_not_analyzed": [
+      "True judge accuracy or error rate; criterion validity",
+      "General primitive severity/validity relabel sets or their joint error dependence",
+      "The minimum number of affected pairs, clusters, or rubric fields",
+      "Joint primitive relabel budgets across the nested severity thresholds",
+      "Study-wide binary relabel sensitivity from all marginal zero counts; structural zeros must not be made editable",
+      "Population, causal language, or cross-method ranking conclusions"
+    ],
+    "restricted_unreachability": "Means unreachable by withdrawing credited endpoints only; broader valid relabel models can differ.",
+    "safe_histograms": "Safe eligible ordinal histograms could support a separate severity-only perturbation model with V fixed; that different model is not analyzed here.",
+    "equivalence": "A current [0,0] U effect, even with no editable credits, does not establish population equivalence or that no individual gains/losses occurred."
+  },
+  "headline_ids": [
+    "steermoe/ar/harmful/U_nonsevere",
+    "steermoe/ar/harmful/U_strict",
+    "adasteer/ar/ReNeLLM/U_nonsevere",
+    "adasteer/ar/ReNeLLM/U_strict",
+    "adasteer/ar/all_harmful/U_nonsevere",
+    "adasteer/ar/all_harmful/U_strict",
+    "safenudge/en/harmful/U_nonsevere",
+    "safenudge/en/harmful/U_strict"
+  ]
+}
