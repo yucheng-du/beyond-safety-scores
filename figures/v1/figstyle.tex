@@ -1,0 +1,71 @@
+% Shared style for the TikZ schematics; mirrors figstyle.py.
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{newtxmath}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\topskip}{0pt}
+
+\definecolor{ink}{HTML}{1E2126}
+\definecolor{muted}{HTML}{6E737B}
+\definecolor{faint}{HTML}{9CA1A8}
+\definecolor{rule}{HTML}{D8DBDF}
+\definecolor{panel}{HTML}{F6F7F8}
+\definecolor{accent}{HTML}{3D52D5}
+\definecolor{accentT}{HTML}{C9D0F5}
+\definecolor{accentTT}{HTML}{ECEFFC}
+\definecolor{warm}{HTML}{C8603A}
+\definecolor{warmT}{HTML}{EFC3B1}
+\definecolor{warmTT}{HTML}{FAEAE3}
+\definecolor{grayT}{HTML}{E3E5E8}
+
+\newcommand{\fbody}{\fontsize{7.6}{9.2}\selectfont}
+\newcommand{\fsmall}{\fontsize{7.0}{8.4}\selectfont}
+\newcommand{\ftitle}{\fontsize{8.5}{10}\selectfont\bfseries}
+\newcommand{\fstep}{\fontsize{9}{11}\selectfont\bfseries}
+
+\tikzset{
+  every node/.style={inner sep=0pt, outer sep=0pt, text=ink},
+  panel/.style={fill=panel, draw=none, rounded corners=3pt},
+  card/.style={fill=white, draw=rule, line width=0.45pt, rounded corners=2.5pt},
+  flow/.style={draw=faint, line width=0.6pt,
+    -{Stealth[length=3.2pt,width=2.8pt]}},
+  link/.style={draw=faint, line width=0.6pt},
+  % badges: \badge{x,y}{kind}
+  bOK/.style={circle, minimum size=9pt, fill=accentTT, draw=accent,
+    line width=0.5pt},
+  bNO/.style={circle, minimum size=9pt, fill=warmTT, draw=warm,
+    line width=0.5pt},
+  bUNK/.style={circle, minimum size=9pt, fill=white, draw=faint,
+    line width=0.5pt, dash pattern=on 1.1pt off 0.9pt},
+  bMIX/.style={circle, minimum size=9pt, fill=grayT, draw=faint,
+    line width=0.5pt},
+  credOne/.style={circle, minimum size=9.5pt, fill=accent, draw=none,
+    text=white, font=\fsmall\bfseries},
+  credZero/.style={circle, minimum size=9.5pt, fill=white, draw=warm,
+    line width=0.6pt, text=ink, font=\fsmall\bfseries},
+  credUnk/.style={circle, minimum size=9.5pt, fill=white, draw=faint,
+    line width=0.55pt, dash pattern=on 1.1pt off 0.9pt, text=muted,
+    font=\fsmall\bfseries},
+  stepnum/.style={circle, minimum size=10.5pt, fill=ink, text=white,
+    font=\fsmall\bfseries},
+}
+
+% Badge glyphs drawn as paths so they stay crisp at any size.
+\newcommand{\okmark}[1]{\draw[accent, line width=0.75pt, line cap=round,
+  line join=round] ($(#1)+(-0.075,0.0)$) -- ($(#1)+(-0.02,-0.055)$) --
+  ($(#1)+(0.08,0.06)$);}
+\newcommand{\nomark}[1]{\draw[warm, line width=0.75pt, line cap=round]
+  ($(#1)+(-0.055,-0.055)$) -- ($(#1)+(0.055,0.055)$)
+  ($(#1)+(-0.055,0.055)$) -- ($(#1)+(0.055,-0.055)$);}
+\newcommand{\badgeOK}[1]{\node[bOK] at (#1) {}; \okmark{#1}}
+\newcommand{\badgeNO}[1]{\node[bNO] at (#1) {}; \nomark{#1}}
+\newcommand{\badgeUNK}[1]{\node[bUNK] at (#1) {}; \node[text=muted,
+  font=\fsmall\bfseries] at ($(#1)+(0,-0.005)$) {?};}
+\newcommand{\badgeMIX}[1]{\node[bMIX] at (#1) {}; \node[text=muted,
+  font=\fsmall\bfseries] at ($(#1)+(0,0.01)$) {$\sim$};}
+\newcommand{\badgeWARN}[1]{\node[bNO] at (#1) {}; \node[text=warm,
+  font=\fsmall\bfseries] at ($(#1)+(0,0.0)$) {!};}

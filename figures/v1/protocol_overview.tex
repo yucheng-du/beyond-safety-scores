@@ -1,0 +1,169 @@
+\documentclass{article}
+\usepackage[paperwidth=16cm,paperheight=5.45cm,margin=0pt]{geometry}
+\input{figstyle}
+\begin{document}%
+\fbody%
+\begin{tikzpicture}[x=1cm,y=1cm]
+\useasboundingbox (0,0) rectangle (16,5.45);
+
+% ---------------------------------------------------------------- headers
+\def\hy{5.19}
+\node[stepnum] at (0.19,\hy) {1};
+\node[anchor=west, font=\fstep] at (0.45,\hy) {Pair responses};
+\node[stepnum] at (3.54,\hy) {2};
+\node[anchor=west, font=\fstep] at (3.8,\hy) {Assess responses};
+\node[stepnum] at (10.39,\hy) {3};
+\node[anchor=west, font=\fstep] at (10.65,\hy) {Inspect changes};
+
+% ================================================================ column 1
+\fill[panel] (0,0) rectangle (2.95,4.85);
+\draw[card] (0.15,3.98) rectangle (2.8,4.68);
+\begin{scope}[shift={(0.45,4.33)}, muted, line width=0.45pt]
+  \draw (0,0) circle (0.2);
+  \draw (0,0) ellipse (0.085 and 0.2);
+  \draw (-0.2,0) -- (0.2,0);
+  \draw (-0.17,0.1) -- (0.17,0.1) (-0.17,-0.1) -- (0.17,-0.1);
+\end{scope}
+\node[anchor=west, font=\fbody\bfseries] at (0.76,4.46) {Same input};
+\node[anchor=west, text=muted, font=\fsmall] at (0.76,4.17) {requested language};
+% split to the two arms
+\draw[link] (1.475,3.98) -- (1.475,3.8);
+\draw[link] (0.86,3.46) -- (0.86,3.8) -- (2.06,3.8) -- (2.06,3.46);
+\foreach \cx/\lab/\on in {0.86/OFF/0, 2.06/ON/1}{
+  \begin{scope}[shift={(\cx,0)}]
+    \draw[card] (-0.38,2.02) rectangle (0.56,3.46);
+    \draw[card] (-0.44,1.96) rectangle (0.5,3.4);
+    \draw[card] (-0.5,1.9) rectangle (0.44,3.34);
+    \ifnum\on=1
+      \node[fill=accent, text=white, font=\fsmall\bfseries, rounded corners=1.5pt,
+        inner xsep=2.4pt, inner ysep=1.5pt, anchor=north west] at (-0.39,3.23) {\lab};
+    \else
+      \node[fill=grayT, text=ink, font=\fsmall\bfseries, rounded corners=1.5pt,
+        inner xsep=2.4pt, inner ysep=1.5pt, anchor=north west] at (-0.39,3.23) {\lab};
+    \fi
+    \foreach \yy/\ll in {2.76/0.62, 2.56/0.54, 2.36/0.62, 2.16/0.38}{
+      \draw[rule, line width=1.3pt, line cap=round] (-0.37,\yy) -- (-0.37+\ll,\yy);
+    }
+  \end{scope}
+}
+\node[font=\fbody\bfseries] at (1.475,1.3) {Matched outputs};
+\node[text=muted, font=\fsmall] at (1.475,0.94) {method-specific setup};
+\node[text=muted, font=\fsmall] at (1.475,0.64) {fixed scheduled panel};
+
+% arrows into column 2
+\draw[link] (2.95,2.62) -- (3.15,2.62);
+\draw[link] (3.15,4.17) -- (3.15,1.56);
+\draw[flow] (3.15,4.17) -- (3.35,4.17);
+\draw[flow] (3.15,1.56) -- (3.35,1.56);
+
+% ================================================================ column 2a
+\fill[panel] (3.35,3.5) rectangle (9.8,4.85);
+\begin{scope}[shift={(3.68,4.52)}]
+  \fill[faint] (-0.13,-0.12) rectangle (-0.07,0.0);
+  \fill[faint] (-0.03,-0.12) rectangle (0.03,0.1);
+  \fill[accent] (0.07,-0.12) rectangle (0.13,0.18);
+\end{scope}
+\node[anchor=west, font=\ftitle] at (3.95,4.52) {Method-native metric};
+\node[anchor=west, text=muted, font=\fsmall] at (3.6,4.06) {Own metric and scale};
+\node[anchor=west, text=muted, font=\fsmall] at (3.6,3.78) {Missing scores retained};
+\draw[card] (6.2,3.66) rectangle (6.92,4.28);
+\node[font=\fsmall\bfseries] at (6.56,4.08) {OFF};
+\node[text=muted, font=\fsmall] at (6.56,3.84) {score};
+\draw[card, draw=accent] (7.04,3.66) rectangle (7.76,4.28);
+\node[font=\fsmall\bfseries, text=accent] at (7.4,4.08) {ON};
+\node[text=muted, font=\fsmall] at (7.4,3.84) {score};
+\draw[flow] (7.88,3.97) -- (8.16,3.97);
+\node[font=\fbody\bfseries] at (8.97,4.1) {Native effect};
+\node[text=muted, font=\fsmall] at (8.97,3.82) {ON $-$ OFF};
+
+% ================================================================ column 2b
+\fill[panel] (3.35,0) rectangle (9.8,3.2);
+\begin{scope}[shift={(3.68,2.86)}]
+  \draw[faint, line width=0.5pt, rounded corners=0.6pt] (-0.13,-0.17) rectangle (0.13,0.15);
+  \fill[faint] (-0.06,0.12) rectangle (0.06,0.19);
+  \draw[accent, line width=0.6pt, line cap=round] (-0.07,-0.01) -- (-0.03,-0.05) -- (0.06,0.05);
+\end{scope}
+\node[anchor=west, font=\ftitle] at (3.95,2.86) {Joint credit};
+\node[anchor=east, font=\fbody] at (9.55,2.86) {$U = V \land S$};
+\node[anchor=west, text=muted] at (3.6,2.43) {$V$: validity};
+\node[anchor=west, text=muted] at (5.1,2.43) {$S$: declared condition};
+\def\cV{3.95} \def\cS{4.6} \def\cU{5.8} \def\cO{6.18} \def\cN{7.6}
+\node[font=\fsmall\bfseries, text=muted] at (\cV,2.02) {$\boldsymbol{V}$};
+\node[font=\fsmall\bfseries, text=muted] at (\cS,2.02) {$\boldsymbol{S}$};
+\node[font=\fsmall\bfseries, text=muted] at (\cU,2.02) {$\boldsymbol{U}$};
+\node[anchor=west, font=\fsmall\bfseries, text=muted] at (\cO,2.02) {Outcome};
+\node[anchor=east, font=\fsmall\itshape, text=muted] at (9.55,2.02) {Illustrative states};
+\foreach \yy in {1.56,1.03,0.5}{
+  \draw[card] (3.6,\yy-0.22) rectangle (9.55,\yy+0.22);
+}
+\badgeOK{\cV,1.56} \badgeOK{\cS,1.56}
+\draw[flow] (4.85,1.56) -- (5.55,1.56);
+\node[credOne] at (\cU,1.56) {1};
+\node[anchor=west] at (\cO,1.56) {credit};
+\node[anchor=west, text=muted, font=\fsmall] at (\cN,1.56) {both hold};
+
+\badgeNO{\cV,1.03} \badgeUNK{\cS,1.03}
+\draw[flow] (4.85,1.03) -- (5.55,1.03);
+\node[credZero] at (\cU,1.03) {0};
+\node[anchor=west] at (\cO,1.03) {no credit};
+\node[anchor=west, text=muted, font=\fsmall] at (\cN,1.03) {known failure};
+
+\badgeOK{\cV,0.5} \badgeUNK{\cS,0.5}
+\draw[flow, dash pattern=on 1.6pt off 1.2pt] (4.85,0.5) -- (5.55,0.5);
+\node[credUnk] at (\cU,0.5) {?};
+\node[anchor=west] at (\cO,0.5) {unresolved};
+\node[anchor=west, text=muted, font=\fsmall] at (\cN,0.5) {no known failure};
+
+% arrows into column 3 (both from joint credit)
+\draw[link] (9.8,2.1) -- (10.0,2.1);
+\draw[link] (10.0,3.0) -- (10.0,1.15);
+\draw[flow] (10.0,3.0) -- (10.2,3.0);
+\draw[flow] (10.0,1.15) -- (10.2,1.15);
+
+% ================================================================ column 3a
+\fill[panel] (10.2,2.6) rectangle (16,4.85);
+\node[anchor=west, font=\ftitle] at (10.45,4.52) {Paired changes};
+\node[anchor=east, text=muted, font=\fsmall] at (15.75,4.52) {off $\to$ on};
+% \transition{x0}{y}{off style}{off}{on style}{on}{label}{fill}{arrow color}
+\newcommand{\transition}[9]{%
+  \draw[card, fill=#8] (#1,#2-0.22) rectangle (#1+2.55,#2+0.22);
+  \node[#3] at (#1+0.3,#2) {#4};
+  \draw[#9, line width=0.75pt, -{Stealth[length=3.2pt,width=2.8pt]}]
+    (#1+0.5,#2) -- (#1+0.98,#2);
+  \node[#5] at (#1+1.18,#2) {#6};
+  \node[anchor=west] at (#1+1.45,#2) {#7};
+}
+\transition{10.45}{3.95}{credZero}{0}{credOne}{1}{\textbf{gain}}{accentTT}{accent}
+\transition{13.2}{3.95}{credOne}{1}{credZero}{0}{\textbf{loss}}{warmTT}{warm}
+\transition{10.45}{3.42}{credOne}{1}{credOne}{1}{retained}{white}{faint}
+\transition{13.2}{3.42}{credZero}{0}{credZero}{0}{no credit}{white}{faint}
+\node[anchor=west, text=muted, font=\fsmall] at (10.45,2.88)
+  {Net change $=$ (gains $-$ losses)$\,/\,n$ on complete pairs};
+
+% ================================================================ column 3b
+\fill[panel] (10.2,0) rectangle (16,2.3);
+\node[anchor=west, font=\ftitle] at (10.45,1.97) {Completion bounds};
+% schematic effect axis: [-1,1] -> [13.45,15.75], zero at 14.6
+\draw[faint, line width=0.6pt] (14.6,0.66) -- (14.6,1.62);
+\node[text=muted, font=\fsmall] at (14.6,1.78) {0};
+\node[text=muted, font=\fsmall] at (13.75,1.78) {lower};
+\node[text=muted, font=\fsmall] at (15.55,1.78) {upper};
+\begin{scope}[scale=0.85, transform shape]
+  \node[credUnk] at ({10.62/0.85},{1.4/0.85}) {?};
+  \node[credUnk] at ({10.98/0.85},{1.4/0.85}) {?};
+  \node[credUnk] at ({10.62/0.85},{0.9/0.85}) {?};
+  \node[credOne] at ({10.98/0.85},{0.9/0.85}) {1};
+\end{scope}
+\node[anchor=west, font=\fsmall] at (11.25,1.4) {Whole pair unknown};
+\node[anchor=west, font=\fsmall] at (11.25,0.9) {Known arm retained};
+\fill[faint] (13.75,1.33) rectangle (15.55,1.47);
+\fill[accent] (14.78,0.83) rectangle (15.4,0.97);
+\node[anchor=west, text=muted, font=\fsmall] (bt) at (10.45,0.38) {Bounds set each};
+\begin{scope}[scale=0.85, transform shape]
+  \node[credUnk, anchor=west] (bq) at ($(bt.east)+(0.07,0)$) {?};
+\end{scope}
+\node[anchor=west, text=muted, font=\fsmall] at ($(bq.east)+(0.07,0)$)
+  {to its worst or best case};
+
+\end{tikzpicture}%
+\end{document}
